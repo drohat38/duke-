@@ -1,0 +1,1581 @@
+{
+ "topic": "arts",
+ "checked": "2026-12-17",
+ "items": [
+  {
+   "tradeoffs": "The time commitment is heavy during a mainstage show's roughly two-month run. Cabarets and the 24-hour musical are short and need far less time.",
+   "gaps": "The site does not publish exact audition dates, rehearsal hours per week or cast sizes. Get these from the production page when auditions open.",
+   "id": "hoof-n-horn-overview",
+   "title": "Hoof 'n' Horn: Duke's student-run musical theater company",
+   "kind": "group",
+   "summary": "Hoof 'n' Horn (H'n'H) is the main place to do musicals outside class at Duke. It is fully student-run and has been since 1936. Each year it puts on two mainstage musicals, one 24-hour musical, a new works festival and several cabarets. Shows run in three campus theaters: Sheafer, Reynolds and the von der Heyden Studio Theater in the Ruby. Cabarets need no audition, so they are the easiest way in.",
+   "entry": "audition",
+   "timing": "Mainstage auditions are about two months before each show. Smaller projects audition 2-3 weeks ahead. A mainstage show rehearses for roughly two months.",
+   "time": "Mainstage shows rehearse for about two months. The 24-hour musical is cast, rehearsed and performed within a day.",
+   "cost": "No membership fee is documented.",
+   "howToJoin": "Sign up for the newsletter on hoofnhorn.org and watch the production pages, which carry the audition and application links. You can join a cabaret without auditioning. For tech crew, contact the Technical Supervisors listed on the Get Involved page.",
+   "facts": [
+    {
+     "claim": "H'n'H has been student-run since 1936 and calls itself the oldest musical theater organization in the South.",
+     "evidence": "Student-Run Musical Theatre since 1936 ... The oldest musical theater organization in the South!",
+     "url": "https://www.hoofnhorn.org/",
+     "status": "verified-current",
+     "applies": "ongoing"
+    },
+    {
+     "claim": "Its annual output is two mainstage musicals, one 24-hour musical, a new works festival and multiple cabarets.",
+     "evidence": "Every year we put on two mainstage, one 24-hour, a new works festival, and multiple cabaret-style productions.",
+     "url": "https://www.hoofnhorn.org/",
+     "status": "verified-current",
+     "applies": "annual pattern"
+    },
+    {
+     "claim": "It performs in three campus theaters, including the Ruby's von der Heyden Studio Theater.",
+     "evidence": "Hoof 'n' Horn currently presents shows at three campus theaters.",
+     "url": "https://www.hoofnhorn.org/accesibility",
+     "status": "verified-current",
+     "applies": "2025-26 page"
+    },
+    {
+     "claim": "Cabarets need no audition and you don't have to be in a mainstage show.",
+     "evidence": "You do NOT have to be involved in a mainstage to join these cabarets, and there are no auditions required.",
+     "url": "https://www.hoofnhorn.org/get-involved",
+     "status": "verified-current",
+     "applies": "ongoing"
+    }
+   ]
+  },
+  {
+   "tradeoffs": "",
+   "gaps": "No performance dates or venues were found for Hair, Mean Girls or Shrek. Confirm them on hoofnhorn.org or tickets.duke.edu.",
+   "id": "hoof-n-horn-seasons",
+   "title": "Hoof 'n' Horn shows: 2026-27 season and past seasons",
+   "kind": "group",
+   "summary": "The site lists Hair (fall), Mean Girls (spring) and Shrek (24-hour) as the 2026-27 season. No performance dates for these were found, so treat Mean Girls as planned, not scheduled. Fall 2026 (Hair) has probably already been performed. Past shows show the group's range, from big Broadway titles (In the Heights, A Chorus Line) to student-written originals.",
+   "entry": "audition",
+   "timing": "Spring mainstage auditions usually fall about two months before the show, so for a spring musical watch for them around the start of the spring semester. This is inferred from H'n'H's general rule, not a posted date.",
+   "time": "",
+   "cost": "Ticket prices were not verified.",
+   "howToJoin": "Check hoofnhorn.org production pages for the audition link for Mean Girls and the 24-hour musical.",
+   "facts": [
+    {
+     "claim": "The 2026-27 season is Hair in fall, Mean Girls in spring and Shrek as the 24-hour musical.",
+     "evidence": "FALL - Hair / SPRING - Mean Girls / 24-HOUR - Shrek",
+     "url": "https://www.hoofnhorn.org/",
+     "status": "verified-current",
+     "applies": "2026-27 (dates not published)"
+    },
+    {
+     "claim": "Past seasons include 2025-26 (Cabaret, Hairspray, Ragtime) and 2024-25 (In the Heights, Legally Blonde, Falsettos, the original Island Time).",
+     "evidence": "2025-2026 Cabaret Hairspray Ragtime; 2024-2025 In the Heights Legally Blonde Falsettos Island Time",
+     "url": "https://www.hoofnhorn.org/past-seasons",
+     "status": "historical",
+     "applies": "2024-26"
+    },
+    {
+     "claim": "The 2023-24 season included A Chorus Line, Beauty & the Beast, Little Shop of Horrors, Great Comet, and student originals.",
+     "evidence": "A Chorus Line, Disney's Beauty & the Beast, Last in the Class, Little Shop of Horrors, Natasha, Pierre, and the Great Comet of 1812",
+     "url": "https://www.hoofnhorn.org/past-seasons",
+     "status": "historical",
+     "applies": "2023-24"
+    },
+    {
+     "claim": "The Chronicle reviewed H'n'H's In the Heights in December 2024.",
+     "evidence": "Hoof 'n' Horn's 'In the Heights': A night of earnest heart",
+     "url": "https://dukechronicle.com/article/2024/12/hoof-n-horns-in-the-heights-a-night-of-earnest-heart",
+     "status": "historical",
+     "applies": "Dec 2024 (search-result title only)"
+    }
+   ]
+  },
+  {
+   "tradeoffs": "Casting is competitive and the evidence that first-years get cast is old. Crew and production-council roles are a reliable way in, and they lead toward producing roles later.",
+   "gaps": "No current first-year casting rates or Reddit accounts were found. The Production Council positions page returned a 404.",
+   "id": "hoof-n-horn-roles-and-first-years",
+   "title": "Hoof 'n' Horn: casting, crew, production council and first-years",
+   "kind": "role",
+   "summary": "You don't have to perform to join: tech crew and the production council (the student team behind each show) need no experience. H'n'H also runs an O-Show during orientation to welcome first-years. Older Chronicle reporting shows first-years winning major roles, but no current statistics exist.",
+   "entry": "audition",
+   "timing": "Performer auditions are about two months before mainstage shows. Crew and production council roles are applied for through each show's production page.",
+   "time": "",
+   "cost": "",
+   "howToJoin": "1) Go to the O-Show in O-Week. 2) Audition for a mainstage show, or apply for a production-council or crew role on its production page. 3) For crew, email the Technical Supervisors: crew work includes running lights, moving sets and building in the scene shop.",
+   "facts": [
+    {
+     "claim": "Production council roles require no prior experience.",
+     "evidence": "No prior experience required.",
+     "url": "https://www.hoofnhorn.org/get-involved",
+     "status": "verified-current",
+     "applies": "ongoing"
+    },
+    {
+     "claim": "Tech crew work includes running lights, moving sets and building in the scene shop.",
+     "evidence": "running lights on the catwalk, moving sets in the darkness, building in the scene shop",
+     "url": "https://www.hoofnhorn.org/get-involved",
+     "status": "verified-current",
+     "applies": "ongoing"
+    },
+    {
+     "claim": "H'n'H's O-Show is meant to welcome first-years during orientation.",
+     "evidence": "welcome freshmen during O-Week",
+     "url": "https://www.hoofnhorn.org/get-involved",
+     "status": "verified-current",
+     "applies": "each August"
+    },
+    {
+     "claim": "In 2011, first-years were cast in six of Company's 14 main roles.",
+     "evidence": "freshmen in six of its 14 main roles",
+     "url": "https://www.dukechronicle.com/article/2011/10/hoof-n-horn-preps-run-company",
+     "status": "historical",
+     "applies": "2011 (search excerpt)"
+    },
+    {
+     "claim": "In 2017, twelve people in The Producers had never done an H'n'H show before.",
+     "evidence": "Twelve people [in the cast] have never done a show with us before",
+     "url": "https://www.dukechronicle.com/article/2017/10/the-energy-and-talent-behind-hoof-n-horns-the-producers",
+     "status": "historical",
+     "applies": "2017 (search excerpt)"
+    }
+   ]
+  },
+  {
+   "tradeoffs": "",
+   "gaps": "The site does not say how directors and producers for each show are chosen.",
+   "id": "hoof-n-horn-show-selection",
+   "title": "How Hoof 'n' Horn picks its shows, and how members vote",
+   "kind": "role",
+   "summary": "Any member can propose a show. A Playreading Committee narrows the suggestions to a ten-show ballot and then to three finalists. Anyone involved with H'n'H in any capacity in the past calendar year can vote at the spring general body meeting. The executive board has 15+ positions, including music, choreography, orchestral and technical supervisors and cabaret producers.",
+   "entry": "open",
+   "timing": "The committee forms at the start of the academic year. Shows, constitutional amendments and executive positions are voted on at a spring general body meeting.",
+   "time": "",
+   "cost": "",
+   "howToJoin": "Get involved in any show, including crew or a cabaret. That gives you voting eligibility. Then pitch shows through the member survey and run for board positions in spring.",
+   "facts": [
+    {
+     "claim": "Any member can submit show ideas.",
+     "evidence": "Members are encouraged to submit and defend as many ideas as they can.",
+     "url": "https://www.hoofnhorn.org/how-we-choose-our-shows",
+     "status": "verified-current",
+     "applies": "ongoing"
+    },
+    {
+     "claim": "Voting is open to anyone involved in any capacity within the last calendar year.",
+     "evidence": "Anyone who has been involved in Hoof 'n' Horn in any capacity within the last calendar year is eligible to vote.",
+     "url": "https://www.hoofnhorn.org/how-we-choose-our-shows",
+     "status": "verified-current",
+     "applies": "ongoing"
+    },
+    {
+     "claim": "Shows, amendments and executive positions are voted on at a spring meeting.",
+     "evidence": "In the spring, we hold a general body meeting where shows, constitutional amendments, and executive positions are voted on.",
+     "url": "https://www.hoofnhorn.org/how-we-choose-our-shows",
+     "status": "verified-current",
+     "applies": "each spring"
+    },
+    {
+     "claim": "The 2025-26 board includes Music, Choreography and Orchestral Supervisors, Cabaret Producers and a Playreading Chair.",
+     "evidence": "Music Supervisor ... Choreography Supervisor ... Orchestral Supervisor ... Cabaret Producers ... Playreading Chair",
+     "url": "https://www.hoofnhorn.org/who-we-are",
+     "status": "verified-current",
+     "applies": "2025-26"
+    }
+   ]
+  },
+  {
+   "tradeoffs": "Audition windows can come long before the show, and the rehearsal schedule is set by faculty. In return you get professional-level direction and course credit.",
+   "gaps": "No audition date or casting status for EMMA was found; casting may already be finished. Ask the Director of Theater. The fall 2026 Betsey Brown (Sheafer Lab, Oct 2, 2026) page did not say whether students were cast.",
+   "id": "theater-studies-mainstage",
+   "title": "Theater Studies mainstage productions (open to non-majors)",
+   "kind": "program",
+   "summary": "Theater Studies, the academic theater department, produces two faculty- or guest-directed mainstage shows a year, and any Duke student may audition. The next one is EMMA: No One But Herself, a musical adaptation of Jane Austen's Emma. It runs April 2-4 and 8-11, 2027, in the Sheafer Lab Theater. Its fall 2026 show, Witch by Jen Silverman, has already run (November 2026). Cast members can earn course credit through THEATRST 350-1. Backstage workers can take THEATRST 226S.",
+   "entry": "audition",
+   "timing": "Auditions for the fall 2026 show were held the previous March (March 20-21, 2026), so mainstage auditions can come months before the show. Watch the Auditions and Crew Call page each semester.",
+   "time": "Not documented. The fall 2025 page listed the related courses as meeting Wednesdays, 6:30-9 p.m.",
+   "cost": "Free to audition.",
+   "howToJoin": "Sign up through the department's Auditions and Crew Call page. Memorization is not required. To audition by video or ask about stage managing, email the Director of Theater.",
+   "facts": [
+    {
+     "claim": "The department produces two mainstage plays a year.",
+     "evidence": "We produce two Mainstage plays each year under the direction of a faculty member or visiting artist.",
+     "url": "https://theaterstudies.duke.edu/productions/mainstage",
+     "status": "verified-current",
+     "applies": "2026-27"
+    },
+    {
+     "claim": "Any Duke student may audition.",
+     "evidence": "All Duke students may audition.",
+     "url": "https://theaterstudies.duke.edu/productions/mainstage/auditions-and-crew-call",
+     "status": "verified-current",
+     "applies": "2026"
+    },
+    {
+     "claim": "Witch auditioned in March and ran in November 2026, so it is now past.",
+     "evidence": "Production Dates November 13 to 15 and 19 to 22, 2026",
+     "url": "https://theaterstudies.duke.edu/productions/mainstage/auditions-and-crew-call",
+     "status": "historical",
+     "applies": "Fall 2026"
+    },
+    {
+     "claim": "The spring 2027 mainstage is EMMA: No One But Herself, a musical with music by Sarah Taylor Ellis.",
+     "evidence": "directed by Theater Studies faculty Professor Johann Montozzi-Wood with music by Sarah Taylor Ellis",
+     "url": "https://theaterstudies.duke.edu/events",
+     "status": "verified-current",
+     "applies": "Spring 2027, April 2-11, Sheafer Lab"
+    },
+    {
+     "claim": "Cast members can enroll for credit.",
+     "evidence": "Undergraduate students cast in a mainstage production may enroll in THEATRST 350-1 Mainstage: Acting for credit.",
+     "url": "https://theaterstudies.duke.edu/productions/mainstage/auditions-and-crew-call",
+     "status": "verified-current",
+     "applies": "2026"
+    }
+   ]
+  },
+  {
+   "tradeoffs": "Five courses is a manageable load alongside pre-med requirements, and the practice courses also build skills for H'n'H auditions.",
+   "gaps": "Practice courses may require instructor consent or an audition; this was not verified.",
+   "id": "musical-theater-minor",
+   "title": "Musical Theater minor (Theater Studies)",
+   "kind": "course",
+   "summary": "Duke offers a five-course Musical Theater minor that works well alongside a pre-med or STEM major. It requires THEATRST 209 (How Musicals Work) and 125S (American Musicals), two practice courses and one elective. The practice courses include Musical Theater Workshop, The Singing Actor, Cabaret Workshop and Directing. The bulletin lists no audition requirement.",
+   "entry": "course",
+   "timing": "Declare it through the normal minor process. Which semesters each course is offered was not verified.",
+   "time": "Five courses.",
+   "cost": "Tuition only.",
+   "howToJoin": "Take THEATRST 125S or 209 early, then add practice workshops. Check DukeHub each semester, since not every course is offered every term.",
+   "facts": [
+    {
+     "claim": "The minor takes five courses.",
+     "evidence": "A total of five courses are required for the minor",
+     "url": "https://registrar.bulletins.duke.edu/programs/U-MUSTHE-M/requirements-IkDU1",
+     "status": "verified-current",
+     "applies": "current bulletin"
+    },
+    {
+     "claim": "THEATRST 209 and 125S are required.",
+     "evidence": "Theater Studies 209 (How Musicals Work) ... Theater Studies 125S (American Musicals)",
+     "url": "https://registrar.bulletins.duke.edu/programs/U-MUSTHE-M/requirements-IkDU1",
+     "status": "verified-current",
+     "applies": "current bulletin"
+    },
+    {
+     "claim": "Courses cover performing, writing and directing musical theater.",
+     "evidence": "Courses are offered that focus on performing, writing, and directing musical theater.",
+     "url": "https://registrar.bulletins.duke.edu/programs/U-MUSTHE-M",
+     "status": "verified-current",
+     "applies": "current bulletin"
+    },
+    {
+     "claim": "A psychology major with this minor did H'n'H, Duke Players and mainstage shows.",
+     "evidence": "a junior psychology major with a musical theater minor",
+     "url": "https://psychandneuro.duke.edu/news/psychology-student-hones-critical-thinking-skills-theater",
+     "status": "historical",
+     "applies": "Feb 2023"
+    }
+   ]
+  },
+  {
+   "tradeoffs": "Lab productions are smaller than H'n'H musicals, but they are the easiest place to start directing or stage managing.",
+   "gaps": "The spring 2027 lab show and its audition date were not found.",
+   "id": "duke-players",
+   "title": "Duke Players (Theater Studies student group)",
+   "kind": "group",
+   "summary": "Duke Players is the student group attached to Theater Studies. Majors and minors are members automatically, and any other Duke student can join. Each semester it produces one lab production and an Orientation Show, and members run department auditions and work on production crews. It is a direct route into straight plays and into production experience.",
+   "entry": "audition",
+   "timing": "Auditions for the fall lab show are held in late August. For fall 2026, Seventy Scenes of Halloween auditioned August 25-29 in Brody Theater on East Campus.",
+   "time": "",
+   "cost": "",
+   "howToJoin": "Email the officers listed on the Duke Players page. Then audition for the fall lab show in August, or volunteer for crew.",
+   "facts": [
+    {
+     "claim": "Any Duke student can join.",
+     "evidence": "all other Duke students can join as well",
+     "url": "https://theaterstudies.duke.edu/academics/duke-players",
+     "status": "verified-current",
+     "applies": "2026-27"
+    },
+    {
+     "claim": "It produces a lab show each semester plus an O Show.",
+     "evidence": "Duke Players also produces one lab production each semester as well as an Orientation Show (O Show).",
+     "url": "https://theaterstudies.duke.edu/academics/duke-players",
+     "status": "verified-current",
+     "applies": "2026-27"
+    },
+    {
+     "claim": "Members run auditions and work on production crews.",
+     "evidence": "Its members support the department's productions by running auditions and working on production crews.",
+     "url": "https://theaterstudies.duke.edu/academics/duke-players",
+     "status": "verified-current",
+     "applies": "2026-27"
+    }
+   ]
+  },
+  {
+   "tradeoffs": "",
+   "gaps": "Current openings, pay rate and whether you need work-study eligibility were not found.",
+   "id": "theater-operations-shop-jobs",
+   "title": "Scene and costume shops: paid student jobs and backstage training",
+   "kind": "role",
+   "summary": "Duke's scene and costume shops in the Bryan Center hire student workers, including work-study students, to build sets and costumes for the mainstage shows. In 2019 each shop had about 10 student workers. This is paid backstage experience. Unpaid crew for H'n'H and Duke Players is the other route.",
+   "entry": "application",
+   "timing": "Not documented. Ask at the start of a semester.",
+   "time": "",
+   "cost": "Paid. The rate was not found.",
+   "howToJoin": "Contact Theater Studies or the Theater Operations shop managers, and check Duke student employment listings for shop positions. Taking THEATRST 226S (World Building for the Theater) also puts you on mainstage builds.",
+   "facts": [
+    {
+     "claim": "The costume shop manager builds garments alongside work-study students.",
+     "evidence": "making garments alongside work-study students",
+     "url": "https://today.duke.edu/2024/06/duke-workday-working-hand-hand-students-create-theatrical-performances",
+     "status": "verified-current",
+     "applies": "2024"
+    },
+    {
+     "claim": "In 2019 the costume shop had 10 student employees.",
+     "evidence": "She also oversees 10 student employees who help with costume construction",
+     "url": "https://www.today.duke.edu/2019/11/department-spotlight-show-must-go-theater-operations",
+     "status": "historical",
+     "applies": "2019"
+    },
+    {
+     "claim": "Theater Operations works with nine venues across Duke.",
+     "evidence": "Now, Theater Operations works with nine venues across Duke.",
+     "url": "https://www.today.duke.edu/2019/11/department-spotlight-show-must-go-theater-operations",
+     "status": "historical",
+     "applies": "2019"
+    }
+   ]
+  },
+  {
+   "tradeoffs": "",
+   "gaps": "Meeting schedule not found.",
+   "id": "freewater-productions",
+   "title": "Freewater Productions (DUU student film company)",
+   "kind": "group",
+   "summary": "Freewater Productions is a Duke University Union (DUU) committee and Duke's only student-run film production company. It provides equipment, training and a peer community for making short films. No experience is needed. Its films are shown at Freewater Squared, a joint showcase with Freewater Presentations, the DUU committee that screens a blockbuster film on campus every week.",
+   "entry": "open",
+   "timing": "Not documented.",
+   "time": "",
+   "cost": "Equipment is provided.",
+   "howToJoin": "Email the Freewater Productions committee address listed on duuke.org/committees. Its FAQ is at sites.duke.edu/freewaterproductions/faq/.",
+   "facts": [
+    {
+     "claim": "Freewater Productions calls itself Duke's only student-run film production company.",
+     "evidence": "Freewater Productions is Duke University's foremost and only student-run film production company.",
+     "url": "https://duuke.org/committees/",
+     "status": "verified-current",
+     "applies": "2026-27"
+    },
+    {
+     "claim": "No experience is needed.",
+     "evidence": "No experience is necessary, nor any desire to work in the film industry.",
+     "url": "https://duuke.org/committees/",
+     "status": "verified-current",
+     "applies": "2026-27"
+    },
+    {
+     "claim": "Freewater Presentations shows a blockbuster film on campus every week.",
+     "evidence": "brings blockbuster films to Duke's campus every week",
+     "url": "https://duuke.org/?p=29407",
+     "status": "verified-current",
+     "applies": "2026"
+    }
+   ]
+  },
+  {
+   "tradeoffs": "",
+   "gaps": "How selective each committee is was not documented. Some may run fall applications.",
+   "id": "duu-arts-committees",
+   "title": "Duke University Union arts committees: Coffeehouse, Jazz@, Small Town Records, VisArts, Speakers & Stage",
+   "kind": "group",
+   "summary": "The Duke University Union (DUU) runs 18 student committees that together put on more than 200 events a year. Several are arts-related: VisArts (visual art), Coffeehouse (a Duke venue since 1981), Jazz@ (weekly jazz), Small Town Records (Duke's student record label), Speakers & Stage, and Campus Concerts. Committee members plan and produce events rather than perform, which builds producing experience early.",
+   "entry": "open",
+   "timing": "Not documented. Most committees list a contact email rather than an application cycle.",
+   "time": "",
+   "cost": "",
+   "howToJoin": "Email the committee's address listed on duuke.org/committees.",
+   "facts": [
+    {
+     "claim": "Speakers & Stage is open to all students.",
+     "evidence": "The committee is open to all students.",
+     "url": "https://duuke.org/committees/",
+     "status": "verified-current",
+     "applies": "2026-27"
+    },
+    {
+     "claim": "VisArts welcomes anyone artistically inclined.",
+     "evidence": "If you are artistically inclined in any way, come to join us!",
+     "url": "https://duuke.org/committees/",
+     "status": "verified-current",
+     "applies": "2026-27"
+    },
+    {
+     "claim": "Jazz@ is DUU's weekly jazz committee.",
+     "evidence": "Jazz@ is DUU’s weekly jazz programming committee.",
+     "url": "https://duuke.org/committees/",
+     "status": "verified-current",
+     "applies": "2026-27"
+    },
+    {
+     "claim": "The Coffeehouse has operated since 1981.",
+     "evidence": "The Coffeehouse has been a Duke staple since 1981.",
+     "url": "https://duuke.org/committees/",
+     "status": "verified-current",
+     "applies": "2026-27"
+    }
+   ]
+  },
+  {
+   "tradeoffs": "",
+   "gaps": "Audition timing, troupe size and other comedy or sketch groups were not verified.",
+   "id": "duke-university-improv",
+   "title": "Duke University Improv (DUI)",
+   "kind": "group",
+   "summary": "Duke University Improv (DUI) is a student improv comedy troupe. It puts on a longform show at the end of each semester. No audition details were found. Treat it as an option to look into at the fall activities fair, not as a verified opportunity.",
+   "entry": "audition",
+   "timing": "Unknown.",
+   "time": "",
+   "cost": "",
+   "howToJoin": "Look for DUI at the activities fair or on DukeGroups.",
+   "facts": [
+    {
+     "claim": "DUI puts on an end-of-semester longform show.",
+     "evidence": "Duke University Improv's longform show at the end of the end of the semester.",
+     "url": "https://students.duke.edu/events/duis-little-big-show/",
+     "status": "verified-current",
+     "applies": "undated event page"
+    }
+   ]
+  },
+  {
+   "tradeoffs": "Two evening rehearsals a week is a steady commitment, and it overlaps with typical H'n'H and a cappella rehearsal times.",
+   "gaps": "Jazz and Opera Theater audition specifics were not read.",
+   "id": "music-department-ensembles",
+   "title": "Music Department ensembles: orchestra, wind symphony, jazz, chorale, chamber music",
+   "kind": "group",
+   "summary": "The Music Department's seven ensembles are open to any student by audition, cost nothing, and don't require lessons. They are Chamber Music, Chinese Music Ensemble, Chorale, Jazz, Opera Theater, Symphony Orchestra and Wind Symphony. The Wind Symphony is mostly non-majors and rehearses Tuesday and Thursday, 7:30-9:30 p.m. The Symphony Orchestra has 80-100 players and rehearses Monday and Wednesday evenings. Most auditions happen in the first week of fall classes.",
+   "entry": "audition",
+   "timing": "For fall 2026, most instrumental auditions ran August 24-27. Chamber music for spring 2027 auditioned December 3, 2026.",
+   "time": "Wind Symphony: Tue/Thu 7:30-9:30 p.m. Symphony Orchestra: Mon/Wed 7:30-9:30 p.m.",
+   "cost": "No ensemble fee.",
+   "howToJoin": "Check music.duke.edu/lessons/auditions-schedule in August. Prepare 3-4 minutes of music and expect sight-reading.",
+   "facts": [
+    {
+     "claim": "Joining an ensemble costs nothing.",
+     "evidence": "There is no additional fee to join a departmental ensemble.",
+     "url": "https://music.duke.edu/ensembles",
+     "status": "verified-current",
+     "applies": "2026-27"
+    },
+    {
+     "claim": "You don't need to be a music major or minor.",
+     "evidence": "You don't have to major or minor in Music to audition.",
+     "url": "https://music.duke.edu/ensembles",
+     "status": "verified-current",
+     "applies": "2026-27"
+    },
+    {
+     "claim": "The Wind Symphony is primarily non-majors.",
+     "evidence": "Open to all Duke students by audition",
+     "url": "https://music.duke.edu/ensembles/wind-symphony",
+     "status": "verified-current",
+     "applies": "2026-27"
+    },
+    {
+     "claim": "The orchestra has 80-100 players.",
+     "evidence": "numbers some 80-100 players and draws its membership almost entirely from the student body",
+     "url": "https://music.duke.edu/ensembles/symphony-orchestra",
+     "status": "verified-current",
+     "applies": "2026-27"
+    },
+    {
+     "claim": "Fall 2026 instrumental auditions were held on August 24.",
+     "evidence": "Monday, Aug. 24",
+     "url": "https://music.duke.edu/lessons/auditions-schedule",
+     "status": "historical",
+     "applies": "Fall 2026"
+    }
+   ]
+  },
+  {
+   "tradeoffs": "The spring break tour competes with spring break service trips and research.",
+   "gaps": "Tour cost not found.",
+   "id": "duke-chorale",
+   "title": "Duke Chorale",
+   "kind": "group",
+   "summary": "The Duke Chorale is a 55-voice student choir. Any undergraduate or graduate student may audition. It rehearses Tuesday 7-9 p.m. and Thursday 7-8:30 p.m., and traditionally tours over spring break. Auditions ran August 24 to September 3 for fall 2026.",
+   "entry": "audition",
+   "timing": "At the start of fall: August 24-September 3 in 2026, with open rehearsals August 25 and 27.",
+   "time": "About 3.5 hours of rehearsal a week, plus a spring break tour.",
+   "cost": "No ensemble fee. Tour costs were not documented.",
+   "howToJoin": "Attend a Chorale open rehearsal in the first week, then book an audition through the music department schedule.",
+   "facts": [
+    {
+     "claim": "Any undergraduate or graduate student may audition.",
+     "evidence": "Any interested undergraduate and graduate students are encouraged to audition.",
+     "url": "https://music.duke.edu/ensembles/chorale",
+     "status": "verified-current",
+     "applies": "2026-27"
+    },
+    {
+     "claim": "It rehearses Tuesday and Thursday evenings.",
+     "evidence": "Chorale: Tuesday, 7-9 pm & Thursday 7-8:30 pm",
+     "url": "https://music.duke.edu/ensembles/chorale",
+     "status": "verified-current",
+     "applies": "2026-27"
+    },
+    {
+     "claim": "It tours over spring break.",
+     "evidence": "the Chorale has a long-standing tradition of touring during Duke's Spring Break.",
+     "url": "https://music.duke.edu/ensembles/chorale",
+     "status": "verified-current",
+     "applies": "ongoing"
+    },
+    {
+     "claim": "Fall 2026 auditions ran from late August into September.",
+     "evidence": "Monday, Aug. 24 - Thursday, Sept. 3",
+     "url": "https://music.duke.edu/lessons/auditions-schedule",
+     "status": "historical",
+     "applies": "Fall 2026"
+    }
+   ]
+  },
+  {
+   "tradeoffs": "Singing every Sunday morning is a weekly commitment that falls on weekends.",
+   "gaps": "Choir size and rehearsal time were not verified on the page read.",
+   "id": "duke-chapel-choir",
+   "title": "Duke Chapel Choir",
+   "kind": "group",
+   "summary": "The Duke Chapel Choir sings at Sunday morning services in Duke Chapel. Its members include students, faculty, staff and community members, and it has performed Handel's Messiah every Advent since 1933. Auditions are held at the start of the academic year or by appointment, and it is a good fit if you want an intergenerational community.",
+   "entry": "audition",
+   "timing": "For fall 2026, auditions were held on August 19 and 23 and from August 20 to September 9, for new singers only. Mid-year auditions are available by appointment.",
+   "time": "Weekly rehearsals plus Sunday services. Rehearsal times were not documented.",
+   "cost": "",
+   "howToJoin": "Email chapelmusic@duke.edu or sign up through the music department audition schedule in August.",
+   "facts": [
+    {
+     "claim": "Membership is open by audition to students and the wider community.",
+     "evidence": "Membership in the choir is open to students, faculty, staff, and community members by audition.",
+     "url": "https://chapel.duke.edu/sacred-music-arts/music-worship/chapel-choir/",
+     "status": "verified-current",
+     "applies": "ongoing"
+    },
+    {
+     "claim": "Auditions are held at the start of the academic year.",
+     "evidence": "Auditions are held at the beginning of the academic year.",
+     "url": "https://chapel.duke.edu/sacred-music-arts/music-worship/chapel-choir/",
+     "status": "verified-current",
+     "applies": "ongoing"
+    },
+    {
+     "claim": "The choir leads Sunday morning worship.",
+     "evidence": "leads the music in worship services at Duke Chapel on Sunday mornings",
+     "url": "https://chapel.duke.edu/sacred-music-arts/music-worship/chapel-choir/",
+     "status": "verified-current",
+     "applies": "ongoing"
+    }
+   ]
+  },
+  {
+   "tradeoffs": "",
+   "gaps": "Current group count, voice-part makeup of each group, audition dates and dues were not verified.",
+   "id": "a-cappella-groups",
+   "title": "Duke a cappella groups",
+   "kind": "group",
+   "summary": "The Music Department lists nine a cappella groups: Deja Blue, Duke Amandla Chorus, Lady Blue, Out of the Blue, The Pitchforks, Rhythm & Blue, Something Borrowed Something Blue, Speak of the Devil and Temptasians. A Duke events page describes a fall orientation showcase featuring 'all seven' groups, so the exact number currently active is unclear. Older reporting describes auditions at the start of fall with up to three rounds.",
+   "entry": "audition",
+   "timing": "Auditions are at the start of fall, after the orientation showcase. Current dates were not found.",
+   "time": "Not documented.",
+   "cost": "Not documented. Some groups may charge dues or tour costs.",
+   "howToJoin": "Go to the a cappella orientation show, then sign up for auditions with the groups that fit your voice part and style.",
+   "facts": [
+    {
+     "claim": "The Music Department says Duke has nine a cappella groups.",
+     "evidence": "Duke has nine a cappella groups on campus.",
+     "url": "https://music.duke.edu/undergraduate/current-students/performance-opportunities",
+     "status": "verified-current",
+     "applies": "undated page"
+    },
+    {
+     "claim": "A fall orientation showcase features 'all seven' a cappella groups.",
+     "evidence": "This high-energy fall showcase features all seven of Duke's a cappella groups",
+     "url": "https://students.duke.edu/events/a-cappella-orientation-show/",
+     "status": "verified-current",
+     "applies": "undated, fall"
+    },
+    {
+     "claim": "The Pitchforks, founded in 1979, are Duke's oldest group, and Rhythm & Blue (1992) is the only Duke group to have competed at the ICCAs.",
+     "evidence": "Pitchforks ... founded in 1979 ... Rhythm and Blue ... founded in 1992",
+     "url": "https://www.dukechronicle.com/article/2024/01/010923-a-guide-to-duke-a-cappella",
+     "status": "historical",
+     "applies": "Jan 2024 (search excerpt; page blocked)"
+    },
+    {
+     "claim": "In 2013 most groups held up to three audition rounds.",
+     "evidence": "Most groups held up to three rounds of auditions",
+     "url": "https://www.dukechronicle.com/article/2013/09/can-you-be-pitch-perfect",
+     "status": "historical",
+     "applies": "2013 (search excerpt)"
+    }
+   ]
+  },
+  {
+   "tradeoffs": "Voice lessons support musical theater auditions directly but cost several hundred dollars a semester. Creative Arts Grants (up to $500) can only be used for supplies and equipment for qualifying projects, not lesson fees, so don't count on them to cover the fee.",
+   "gaps": "The voice lesson fee is listed separately and was not captured. Whether financial aid covers lesson fees was not checked.",
+   "id": "music-lessons-non-majors",
+   "title": "Private music lessons for non-majors (fees)",
+   "kind": "course",
+   "summary": "Non-majors can take for-credit private lessons, but they pay a fee and need to pass a competitive audition at the start of the semester. Fees per semester are $435 for weekly half-hour lessons (0.25 credit), $870 for one-hour lessons (0.5 credit) and $218 for group lessons. Students who take five or more semesters of lessons must also complete an academic music course.",
+   "entry": "audition",
+   "timing": "Auditions are in the first week of each semester. For spring 2027, piano lessons audition January 6 and voice January 7.",
+   "time": "Weekly half-hour or one-hour lessons.",
+   "cost": "$218 group, $435 half-hour, $870 one-hour, per semester. The fee is non-refundable after drop/add.",
+   "howToJoin": "Check music.duke.edu/lessons/auditions-schedule, audition, receive a permission number, then enroll in the MUSIC 103-107 or 203-208 series.",
+   "facts": [
+    {
+     "claim": "Half-hour lessons cost $435 per semester.",
+     "evidence": "MUSIC 103-107 (except Voice) (half hour), 0.25 course credit. Fee per semester: $435",
+     "url": "https://music.duke.edu/lessons",
+     "status": "verified-current",
+     "applies": "2026-27"
+    },
+    {
+     "claim": "One-hour lessons cost $870 per semester.",
+     "evidence": "MUSIC 203-208 (one hour), 0.5 course credit. Fee per semester: $870",
+     "url": "https://music.duke.edu/lessons",
+     "status": "verified-current",
+     "applies": "2026-27"
+    },
+    {
+     "claim": "Non-majors may take lessons.",
+     "evidence": "You don't have to be a Music major/minor to take lessons.",
+     "url": "https://music.duke.edu/lessons",
+     "status": "verified-current",
+     "applies": "2026-27"
+    },
+    {
+     "claim": "Spring 2027 voice lesson auditions are January 7.",
+     "evidence": "Thursday, Jan. 7",
+     "url": "https://music.duke.edu/lessons/auditions-schedule",
+     "status": "verified-current",
+     "applies": "Spring 2027"
+    }
+   ]
+  },
+  {
+   "tradeoffs": "",
+   "gaps": "No current (2026) practice-room policy was found. The Arts Annex also has rehearsal space, but music practice rooms there were not verified.",
+   "id": "practice-rooms",
+   "title": "Practice and rehearsal rooms (Biddle Music Building)",
+   "kind": "venue",
+   "summary": "Practice rooms were open to all Duke students without lessons or ensemble enrollment under 2021 guidelines; that is the latest written policy found. Students can book chamber rehearsal rooms in Biddle through 25Live with Duke ID access. Several rooms have grand pianos, and the Nelson Music Room is bookable after 5 p.m.",
+   "entry": "open",
+   "timing": "Year-round during the semester.",
+   "time": "",
+   "cost": "Free.",
+   "howToJoin": "Log in to 25Live with Duke SSO and search 'Biddle'. Questions go to the music department room scheduler.",
+   "facts": [
+    {
+     "claim": "Practice rooms were open to all students (2021 guidelines).",
+     "evidence": "Practice rooms will be open to all Duke students. You do not need to be enrolled in lessons or in an ensemble",
+     "url": "https://music.duke.edu/sites/music.duke.edu/files/documents/PRACTICE%20ROOM%20GUIDELINES%20FALL%202021.pdf",
+     "status": "historical",
+     "applies": "Fall 2021"
+    },
+    {
+     "claim": "Students can reserve chamber rehearsal rooms through 25Live.",
+     "evidence": "Below are the rooms students can reserve for chamber music rehearsals without faculty.",
+     "url": "https://music.duke.edu/sites/music.duke.edu/files/documents/Booking_Rehearsal_Rooms.pdf",
+     "status": "unverified",
+     "applies": "undated PDF"
+    },
+    {
+     "claim": "Biddle 086, 101 and 104 have grand pianos.",
+     "evidence": "Rooms with grand piano 1. Biddle 086 2. Biddle 101 3. Biddle 104",
+     "url": "https://music.duke.edu/sites/music.duke.edu/files/documents/Booking_Rehearsal_Rooms.pdf",
+     "status": "unverified",
+     "applies": "undated PDF"
+    }
+   ]
+  },
+  {
+   "tradeoffs": "",
+   "gaps": "No spring 2027 audition post had been published as of this check.",
+   "id": "dance-program-concerts",
+   "title": "Duke Dance Program: classes and concerts open to all students",
+   "kind": "program",
+   "summary": "Every Dance Program course is open to all students, at levels from beginner to advanced, and each class earns half a credit. Performing in the program's concerts (November Dances in the fall, Spring Dances in April) works through performance courses. You audition for the course and get a permission number to enroll. Student choreographers can also audition their own work.",
+   "entry": "audition",
+   "timing": "Spring concert auditions are in the first week of January. For spring 2026 they ran January 7-8 by genre: modern, African, hip-hop, ballet and jazz. Fall concert auditions are at the start of fall.",
+   "time": "A performance course plus rehearsals.",
+   "cost": "Tuition only. The concerts have been free.",
+   "howToJoin": "Watch danceprogram.duke.edu/news for each semester's audition post. Audition for the genre course you want, then register with the permission number you receive.",
+   "facts": [
+    {
+     "claim": "All dance courses are open to all students.",
+     "evidence": "All of our dance courses are open to all students--whether they major or minor in dance or not.",
+     "url": "https://danceprogram.duke.edu/undergraduate/prospective-students/faqs",
+     "status": "verified-current",
+     "applies": "ongoing"
+    },
+    {
+     "claim": "Classes range from beginner to advanced.",
+     "evidence": "These classes range from beginner to advanced",
+     "url": "https://danceprogram.duke.edu/undergraduate/prospective-students/faqs",
+     "status": "verified-current",
+     "applies": "ongoing"
+    },
+    {
+     "claim": "Auditions lead to a permission number for the performance course.",
+     "evidence": "After each audition, students will receive a permission number to register for the course.",
+     "url": "https://danceprogram.duke.edu/news/auditions-spring-dances-concert-2026",
+     "status": "historical",
+     "applies": "Spring 2026"
+    },
+    {
+     "claim": "The spring 2026 concert was April 17-18 in the Ruby's von der Heyden Theater.",
+     "evidence": "will take place April 17 and 18 in Von Der Heyden Theater, Rubenstein Arts Center",
+     "url": "https://danceprogram.duke.edu/news/auditions-spring-dances-concert-2026",
+     "status": "historical",
+     "applies": "Spring 2026"
+    },
+    {
+     "claim": "The program welcomes students of any experience level.",
+     "evidence": "We welcome all students, regardless of the extent of their experience in dance.",
+     "url": "https://danceprogram.duke.edu/about-us",
+     "status": "verified-current",
+     "applies": "ongoing"
+    }
+   ]
+  },
+  {
+   "tradeoffs": "",
+   "gaps": "No official list of groups or audition calendar was found. The Chronicle was blocked, so the facts above come from search excerpts.",
+   "id": "student-dance-groups",
+   "title": "Student-run dance groups (Defining Movement, Dhamaka, Sabrosura, Duke Chinese Dance and others)",
+   "kind": "group",
+   "summary": "Duke has many student dance groups separate from the Dance Program. Defining Movement is multicultural, Dhamaka does bhangra and Sabrosura does Latin dance; others include Duke Chinese Dance, Embodiment and Street Medicine. Several are beginner-friendly: in 2024 Sabrosura said most of its roughly 40 members started with little or no Latin dance experience. No current audition dates were found. Expect fall tryouts and showcases such as Converge.",
+   "entry": "audition",
+   "timing": "Unknown. Most groups probably hold tryouts in early fall; this is inferred, not verified.",
+   "time": "",
+   "cost": "",
+   "howToJoin": "Find the groups at the fall activities fair or on their Instagram accounts, and go to their tryout or info sessions.",
+   "facts": [
+    {
+     "claim": "Sabrosura: most members arrive with no Latin dance experience.",
+     "evidence": "A lot of our dancers have come in with zero experience.",
+     "url": "https://www.dukechronicle.com/article/2024/04/duke-university-dancing-at-duke-an-interview-with-duke-sabrosura",
+     "status": "student-opinion",
+     "applies": "April 2024 (search excerpt)"
+    },
+    {
+     "claim": "Defining Movement was founded to promote diversity through dance.",
+     "evidence": "founded 23 years ago by some dancers on campus who felt they needed a space to promote diversity",
+     "url": "https://dukechronicle.com/article/2024/04/duke-university-dancing-at-duke-an-interview-with-defining-movement",
+     "status": "student-opinion",
+     "applies": "April 2024 (search excerpt)"
+    },
+    {
+     "claim": "Dhamaka is a bhangra team founded in 2003 that teaches newcomers.",
+     "evidence": "many people who join Dhamaka and didn't know dance at all learn how to dance",
+     "url": "https://dukechronicle.com/article/2024/04/duke-university-dancing-at-duke-an-interview-with-dhamaka",
+     "status": "student-opinion",
+     "applies": "April 2024 (search excerpt)"
+    },
+    {
+     "claim": "A Dance Program bio names Embodiment Contemporary Dance and Defining Movement as campus groups.",
+     "evidence": "Embodiment Contemporary Dance and Defining Movement Multicultural Group",
+     "url": "https://danceprogram.duke.edu/sites/danceprogram.duke.edu/files/documents/FINAL.Program%20Spring%202026_v2.pdf",
+     "status": "unverified",
+     "applies": "Spring 2026 program (search excerpt)"
+    }
+   ]
+  },
+  {
+   "tradeoffs": "It is a short trip from main campus, and evening hours fit a busy schedule.",
+   "gaps": "The workshop prerequisites come from search excerpts of older event pages, not a current policy page.",
+   "id": "arts-annex",
+   "title": "Duke Arts Annex: free studio space and materials",
+   "kind": "venue",
+   "summary": "The Arts Annex at 404 Gattis Street is the main place to make visual art at Duke without being in a class. Studio use and materials are free for current students. It has ceramics, screen printing and visual arts studios. The ceramics wheels and print studio require a training workshop first. The Art department says studio workspace outside class is available only here.",
+   "entry": "open",
+   "timing": "Tuesday-Friday 3-9 p.m. and weekends 10 a.m.-6 p.m., per the current page; older pages list different hours. Closed Mondays and during breaks.",
+   "time": "Drop-in.",
+   "cost": "Free for current Duke students, including materials.",
+   "howToJoin": "Drop in during open hours. Take the introductory ceramics or screen-printing workshop to get access to the wheels or print studio.",
+   "facts": [
+    {
+     "claim": "Admission and materials are free to current students.",
+     "evidence": "Admission and materials are free to all current Duke students.",
+     "url": "https://arts.duke.edu/places/arts-annex/",
+     "status": "verified-current",
+     "applies": "2026-27"
+    },
+    {
+     "claim": "It houses ceramics, screen printing and visual arts studios.",
+     "evidence": "studio arts (including ceramics, screen printing, and visual arts)",
+     "url": "https://arts.duke.edu/places/arts-annex/",
+     "status": "verified-current",
+     "applies": "2026-27"
+    },
+    {
+     "claim": "Outside class, student studio space is only at the Annex.",
+     "evidence": "studio workspace is available, exclusively for students' use, in the Arts Annex building",
+     "url": "https://aahvs.duke.edu/undergraduate/faqs",
+     "status": "verified-current",
+     "applies": "ongoing"
+    }
+   ]
+  },
+  {
+   "tradeoffs": "",
+   "gaps": "The 2026-27 schedule was not checked.",
+   "id": "duke-arts-create",
+   "title": "Duke Arts Create workshops (free)",
+   "kind": "program",
+   "summary": "Duke Arts runs free, hands-on art workshops each semester for all skill levels, covering painting, drawing, ceramics, printmaking, and sewing and textiles. Registration opens the Friday before each class, and spots fill quickly. These workshops are also how you get trained for Arts Annex equipment.",
+   "entry": "open",
+   "timing": "Schedules are posted on arts.duke.edu at the start of each month during the semester.",
+   "time": "Single sessions.",
+   "cost": "Free.",
+   "howToJoin": "Check the arts.duke.edu events calendar and register the Friday before the workshop.",
+   "facts": [
+    {
+     "claim": "The workshops are free.",
+     "evidence": "free art workshops for the Duke community",
+     "url": "https://today.duke.edu/2024/01/let-your-creativity-shine-through-duke-arts-and-innovation-co-lab-workshops",
+     "status": "historical",
+     "applies": "Jan 2024"
+    },
+    {
+     "claim": "Registration opens the Friday before each class.",
+     "evidence": "registration opens on the Friday preceding each class",
+     "url": "https://today.duke.edu/2024/01/let-your-creativity-shine-through-duke-arts-and-innovation-co-lab-workshops",
+     "status": "historical",
+     "applies": "Jan 2024"
+    }
+   ]
+  },
+  {
+   "tradeoffs": "",
+   "gaps": "Student reservation rules for undergraduate groups were not read directly.",
+   "id": "rubenstein-arts-center",
+   "title": "Rubenstein Arts Center (the Ruby)",
+   "kind": "venue",
+   "summary": "The Ruby, opened in 2018, is Duke's main arts building. It has the von der Heyden Studio Theater, a film theater, dance studios, flexible project studios, a gallery and an Innovation Co-Lab makerspace. Hoof 'n' Horn and the Dance Program perform there. Students can book some spaces through the Ruby's student reservations process.",
+   "entry": "open",
+   "timing": "Monday-Friday 10 a.m.-8 p.m., weekends 1-6 p.m.",
+   "time": "",
+   "cost": "Free to enter.",
+   "howToJoin": "Use 'Book a Space' on arts.duke.edu. Dance studio requests need approval, and Dance Program needs take priority.",
+   "facts": [
+    {
+     "claim": "The Ruby opened in 2018.",
+     "evidence": "opened in 2018",
+     "url": "https://arts.duke.edu/places/rubenstein-arts-center/",
+     "status": "verified-current",
+     "applies": "ongoing"
+    },
+    {
+     "claim": "It contains the von der Heyden Studio Theater and a film theater.",
+     "evidence": "the von der Heyden Studio Theater, a film screening theater",
+     "url": "https://arts.duke.edu/places/rubenstein-arts-center/",
+     "status": "verified-current",
+     "applies": "ongoing"
+    },
+    {
+     "claim": "Building hours are 10-8 on weekdays.",
+     "evidence": "Monday through Friday: 10am-8pm",
+     "url": "https://arts.duke.edu/places/rubenstein-arts-center/",
+     "status": "verified-current",
+     "applies": "2026-27"
+    }
+   ]
+  },
+  {
+   "tradeoffs": "",
+   "gaps": "Which semester each course is offered, and any lab or studio fees, were not verified.",
+   "id": "studio-art-courses",
+   "title": "Studio art courses open to first-years (no portfolio)",
+   "kind": "course",
+   "summary": "You don't need a portfolio to take a visual arts class. Introductory studio courses include ARTSVIS 199 Drawing, 120 Compositional Painting, 124L Ceramics, 115S Black and White Photography, 119S Digital Photography, 107L Fundamentals of Art and Design and 130 Experimental Drawing. First-year seminars include ARTSVIS 89S and 190FS. Printmaking starts at the 200 level (224 Silkscreen, 226 Relief and Monotype). Most of these courses carry the ALP (Arts, Literature & Performance) area code, many also carry the CE code, and Arts Annex workshops are the free option if you aren't enrolled.",
+   "entry": "course",
+   "timing": "Register in DukeHub. Seats are limited.",
+   "time": "",
+   "cost": "Tuition. Studio fees were not documented.",
+   "howToJoin": "Search ARTSVIS in DukeHub. The first-year seminar (89S/190FS) is the most protected entry point.",
+   "facts": [
+    {
+     "claim": "No portfolio is needed for visual arts classes.",
+     "evidence": "Do I need to present a portfolio to enroll in a visual arts class? ... No.",
+     "url": "https://aahvs.duke.edu/undergraduate/faqs",
+     "status": "verified-current",
+     "applies": "ongoing"
+    },
+    {
+     "claim": "ARTSVIS 199 is a Drawing course and 124L is Ceramics.",
+     "evidence": "ARTSVIS 199: Drawing ... ARTSVIS 124L: Ceramics",
+     "url": "https://aahvs.duke.edu/courses/visual-arts",
+     "status": "verified-current",
+     "applies": "current listing"
+    },
+    {
+     "claim": "Printmaking courses start at the 200 level.",
+     "evidence": "ARTSVIS 224, Printmaking: Silkscreen ... ARTSVIS 226, Printmaking: Relief and Monotype",
+     "url": "https://aahvs.duke.edu/courses/visual-arts",
+     "status": "verified-current",
+     "applies": "current listing"
+    }
+   ]
+  },
+  {
+   "tradeoffs": "",
+   "gaps": "The MUSE deadline (September 13, 2026) came from a search summary and was not seen on the page read.",
+   "id": "nasher-museum",
+   "title": "Nasher Museum of Art: free admission, MUSE board, paid gallery guide jobs, internships",
+   "kind": "venue",
+   "summary": "The Nasher is Duke's art museum, and admission is free for everyone. Students can join MUSE, the undergraduate student board that plans student parties and finals study halls; its application deadline is in September. Students can also work as paid Student Gallery Guides (applications currently closed), take the ARTHIST 310/311 internship practicums for credit, or apply for paid summer internships. The summer 2027 call opens January 29.",
+   "entry": "application",
+   "timing": "MUSE applies in September (the 2026 deadline was September 13). Summer 2027 internship call: January 29. Gallery guide applications are currently closed.",
+   "time": "Gallery guides: about 5 hours a week, per the 2026 job description.",
+   "cost": "Free admission.",
+   "howToJoin": "Visit any time. For MUSE or gallery guide roles, watch nasher.duke.edu/duke-students and contact the Student Engagement coordinator.",
+   "facts": [
+    {
+     "claim": "Admission is free.",
+     "evidence": "Free admission for all.",
+     "url": "https://nasher.duke.edu/visitor-info/duke-community/",
+     "status": "verified-current",
+     "applies": "2026"
+    },
+    {
+     "claim": "MUSE is the museum's undergraduate student voice.",
+     "evidence": "serves as the museum's undergraduate student voice of and for the Nasher Museum",
+     "url": "https://nasher.duke.edu/duke-students/nasher-muse/",
+     "status": "verified-current",
+     "applies": "2026-27"
+    },
+    {
+     "claim": "Gallery guide is an hourly paid job.",
+     "evidence": "This is an hourly paid position.",
+     "url": "https://nasher.duke.edu/duke-students/internships/",
+     "status": "verified-current",
+     "applies": "2026-27"
+    },
+    {
+     "claim": "The summer 2027 internship call posts January 29.",
+     "evidence": "Summer 2027 call for applications will be posted on Friday, January 29th.",
+     "url": "https://nasher.duke.edu/duke-students/internships/",
+     "status": "verified-current",
+     "applies": "Summer 2027"
+    }
+   ]
+  },
+  {
+   "tradeoffs": "",
+   "gaps": "How to join the editorial staff and the current deadline were not verified. dukearchive.org was not fetched.",
+   "id": "the-archive",
+   "title": "The Archive: Duke's undergraduate literary magazine (since 1887)",
+   "kind": "group",
+   "summary": "The Archive is Duke's oldest literary magazine. It was founded in 1887 as the Trinity Archive and publishes twice a year. It accepts poems, short stories, photography, paintings and dramatic monologues from undergraduates. Submissions are emailed, and anything received after the fall deadline is considered for the spring issue.",
+   "entry": "application",
+   "timing": "Submissions are open year-round. Fall deadlines have been in early December.",
+   "time": "",
+   "cost": "Free.",
+   "howToJoin": "Email your work to the submission address listed by the English department (dukearchive@gmail.com). For staff positions, check dukearchive.org.",
+   "facts": [
+    {
+     "claim": "It is Duke's oldest literary magazine.",
+     "evidence": "Duke's oldest literary magazine",
+     "url": "https://english.duke.edu/events/duke-archives-magazine-submission-and-fall-deadline",
+     "status": "verified-current",
+     "applies": "undated event"
+    },
+    {
+     "claim": "It accepts poetry, fiction, visual art and monologues.",
+     "evidence": "poems, short stories, photography, paintings, or dramatic monologues",
+     "url": "https://english.duke.edu/events/duke-archives-magazine-submission-and-fall-deadline",
+     "status": "verified-current",
+     "applies": "undated event"
+    },
+    {
+     "claim": "Founded in 1887 and published biannually.",
+     "evidence": "established in 1887",
+     "url": "https://english.duke.edu/news/undergraduates-heres-where-you-can-submit-your-creative-writing-publication",
+     "status": "historical",
+     "applies": "Nov 2020"
+    }
+   ]
+  },
+  {
+   "tradeoffs": "",
+   "gaps": "Workshop caps and whether intermediate workshops require a writing sample were not verified. Prize amounts are not listed.",
+   "id": "creative-writing-minor-and-prizes",
+   "title": "Creative writing minor, workshops and English department prizes",
+   "kind": "course",
+   "summary": "The creative writing minor takes five courses: usually ENGLISH 110S (Introduction to Creative Writing), two creative writing courses at the 200 level or above, one at the 300 level or above, and one other English course. No application is mentioned. English department writing contests in fiction, creative nonfiction and poetry are open to all undergraduates. The current deadline is March 1, 2027.",
+   "entry": "course",
+   "timing": "Contest deadline: March 1, 2027. Workshops vary by semester.",
+   "time": "Five courses.",
+   "cost": "",
+   "howToJoin": "Take ENGLISH 110S in your first year. Submit to the spring contests, which include the Anne Flexner, Reynolds Price and Academy of American Poets prizes.",
+   "facts": [
+    {
+     "claim": "The minor requires five courses.",
+     "evidence": "The minor in creative writing requires five courses.",
+     "url": "https://english.duke.edu/undergraduate/minor-creative-writing",
+     "status": "verified-current",
+     "applies": "current"
+    },
+    {
+     "claim": "ENGLISH 110S is the introductory course.",
+     "evidence": "ENGLISH 110S: Introduction to Creative Writing",
+     "url": "https://english.duke.edu/undergraduate/minor-creative-writing",
+     "status": "verified-current",
+     "applies": "current"
+    },
+    {
+     "claim": "The contests are open to all undergraduates.",
+     "evidence": "Contest is open to all Duke Undergraduates.",
+     "url": "https://english.duke.edu/undergraduate/contests-awards/creative-writing",
+     "status": "verified-current",
+     "applies": "2026-27"
+    },
+    {
+     "claim": "Contest entries are due March 1, 2027.",
+     "evidence": "Deadline March 1, 2027",
+     "url": "https://english.duke.edu/undergraduate/contests-awards/creative-writing",
+     "status": "verified-current",
+     "applies": "Spring 2027"
+    }
+   ]
+  },
+  {
+   "tradeoffs": "",
+   "gaps": "Whether students run the festival, and the 2025-27 schedule, were not verified.",
+   "id": "blackburn-literary-festival",
+   "title": "Blackburn Literary Festival and Reading Series",
+   "kind": "program",
+   "summary": "The English department runs the Blackburn Literary Festival with Duke Arts. It brings well-known writers to campus for themed, multi-day events with free public readings. The most recent edition confirmed is October 18-20, 2024, with Rachel Kushner, Claire Messud and Paul Yoon. The related Blackburn Reading Series brings in fiction writers and poets who also teach workshops.",
+   "entry": "open",
+   "timing": "Usually in the fall, but no 2025 or 2026 edition was confirmed.",
+   "time": "",
+   "cost": "Free public readings.",
+   "howToJoin": "Watch the English department events page. Ask the department whether students can help organize the festival.",
+   "facts": [
+    {
+     "claim": "The festival brings well-known writers for multi-day events.",
+     "evidence": "literary figures of renown to Duke for multi-day celebrations",
+     "url": "https://sites.duke.edu/blackburnliteraryfestival",
+     "status": "verified-current",
+     "applies": "2024 edition latest seen"
+    },
+    {
+     "claim": "The reading series began as a condensed visiting professorship in fall 2000.",
+     "evidence": "workshop-packed week",
+     "url": "https://english.duke.edu/research/blackburn-reading-series",
+     "status": "historical",
+     "applies": "2000-2018 listing"
+    }
+   ]
+  },
+  {
+   "tradeoffs": "Eligibility ends after your second year, so it's a first- or second-year opportunity. Priority has gone to Ethics & Society certificate students.",
+   "gaps": "The 2027 call was not yet posted.",
+   "id": "kenan-summer-fellows",
+   "title": "Kenan Summer Fellows (ethics, up to $5,000)",
+   "kind": "fund",
+   "summary": "Kenan Summer Fellows is a Kenan Institute for Ethics program for first- and second-year students. Fellows design an eight-week (300-hour) summer project about what living an ethical life means, with up to $5,000 in funding. Applications are due March 1. Projects can be creative or in the humanities as well as service-oriented.",
+   "entry": "application",
+   "timing": "Applications are due by midnight on March 1. You must be enrolled on campus in the spring.",
+   "time": "8 weeks / 300 hours in summer.",
+   "cost": "Funded, up to $5,000.",
+   "howToJoin": "Apply on kenan.ethics.duke.edu by March 1 of your first or second year.",
+   "facts": [
+    {
+     "claim": "It is open to first- and second-year students.",
+     "evidence": "Duke undergraduates who are in their first or second year of study at the time of application",
+     "url": "https://kenan.ethics.duke.edu/kenan-summer-fellows/",
+     "status": "verified-current",
+     "applies": "2026 cycle"
+    },
+    {
+     "claim": "Funding is up to $5,000.",
+     "evidence": "Up to $5,000 to support a project",
+     "url": "https://kenan.ethics.duke.edu/kenan-summer-fellows/",
+     "status": "verified-current",
+     "applies": "2026 cycle"
+    },
+    {
+     "claim": "The deadline is March 1.",
+     "evidence": "Applications are due by midnight on March 1.",
+     "url": "https://kenan.ethics.duke.edu/kenan-summer-fellows/",
+     "status": "verified-current",
+     "applies": "annual"
+    }
+   ]
+  },
+  {
+   "tradeoffs": "",
+   "gaps": "",
+   "id": "ethics-society-certificate",
+   "title": "Ethics & Society Certificate (Kenan Institute)",
+   "kind": "course",
+   "summary": "The Ethics & Society Certificate has two routes. The course-based pathway is six courses. The experiential pathway is four courses plus 150 hours of faculty-mentored research and 300 hours of community fieldwork. Experiential students must declare by drop/add of fall junior year, and the capstone (ETHICS 497S) is taken senior spring. It fits the user's medicine, global health and philosophy interests.",
+   "entry": "course",
+   "timing": "Experiential pathway: declare by fall drop/add of junior year.",
+   "time": "Four to six courses, plus experiences on the experiential track.",
+   "cost": "",
+   "howToJoin": "Take the Gateway course, then meet with the certificate director.",
+   "facts": [
+    {
+     "claim": "The course-based pathway is six courses.",
+     "evidence": "requires a total of six courses",
+     "url": "https://kenan.ethics.duke.edu/ethics-society-certificate/",
+     "status": "verified-current",
+     "applies": "current"
+    },
+    {
+     "claim": "The experiential pathway includes 300 hours of community fieldwork.",
+     "evidence": "300 hours of a non-credit, community-based field experience",
+     "url": "https://kenan.ethics.duke.edu/ethics-society-certificate/",
+     "status": "verified-current",
+     "applies": "current"
+    },
+    {
+     "claim": "Experiential students must declare by fall of junior year.",
+     "evidence": "Students must declare no later than the end of the drop/add period of the fall semester of junior year.",
+     "url": "https://kenan.ethics.duke.edu/ethics-society-certificate/",
+     "status": "verified-current",
+     "applies": "current"
+    }
+   ]
+  },
+  {
+   "tradeoffs": "",
+   "gaps": "ReMed's eligibility, timeline and application process were not read.",
+   "id": "kenan-other-programs",
+   "title": "Other Kenan Institute programs: Re-Imagining Medicine, Pursuing Purpose, Kenan Ethics LLC, FOCUS",
+   "kind": "program",
+   "summary": "The Kenan Institute also runs Re-Imagining Medicine (ReMed), which prepares students for work involving suffering and healing. That makes it directly relevant to a future physician. Its other programs are Pursuing Purpose (a spring seminar plus funded summer internship for sophomores and juniors), FOCUS clusters on ethics, a Kenan Ethics living-learning community, and the Brodhead Fellows summer program.",
+   "entry": "application",
+   "timing": "Varies by program.",
+   "time": "",
+   "cost": "",
+   "howToJoin": "Check kenan.ethics.duke.edu/undergraduate-student-programs.",
+   "facts": [
+    {
+     "claim": "The institute lists Re-Imagining Medicine as an undergraduate program.",
+     "evidence": "Re-Imagining Medicine",
+     "url": "https://kenan.ethics.duke.edu/undergraduate-student-programs/",
+     "status": "verified-current",
+     "applies": "2026-27"
+    },
+    {
+     "claim": "It also lists a Kenan Ethics living-learning community.",
+     "evidence": "Kenan Ethics LLC",
+     "url": "https://kenan.ethics.duke.edu/undergraduate-student-programs/",
+     "status": "verified-current",
+     "applies": "2026-27"
+    }
+   ]
+  },
+  {
+   "tradeoffs": "",
+   "gaps": "No current undergraduate philosophy society, journal or reading group was found. Check DukeGroups.",
+   "id": "philosophy-community",
+   "title": "Philosophy department undergraduate community",
+   "kind": "program",
+   "summary": "Duke Philosophy keeps classes small, averaging 20-25 students. It offers a major, a minor, graduation with distinction (honors theses with faculty advisors) and the PPE (Philosophy, Politics & Economics) certificate. No student philosophy club was verified. Community happens mainly through small seminars, colloquia and thesis advising.",
+   "entry": "course",
+   "timing": "",
+   "time": "",
+   "cost": "",
+   "howToJoin": "Take a small philosophy seminar, go to the department's Friday colloquia, and look for a philosophy club on DukeGroups.",
+   "facts": [
+    {
+     "claim": "Most classes average 20-25 students.",
+     "evidence": "keeps class sizes small",
+     "url": "https://philosophy.duke.edu/undergraduate",
+     "status": "verified-current",
+     "applies": "current"
+    },
+    {
+     "claim": "Graduating seniors wrote faculty-advised honors theses in 2025.",
+     "evidence": "On the Possibility of Evil: Freedom, Choice and Responsibility within the Kantian Moral Framework",
+     "url": "https://philosophy.duke.edu/news/departmental-newsletter-april-may-2025",
+     "status": "historical",
+     "applies": "May 2025"
+    }
+   ]
+  },
+  {
+   "tradeoffs": "",
+   "gaps": "Details of Faculty Fellows dinners and Duke Conversations were not verified.",
+   "id": "flunch",
+   "title": "FLUNCH: free lunch with a professor",
+   "kind": "program",
+   "summary": "FLUNCH lets you take a current or past instructor to a free campus lunch and bring up to five other undergraduates. Each student gets $70 per semester. Meals must be weekdays between 10 a.m. and 4 p.m., requested at least 24 hours ahead, and the program doesn't run in summer. It's an easy way to get to know professors, including in the arts and humanities.",
+   "entry": "open",
+   "timing": "Weekdays 10 a.m.-4 p.m. during the academic year. Request at least 24 hours in advance.",
+   "time": "One lunch.",
+   "cost": "Free, up to $70 per semester.",
+   "howToJoin": "Submit a FLUNCH request through the Student-Faculty Engagement Office page.",
+   "facts": [
+    {
+     "claim": "Each student has $70 per semester.",
+     "evidence": "Each undergraduate student can use up to $70 of FLUNCH funds per semester.",
+     "url": "https://undergrad.duke.edu/intellectual-community/student-faculty-engagement-office/flunch",
+     "status": "verified-current",
+     "applies": "2026-27"
+    },
+    {
+     "claim": "You can bring up to five other students.",
+     "evidence": "Students can also invite up to five other undergraduate guests to FLUNCH professors as a group.",
+     "url": "https://undergrad.duke.edu/intellectual-community/student-faculty-engagement-office/flunch",
+     "status": "verified-current",
+     "applies": "2026-27"
+    }
+   ]
+  },
+  {
+   "tradeoffs": "",
+   "gaps": "Which labs currently take undergraduates was not verified.",
+   "id": "humanities-labs-story-plus",
+   "title": "Humanities labs and Story+ (Franklin Humanities Institute)",
+   "kind": "program",
+   "summary": "Duke's humanities labs grew out of Humanities Writ Large, a five-year Mellon Foundation-funded initiative started in 2011. Its successor, Humanities Unbounded, runs collaborative labs that bring undergraduates into humanities research. Story+, the paid six-week summer humanities research program, was paused in summer 2024 and no restart was found. Treat it as inactive until FHI says otherwise.",
+   "entry": "application",
+   "timing": "",
+   "time": "",
+   "cost": "",
+   "howToJoin": "Check fhi.duke.edu/opportunities and contact FHI about humanities labs that take undergraduates.",
+   "facts": [
+    {
+     "claim": "Story+ was paused for summer 2024.",
+     "evidence": "Story+ is on pause for Summer 2024.",
+     "url": "https://fhi.duke.edu/education/story/",
+     "status": "historical",
+     "applies": "2024 (no later update)"
+    },
+    {
+     "claim": "Story+ was a paid six-week summer program.",
+     "evidence": "Story+ is a 6-week paid summer research experience for Duke students.",
+     "url": "https://fhi.duke.edu/education/story/",
+     "status": "historical",
+     "applies": "2017-2023"
+    },
+    {
+     "claim": "Humanities Unbounded built on Humanities Writ Large.",
+     "evidence": "This builds off our transformative Humanities Writ Large program.",
+     "url": "https://humanitiesunbounded.duke.edu/about",
+     "status": "historical",
+     "applies": "undated"
+    }
+   ]
+  },
+  {
+   "tradeoffs": "Students without a declared arts major or minor need two letters, one from a Duke faculty member who knows their creative work. First-years should start building that relationship in the fall.",
+   "gaps": "",
+   "id": "benenson-awards",
+   "title": "Benenson Awards in the Arts ($2,500 or $4,500)",
+   "kind": "fund",
+   "summary": "The Benenson Awards fund undergraduate arts projects during the summer. Awards are $2,500 or $4,500 and cover fees, travel and educational costs, but not equipment. They can pay for things like a summer theater intensive or an arts residency. Applications for summer 2027 open in spring 2027; the 2026 deadline was March 16. You need one or two faculty recommendation letters.",
+   "entry": "application",
+   "timing": "Applications open in spring; the deadline has been mid-March.",
+   "time": "",
+   "cost": "Funding award.",
+   "howToJoin": "Find a Duke faculty member who knows your creative work early in the year. Then apply on arts.duke.edu with a budget and a backup plan.",
+   "facts": [
+    {
+     "claim": "Awards are $2,500 or $4,500.",
+     "evidence": "Awards are either $2,500 or $4,500.",
+     "url": "https://arts.duke.edu/benenson-awards-in-the-arts",
+     "status": "verified-current",
+     "applies": "2027 cycle"
+    },
+    {
+     "claim": "Summer 2027 applications open in spring 2027.",
+     "evidence": "Applications for Summer 2027 will open in the Spring of 2027.",
+     "url": "https://arts.duke.edu/benenson-awards-in-the-arts",
+     "status": "verified-current",
+     "applies": "Summer 2027"
+    },
+    {
+     "claim": "The 2026 deadline was March 16.",
+     "evidence": "Benenson Awards ... Applications are due March 16.",
+     "url": "https://arts.duke.edu/arts-opportunities-for-duke-students/",
+     "status": "historical",
+     "applies": "2026 cycle"
+    }
+   ]
+  },
+  {
+   "tradeoffs": "The project must be tied to a for-credit independent study or private instruction, so first-years rarely qualify.",
+   "gaps": "",
+   "id": "creative-arts-grants",
+   "title": "Creative Arts Grants (up to $500 per semester)",
+   "kind": "fund",
+   "summary": "Creative Arts Grants give Trinity and Pratt students up to $500 for supplies and equipment for an arts project. To qualify you must be enrolled in a faculty-supervised independent study or full-credit private arts instruction. Spring 2027 applications open in January.",
+   "entry": "application",
+   "timing": "Spring 2027 applications open in January. The spring 2026 deadline was February 25.",
+   "time": "",
+   "cost": "Up to $500.",
+   "howToJoin": "Enroll in a qualifying independent study or full-credit private arts instruction, then apply on arts.duke.edu with a faculty recommendation.",
+   "facts": [
+    {
+     "claim": "Grants cover up to $500 for Trinity and Pratt students.",
+     "evidence": "up to $500",
+     "url": "https://arts.duke.edu/creative-arts-grants-for-undergraduates/",
+     "status": "verified-current",
+     "applies": "2026-27"
+    },
+    {
+     "claim": "Spring 2027 applications open in January.",
+     "evidence": "Applications for Spring 2027 will open in January.",
+     "url": "https://arts.duke.edu/creative-arts-grants-for-undergraduates/",
+     "status": "verified-current",
+     "applies": "Spring 2027"
+    }
+   ]
+  },
+  {
+   "tradeoffs": "",
+   "gaps": "The Student Council for the Arts deadline (October 14, 2026, per search excerpt) could not be read because the career hub page returned 410.",
+   "id": "duke-arts-student-programs",
+   "title": "Duke Arts Studio, Student Council for the Arts, Arts+, Biddle Fellows and arts jobs",
+   "kind": "program",
+   "summary": "Duke Arts runs several programs beyond grants. Duke Arts Studio pairs undergraduate creative projects with alumni or Durham professional mentors, about 10 hours a month, with pairings announced each October. A Student Council for the Arts takes fall applications. Arts+ is a six-week summer professional arts experience. The Mary Duke Biddle Duke Arts Fellows spend a year working with Durham Public Schools educators. Duke Arts also hires paid student assistants for engagement, marketing, and photo and video.",
+   "entry": "application",
+   "timing": "Arts+ and Biddle Fellows: priority deadline February 27. Duke Arts Studio: applications in early fall. Student assistant jobs: applications open in summer.",
+   "time": "Duke Arts Studio: about 10 hours a month.",
+   "cost": "",
+   "howToJoin": "Watch arts.duke.edu/arts-opportunities-for-duke-students and the Duke career hub.",
+   "facts": [
+    {
+     "claim": "Duke Arts Studio offers professional mentorship for student creative projects.",
+     "evidence": "creative, professional mentorship for undergraduate student projects in the fields of arts, entertainment, and media",
+     "url": "https://arts.duke.edu/duke-arts-studio",
+     "status": "verified-current",
+     "applies": "2026-27"
+    },
+    {
+     "claim": "Arts+ is a six-week summer arts experience.",
+     "evidence": "Spend six weeks during the summer gaining full-time professional experience in the arts.",
+     "url": "https://arts.duke.edu/arts-opportunities-for-duke-students/",
+     "status": "verified-current",
+     "applies": "2026 cycle"
+    },
+    {
+     "claim": "Duke Arts hires student assistants during the academic year.",
+     "evidence": "student internship positions during the academic year",
+     "url": "https://arts.duke.edu/arts-opportunities-for-duke-students/",
+     "status": "verified-current",
+     "applies": "2026-27"
+    }
+   ]
+  },
+  {
+   "tradeoffs": "",
+   "gaps": "The dates of the Sutton Foster and Goldsberry events were not verified; they may already have happened.",
+   "id": "duke-arts-presents-tickets",
+   "title": "Duke Arts Presents: $10 student tickets",
+   "kind": "venue",
+   "summary": "Duke Arts Presents (formerly Duke Performances) books professional touring artists. Student tickets are $10 for any high school or college student with ID. The 2026-27 season, 'Our Common Home', includes Sutton Foster, Renée Elise Goldsberry, Christian McBride, VOCES8, Tenebrae and Jeremy Denk; Denk plays Baldwin Auditorium on February 26.",
+   "entry": "ticket",
+   "timing": "Single tickets went on sale June 23, 2026.",
+   "time": "",
+   "cost": "$10 student tickets.",
+   "howToJoin": "Buy at tickets.duke.edu or the Duke box office and bring your student ID.",
+   "facts": [
+    {
+     "claim": "Student tickets are $10.",
+     "evidence": "Students*: $10",
+     "url": "https://arts.duke.edu/events/jeremy-denk-2/",
+     "status": "verified-current",
+     "applies": "2026-27"
+    },
+    {
+     "claim": "Any high school or college student with ID qualifies.",
+     "evidence": "All high school and college students are eligible for student tickets with valid ID shown at event.",
+     "url": "https://arts.duke.edu/events/jeremy-denk-2/",
+     "status": "verified-current",
+     "applies": "2026-27"
+    },
+    {
+     "claim": "The 2026-27 season features Broadway performers.",
+     "evidence": "Sutton Foster, Renée Elise Goldsberry",
+     "url": "https://today.duke.edu/2026/06/2026-27-duke-arts-presents-season",
+     "status": "verified-current",
+     "applies": "2026-27"
+    }
+   ]
+  },
+  {
+   "tradeoffs": "You have to buy in person, which means a trip downtown during ticket-center hours.",
+   "gaps": "Which 2026-27 shows offer rush tickets was not checked.",
+   "id": "dpac-student-rush",
+   "title": "DPAC Broadway student rush tickets",
+   "kind": "venue",
+   "summary": "DPAC (Durham Performing Arts Center) hosts national Broadway tours and sells student rush tickets for many of them. Tickets are usually $30 plus tax, released the morning of the show and good only for that day's performance. They are sold in person only at the DPAC ticket center, limited to two per enrolled student. DPAC also runs a digital lottery for most Broadway performances.",
+   "entry": "ticket",
+   "timing": "Released the morning of each participating show.",
+   "time": "",
+   "cost": "About $30 plus tax ($25 for A Christmas Carol).",
+   "howToJoin": "Go to the DPAC ticket center the morning of the show with your student ID, or enter the online lottery.",
+   "facts": [
+    {
+     "claim": "Rush tickets are usually $30 plus tax.",
+     "evidence": "Usually priced at $30 (plus tax).",
+     "url": "https://www.dpacnc.com/events/special-offers-2/student-seats-1",
+     "status": "verified-current",
+     "applies": "2025/2026 season page"
+    },
+    {
+     "claim": "Limit of two tickets per student.",
+     "evidence": "Purchase limited to two (2) tickets per currently enrolled student.",
+     "url": "https://www.dpacnc.com/events/special-offers-2/student-seats-1",
+     "status": "verified-current",
+     "applies": "2025/2026 season page"
+    }
+   ]
+  },
+  {
+   "tradeoffs": "",
+   "gaps": "No student discount was verified. Full Frame has offered Duke discounts in the past (2019).",
+   "id": "carolina-theatre-durham",
+   "title": "Carolina Theatre of Durham (films, festivals, concerts)",
+   "kind": "venue",
+   "summary": "The Carolina Theatre is a 1926 vaudeville-era theater downtown. It shows retro, indie and documentary films and hosts concerts and comedy in Fletcher Hall, which seats over 1,000. It is home to the Full Frame Documentary Film Festival (April 16-19, 2026), which is connected to Duke's Center for Documentary Studies, and to the Nevermore film festival in February. No standing student discount was found, but retro double features cost $12.",
+   "entry": "ticket",
+   "timing": "",
+   "time": "",
+   "cost": "Retro double features $12. Sensory-friendly screenings free.",
+   "howToJoin": "Buy at carolinatheatre.org.",
+   "facts": [
+    {
+     "claim": "Built in 1926 and located on W. Morgan St.",
+     "evidence": "309 W. Morgan St. in downtown Durham",
+     "url": "https://www.discoverdurham.com/blog/a-guide-to-the-carolina-theatre-of-durham/",
+     "status": "verified-current",
+     "applies": "2026"
+    },
+    {
+     "claim": "It hosts Full Frame, run through Duke's Center for Documentary Studies.",
+     "evidence": "Center for Documentary Studies",
+     "url": "https://www.discoverdurham.com/blog/a-guide-to-the-carolina-theatre-of-durham/",
+     "status": "verified-current",
+     "applies": "April 2026"
+    }
+   ]
+  },
+  {
+   "tradeoffs": "",
+   "gaps": "Student pricing: none found.",
+   "id": "motorco-music-hall",
+   "title": "Motorco Music Hall (Durham live music)",
+   "kind": "venue",
+   "summary": "Motorco is a standing-room music venue at 723 Rigsbee Ave in downtown Durham. Shows are all-ages unless the event page says otherwise. Buying alcohol requires a government photo ID, and anyone under 18 must come with a parent or guardian. Check age limits on each event page.",
+   "entry": "ticket",
+   "timing": "",
+   "time": "",
+   "cost": "Varies by show.",
+   "howToJoin": "Buy through Motorco's event listings.",
+   "facts": [
+    {
+     "claim": "Shows are all-ages unless stated otherwise.",
+     "evidence": "All shows are ALL AGES unless specified otherwise.",
+     "url": "https://motorcomusic.com/faq/",
+     "status": "verified-current",
+     "applies": "2026"
+    },
+    {
+     "claim": "It is standing room, with limited bleacher seating.",
+     "evidence": "All shows are standing room with accessible bleacher along the side wall seating for around 40.",
+     "url": "https://motorcomusic.com/faq/",
+     "status": "verified-current",
+     "applies": "2026"
+    }
+   ]
+  },
+  {
+   "tradeoffs": "",
+   "gaps": "The Ackland (UNC) page timed out. DAC gallery admission and class prices were not verified.",
+   "id": "free-art-nearby",
+   "title": "Free art: Nasher, NC Museum of Art, Durham Arts Council",
+   "kind": "venue",
+   "summary": "Several art venues near Duke are free. The Nasher is free for everyone. The NC Museum of Art in Raleigh has free admission to its permanent collection (the People's Collection) and its park, though some exhibitions and performances are ticketed. The Durham Arts Council at 120 Morris St. is open daily and runs exhibit spaces and paid classes; its gallery admission policy was not verified.",
+   "entry": "open",
+   "timing": "DAC building hours: Monday-Saturday 9 a.m.-9 p.m., Sunday 1-6 p.m.",
+   "time": "",
+   "cost": "Free, except NCMA special exhibitions and DAC classes.",
+   "howToJoin": "Just visit.",
+   "facts": [
+    {
+     "claim": "NCMA's permanent collection and park are free.",
+     "evidence": "Admission to the People’s Collection in East and West buildings and the Museum Park is free.",
+     "url": "https://ncartmuseum.org/visit/plan-your-visit/",
+     "status": "verified-current",
+     "applies": "2026"
+    },
+    {
+     "claim": "Some NCMA programs cost money.",
+     "evidence": "There is a charge for some special exhibitions and programs such as concerts, films, classes, and performances.",
+     "url": "https://ncartmuseum.org/visit/plan-your-visit/",
+     "status": "verified-current",
+     "applies": "2026"
+    },
+    {
+     "claim": "DAC building hours are 9-9 Monday through Saturday.",
+     "evidence": "Monday-Saturday: 9am-9pm",
+     "url": "https://durhamarts.org/third-friday/",
+     "status": "verified-current",
+     "applies": "2026"
+    }
+   ]
+  },
+  {
+   "tradeoffs": "Running a musical, multiple ensembles and pre-med coursework at once is a heavy load. Choose one main performing group and one low-commitment outlet (cabaret, Arts Annex) each semester.",
+   "gaps": "This progression is a synthesis of official structures. No student survey or Reddit thread confirming typical timelines was found.",
+   "id": "arts-leadership-progression",
+   "title": "How students typically move from audience to crew to lead in Duke arts",
+   "kind": "role",
+   "summary": "Based on official structures, the most reliable path is to start broad and then specialize. In the first fall, go to the O-Shows and activities fair, audition widely (Duke Players lab show, Hoof 'n' Horn mainstage, a cappella, ensembles) and also sign up for crew or a no-audition H'n'H cabaret. H'n'H voting needs only one past-year involvement in any role, and board elections are held in spring, so first-years can run for positions after one season. Directing and producing grow out of Duke Players lab shows, THEATRST 255S Directing, H'n'H's production council, and DUU committees. Funding such as Benenson, Duke Arts Studio and Kenan Summer Fellows supports independent creative projects in later years.",
+   "entry": "open",
+   "timing": "Fall of year 1: auditions and crew. Spring of year 1: H'n'H elections and show voting. Year 2 onward: production council, directing and grant-funded projects.",
+   "time": "",
+   "cost": "",
+   "howToJoin": "See the linked items: hoof-n-horn-roles-and-first-years, duke-players, musical-theater-minor, benenson-awards.",
+   "facts": [
+    {
+     "claim": "Any past-year involvement earns an H'n'H vote.",
+     "evidence": "Anyone who has been involved in Hoof 'n' Horn in any capacity within the last calendar year is eligible to vote.",
+     "url": "https://www.hoofnhorn.org/how-we-choose-our-shows",
+     "status": "verified-current",
+     "applies": "ongoing"
+    },
+    {
+     "claim": "Production council roles need no experience.",
+     "evidence": "No prior experience required.",
+     "url": "https://www.hoofnhorn.org/get-involved",
+     "status": "verified-current",
+     "applies": "ongoing"
+    },
+    {
+     "claim": "Duke Players members run auditions and crew.",
+     "evidence": "Its members support the department's productions by running auditions and working on production crews.",
+     "url": "https://theaterstudies.duke.edu/academics/duke-players",
+     "status": "verified-current",
+     "applies": "2026-27"
+    },
+    {
+     "claim": "A non-major combined H'n'H, Duke Players and mainstage shows.",
+     "evidence": "Theater teaches invaluable lessons that can benefit anyone, regardless of career plans.",
+     "url": "https://psychandneuro.duke.edu/news/psychology-student-hones-critical-thinking-skills-theater",
+     "status": "student-opinion",
+     "applies": "Feb 2023"
+    }
+   ]
+  }
+ ]
+}

@@ -1,9 +1,14 @@
 import { useState } from "react";
 import { entries, type Entry } from "./guide";
+import { readCoursePlan, validCoursePlan, writeCoursePlan, type CoursePlan } from "./coursePlan";
 type Detail = { saved?: boolean; done?: boolean; note?: string; day?: string };
 export type Plan = Record<string, Detail>;
 const key = "duke.atlas.v2";
-const fixed: Record<string, string> = {
+export const fixed: Record<string, string> = {
+  embark: "2027-01-22",
+  orientq: "2027-05-31",
+  scores: "2027-06-14",
+  immun: "2027-06-15",
   conv: "2027-08-22",
   start: "2027-08-23",
   drop: "2027-09-03",
@@ -100,6 +105,7 @@ function download(name: string, body: string, type: string) {
   setTimeout(() => URL.revokeObjectURL(a.href), 30000);
 }
 export function Backup({ tools }: { tools: Tools }) {
+  const [courses, setCourses] = useState<CoursePlan | null>(null);
   const [pending, set] = useState<Plan | null>(null),
     [error, E] = useState("");
   return (
@@ -110,7 +116,15 @@ export function Backup({ tools }: { tools: Tools }) {
       </p>
       <button
         onClick={() =>
-          download("Duke-plan.json", serialize(tools.plan), "application/json")
+          download(
+            "Duke-plan.json",
+            JSON.stringify(
+              { version: 2, items: tools.plan, courses: readCoursePlan() },
+              null,
+              2,
+            ),
+            "application/json",
+          )
         }
       >
         Download backup ↓
@@ -128,7 +142,12 @@ export function Backup({ tools }: { tools: Tools }) {
             if (file)
               try {
                 if (file.size > 2e6) throw Error();
-                set(parse(await file.text()));
+                const text = await file.text();
+                const items = parse(text);
+                const courses = JSON.parse(text).courses;
+                if (courses !== undefined && !validCoursePlan(courses)) throw Error();
+                setCourses(courses ?? null);
+                set(items);
               } catch {
                 E(
                   "Choose a valid Duke plan backup. Your current data is unchanged.",
@@ -144,11 +163,16 @@ export function Backup({ tools }: { tools: Tools }) {
             Replace current data with{" "}
             {Object.values(pending).filter((x) => x.saved).length} bookmarks,{" "}
             {Object.values(pending).filter((x) => x.note).length} notes and{" "}
-            {Object.values(pending).filter((x) => x.day).length} reminders?
+            {Object.values(pending).filter((x) => x.day).length} reminders
+            {courses
+              ? ` and a course plan of ${Object.values(courses.terms).flat().length} courses`
+              : ""}
+            ?
           </p>
           <button
             onClick={() => {
               tools.write(pending);
+              if (courses) writeCoursePlan(courses);
               set(null);
             }}
           >

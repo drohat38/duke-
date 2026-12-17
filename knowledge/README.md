@@ -42,8 +42,20 @@ The default cache lifetime is seven days. The local database retains previously 
 
 index.json rows are [title, canonical URL, keywords, editorial note, UTC check date, text fingerprint]. Join on canonical URL and compare fingerprints across snapshots. Notes require human review after updates. The generated search.html embeds this data without external dependencies.
 
+## Session 3 inventories (17 December 2026)
+
+- catalog/ parses the official 2026–27 Undergraduate Bulletin PDF: 7,467 courses in 120 subjects and 156 programs, with descriptions, typical offering pattern, units, A&S and legacy curriculum codes, cross-lists, prerequisite and exclusion references, and the PDF page of every record. report.json holds the reconciliation and limits. dukehub.py adds every undergraduate section from DukeHub's public class search for Fall 2026 and Spring 2027.
+- orgs/ inventories all 808 DukeGroups listings; counts match Duke's own filter totals by type.
+- research/dukespace.py collects 1,088 undergraduate honors theses with advisors through the DukeSpace REST API. research/curated/ holds four sourced note sets (arrival, funding, clinical, arts) with a quote and URL for every fact and a status label.
+- Muser (muser.duke.edu) disallows all robots, so it is linked, not collected. See ../docs/PROGRESS.md for counts, tests and limits.
+
 ## Next passes
 
 3. Connect course records, labs, openings, prerequisites, mentors, arts groups, funding and deadlines. Verify current cycle and first-year eligibility separately. Resolve redirects, dynamic catalog gaps and weak coverage in clinical volunteering and student groups.
 
 4. Connect sources to the roadmap, compare options and audit uncertain recommendations. Test class-year changes, offline search, mobile layouts and links.
+
+## Session 4 faculty inventory (17 December 2026)
+
+- faculty/scholars_fetch.py and faculty/scholars.py read Scholars@Duke (sitemap, 3,649 Teaching & Mentoring pages, 1,923 widgets API records) and write faculty/faculty.json and faculty/faculty-report.json: 1,923 people, their undergraduate courses with terms (Summer 2023 to Fall 2026), research supervision and research teams inferred from course titles, honors theses advised (name match), research areas, lab pages and a count of active grants as PI.
+- Raw pages stay in private/scholars/. The export omits contact details, biographies, publications, grants lists and mentoring text, per the Scholars@Duke terms and because mentoring summaries name students. Credit: Scholars@Duke, Duke University, https://scholars.duke.edu/

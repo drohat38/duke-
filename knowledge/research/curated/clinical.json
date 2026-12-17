@@ -1,0 +1,1371 @@
+{
+ "topic": "clinical",
+ "checked": "2026-12-17",
+ "items": [
+  {
+   "id": "duh-college-student-volunteer-program",
+   "title": "Duke University Hospital College Student Volunteer Program (main entry point)",
+   "kind": "program",
+   "summary": "This is the main structured way for a Duke undergraduate to get regular, patient-facing volunteer time inside Duke University Hospital, but it is semester-cycled, competitive and explicitly not clinical or shadowing work. Incoming first-years were not accepted for the fall 2026 term and were told to apply for spring instead, so a first-year arriving in fall 2027 should expect to apply in September-October 2027 for a spring 2028 start if the pattern repeats. Each cohort commits 24-30 hours per semester for at least two semesters, must attend one fixed mandatory orientation, and must clear immunizations (Tdap, MMR, varicella, TB test, flu) through Student Health. Placement is assigned by Volunteer Services, so you cannot count on getting a specific unit.",
+   "patientContact": "varies",
+   "paid": "unpaid",
+   "earliest": "Spring semester of first year (apply ~Sept-Oct of first fall), if the 2026-27 cycle pattern repeats",
+   "time": "24-30 hours per semester (about 2 hours/week over 15 weeks) for a minimum of two academic semesters; individual assignments historically 4-6 hours/week",
+   "access": "Duke University Hospital, Erwin Road on the medical center campus; Duke Transit provides free bus service to the medical center for students, and it is walkable from West Campus.",
+   "howToJoin": "Watch dukehealth.org Volunteer Services pages (spring info posted ~Sept 1); submit the Undergraduate Volunteer Application in the window (2026: Sept 18-Oct 25); complete Student Health clearance by the stated date; fill the availability survey; do the virtual interview; complete onboarding; attend the single mandatory orientation.",
+   "facts": [
+    {
+     "claim": "Incoming first-years were excluded from the fall 2026 cohort and directed to the spring cohort.",
+     "evidence": "Incoming freshman may apply to volunteer for the spring 2027 semester.",
+     "url": "https://www.dukehealth.org/general/fall-2026-new-college-student-volunteers",
+     "status": "verified-current",
+     "applies": "Fall 2026 / Spring 2027 cycles"
+    },
+    {
+     "claim": "Spring 2027 applications ran Sept 18 to Oct 25, 2026; late applications refused.",
+     "evidence": "Applications received after the 10:00 pm deadline on Sunday, October 25, 2026, will not be accepted.",
+     "url": "https://www.dukehealth.org/general/spring-2027-new-college-student-volunteers",
+     "status": "verified-current",
+     "applies": "Spring 2027 cohort"
+    },
+    {
+     "claim": "Applicants must be 18 by a fixed date before the term.",
+     "evidence": "You must be 18 years old by November 15, 2026.",
+     "url": "https://www.dukehealth.org/general/spring-2027-new-college-student-volunteers",
+     "status": "verified-current",
+     "applies": "Spring 2027 cohort"
+    },
+    {
+     "claim": "Hours requirement per semester.",
+     "evidence": "Volunteers are required to volunteer 24-30 hours during the spring 2027 semester.",
+     "url": "https://www.dukehealth.org/general/spring-2027-new-college-student-volunteers",
+     "status": "verified-current",
+     "applies": "Spring 2027 cohort"
+    },
+    {
+     "claim": "Orientation is mandatory with no alternative date.",
+     "evidence": "If you cannot attend this mandatory orientation, you cannot volunteer in the spring.",
+     "url": "https://www.dukehealth.org/general/spring-2027-new-college-student-volunteers",
+     "status": "verified-current",
+     "applies": "Spring 2027 cohort"
+    },
+    {
+     "claim": "The hospital states the program is not clinical or shadowing experience.",
+     "evidence": "Volunteer programs at Duke University Hospital do not provide clinical or shadowing experience.",
+     "url": "https://www.dukehealth.org/volunteer-services/college-student-volunteers",
+     "status": "verified-current",
+     "applies": "All DUH college volunteer cohorts"
+    },
+    {
+     "claim": "Duke free transit reaches the medical center.",
+     "evidence": "Duke Transit provides free bus service to the Duke University Medical Center campus",
+     "url": "https://www.dukehealth.org/node/135912",
+     "status": "verified-current",
+     "applies": "Duke University Hospital visitors/students"
+    }
+   ],
+   "tradeoffs": "Low hours and on-campus access make it the easiest hospital commitment to fit around a first-year schedule, but medical schools want 'long standing' patient care; 2 hours/week for two semesters is modest compared with hospice, VA or EMT work. Compared with the Durham VA program (which accepts freshmen in its fall window), DUH starts first-years a semester later.",
+   "gaps": "Whether incoming first-years will again be barred from the fall 2027 cohort is not yet published; acceptance rates are not published (an HPA handout calls it 'highly competitive'); the HPA handout still describes the program as for sophomores-seniors, which conflicts with the hospital's own spring 2027 page."
+  },
+  {
+   "id": "duh-patient-experience-vs-navigator",
+   "title": "DUH volunteer roles compared: Patient Experience (inpatient units) vs Navigator/wayfinding",
+   "kind": "role",
+   "summary": "If your goal is meaningful patient interaction, the inpatient Patient Experience assignment is the stronger DUH role: volunteers round on patients, answer call lights, read, write letters and play games on nursing units. Navigator volunteers mostly guide patients and visitors through the building and deliver flowers to unit desks (not rooms), which is real patient contact but brief and transactional. Both are assigned rather than chosen, and the detailed duty descriptions come from a summer 2024 listing, so specifics may have changed.",
+   "patientContact": "varies",
+   "paid": "unpaid",
+   "earliest": "Same as the DUH program (spring of first year at earliest)",
+   "time": "2024 listing: Patient Experience 6 hours/week (two shifts), Navigator 4 hours/week (two 2-hour shifts), each minimum 50 hours",
+   "access": "Duke University Hospital; reachable by Duke Transit or on foot from West Campus.",
+   "howToJoin": "Apply through the DUH College Student Volunteer Program; state availability that matches inpatient shift windows (6:30 am-8:30 pm, seven days in 2024) if you want Patient Experience, but Volunteer Services makes the placement.",
+   "facts": [
+    {
+     "claim": "Patient Experience volunteers work directly with inpatients on nursing units.",
+     "evidence": "answering call lights, rounding on patients, reading, writing letters, playing games",
+     "url": "https://www.dukehealth.org/volunteer-services/college-student-volunteers-opportunities",
+     "status": "historical",
+     "applies": "Summer 2024 listing"
+    },
+    {
+     "claim": "Navigator deliveries go to unit desks, not patient rooms.",
+     "evidence": "delivers flowers and gifts to unit front desks (not patient rooms)",
+     "url": "https://www.dukehealth.org/volunteer-services/college-student-volunteers-opportunities",
+     "status": "historical",
+     "applies": "Summer 2024 listing (fetched summary wording)"
+    },
+    {
+     "claim": "Placement is assigned, not chosen, for the inpatient visiting group.",
+     "evidence": "You will not have the ability to choose a specific program.",
+     "url": "https://www.dukehealth.org/volunteer-services/college-student-volunteers-opportunities",
+     "status": "historical",
+     "applies": "Summer 2024 listing"
+    },
+    {
+     "claim": "Current general listing still includes Patient Experience and Navigator but warns not all areas take new volunteers.",
+     "evidence": "Not all areas will be accepting new volunteers.",
+     "url": "https://dukehealth.org/general/volunteer-opportunities",
+     "status": "verified-current",
+     "applies": "Undated current listing (fetched Dec 2026)"
+    }
+   ],
+   "tradeoffs": "Patient Experience gives the closest bedside contact available to a non-certified volunteer; Navigator is easier to schedule but reads as customer service on an application. Neither involves hands-on care (that requires CNA/EMT certification).",
+   "gaps": "Current-semester hours and availability per role not published; the summer 2024 page has internal inconsistencies (e.g., 'two 3-hour shifts' vs 2-hour time slots)."
+  },
+  {
+   "id": "duh-cancer-center-volunteer-roles",
+   "title": "Duke Cancer Center and Blood Cancer Center volunteer roles (oncology-adjacent)",
+   "kind": "role",
+   "summary": "For an aspiring oncologist, the most relevant hospital volunteer assignments are at the Duke Cancer Center and Duke Blood Cancer Center: the Resource Center, outpatient waiting-room hospitality, the Blood Cancer Center hospitality cart, patient escort and wayfinding. These involve sustained conversation with patients and caregivers during treatment, not clinical tasks. They are reached through the same DUH college program (or the community volunteer program), and in 2024 the waiting-room and visiting roles were assigned, not chosen.",
+   "patientContact": "direct",
+   "paid": "unpaid",
+   "earliest": "Spring of first year at the earliest via the DUH college program",
+   "time": "2024 listing: about 4 hours/week, minimum 50 hours (e.g., Resource Center Tue/Thu/Fri 10 am-2 pm)",
+   "access": "Duke Cancer Center is on the Duke medical center campus; the Blood Cancer Center is listed at 2400 Pratt St., Durham, near the medical campus (bus/walk feasible, not verified).",
+   "howToJoin": "Apply through the DUH College Student Volunteer Program and indicate interest in cancer center roles; confirm with Volunteer Services which cancer-center roles are taking students that semester.",
+   "facts": [
+    {
+     "claim": "The Resource Center role supports patients and families seeking cancer information.",
+     "evidence": "Helps patients, families, and staff find cancer-related information and referrals, and listens to their concerns",
+     "url": "https://www.dukehealth.org/volunteer-services/college-student-volunteers-opportunities",
+     "status": "historical",
+     "applies": "Summer 2024 listing (fetched summary wording)"
+    },
+    {
+     "claim": "Current listing includes multiple Cancer Center roles.",
+     "evidence": "Hospitality Cart / Blood Cancer Center",
+     "url": "https://dukehealth.org/general/volunteer-opportunities",
+     "status": "verified-current",
+     "applies": "Undated current listing (fetched Dec 2026)"
+    },
+    {
+     "claim": "Hospitality cart volunteers were sited at the Blood Cancer Center address.",
+     "evidence": "Hospitality Cart Volunteer (Duke Blood Cancer Center, 2400 Pratt St., Durham)",
+     "url": "https://www.dukehealth.org/volunteer-services/college-student-volunteers-opportunities",
+     "status": "historical",
+     "applies": "Summer 2024 listing"
+    }
+   ],
+   "tradeoffs": "More emotionally substantive and directly relevant to oncology than general wayfinding, but still non-clinical; a paid CNA job on an inpatient oncology unit would give hands-on care but requires Nurse Aide I certification and shift commitments (Duke oncology-unit CNA postings were seen only in search listings, not verified).",
+   "gaps": "Which cancer-center roles accept college students in a given term; whether the Duke Cancer Patient Support Program runs a separate student intake."
+  },
+  {
+   "id": "duh-arts-and-health-volunteer-roles",
+   "title": "DUH arts volunteer roles: Performing Artist, Pediatric Visual Arts, Request the Arts",
+   "kind": "role",
+   "summary": "Duke University Hospital has volunteer roles that combine arts with patient contact, which suits an applicant with musical theater and drawing interests. Pediatric Visual Arts and Request the Arts involve direct contact with patients; the Performing Artist role is instrumental-only in public spaces, so a singer would not qualify for that role. Details come from a 2024 listing; the current listing still names Music Volunteer, Request the Arts and Pediatric Visual Arts.",
+   "patientContact": "varies",
+   "paid": "unpaid",
+   "earliest": "Spring of first year at the earliest via the DUH college program",
+   "time": "2024 listing: Performing Artist 4 hours/week; Pediatric Visual Arts 6 hours/week (weekday mornings); Request the Arts 4 hours/week; each min. 50 hours",
+   "access": "Duke University Hospital/Children's areas on the medical campus; Duke Transit or walk.",
+   "howToJoin": "Apply through the DUH College Student Volunteer Program; for Performing Artist expect an audition-type screen for 'live music performing skills' (2024 wording).",
+   "facts": [
+    {
+     "claim": "Hospital performance volunteers play instrumental music only.",
+     "evidence": "No vocal music is featured for the public space performances.",
+     "url": "https://www.dukehealth.org/volunteer-services/college-student-volunteers-opportunities",
+     "status": "historical",
+     "applies": "Summer 2024 listing"
+    },
+    {
+     "claim": "Pediatric Visual Arts volunteers lead art activities for children in treatment and their families.",
+     "evidence": "waiting for or receiving treatment",
+     "url": "https://www.dukehealth.org/volunteer-services/college-student-volunteers-opportunities",
+     "status": "historical",
+     "applies": "Summer 2024 listing"
+    },
+    {
+     "claim": "Current listing still includes Pediatric Visual Arts and Request the Arts.",
+     "evidence": "Pediatric Visual Arts",
+     "url": "https://dukehealth.org/general/volunteer-opportunities",
+     "status": "verified-current",
+     "applies": "Undated current listing (fetched Dec 2026)"
+    }
+   ],
+   "tradeoffs": "Distinctive and personally meaningful, and Pediatric Visual Arts gives real patient engagement; Performing Artist is closer to indirect contact. Weekday-morning shifts (Pediatric Visual Arts) can clash with lab science courses.",
+   "gaps": "Whether arts roles are open to college students in a given term; any portfolio/audition requirements in 2027."
+  },
+  {
+   "id": "duke-regional-hospital-volunteering",
+   "title": "Duke Regional Hospital volunteering (north Durham) incl. ER Ambassador program",
+   "kind": "program",
+   "summary": "Duke Regional runs its own adult volunteer program (18+, one 4-hour shift per week for a full year) separate from the Duke University Hospital college program. Duke's prehealth office lists an Emergency Room Ambassador Program there for sophomores-seniors with one 4-hour shift weekly for the academic year and an August deadline, labelled 'requires a car'. GoDurham route 6 does run between Duke's campus/hospital area and Duke Regional Hospital about every 30 minutes, so it is possible without a car but adds travel time.",
+   "patientContact": "direct",
+   "paid": "unpaid",
+   "earliest": "Sophomore year for the ER Ambassador program (requires one completed semester); adult program 18+ with no class-year rule stated",
+   "time": "One 4-hour shift per week for one year (adult program); ER Ambassador one 4-hour shift weekly for the academic year",
+   "access": "Duke Regional Hospital, N. Roxboro Rd area of north Durham; HPA says requires a car, but GoDurham route 6 serves Duke Hospital and Duke Regional (30-minute frequency); fares not verified.",
+   "howToJoin": "Adult program: Duke Regional Hospital Volunteer Application on Volgistics via dukehealth.org, then background check, health clearance and orientation. ER Ambassador: watch HPA announcements each August.",
+   "facts": [
+    {
+     "claim": "Adult volunteer commitment at Duke Regional.",
+     "evidence": "Commit to volunteer for at least one 4-hour volunteer shift a week for one year.",
+     "url": "https://www.dukehealth.org/volunteer-services/duke-regional-hospital-auxiliary",
+     "status": "verified-current",
+     "applies": "Duke Regional adult volunteers"
+    },
+    {
+     "claim": "HPA describes the ER Ambassador program and its car requirement.",
+     "evidence": "DUKE REGIONAL HOSPITAL, EMERGENCY ROOM AMBASSADOR PROGRAM (requires a car): for sophomores, juniors, and seniors",
+     "url": "https://advising.duke.edu/sites/default/files/How%20to%20Find%20Health%20Care%20Experiences_1.docx",
+     "status": "verified-current",
+     "applies": "HPA handout revised Nov 2026"
+    },
+    {
+     "claim": "ER Ambassador deadline is in August, announced via HPA.",
+     "evidence": "Application deadline in August 23. [watch HPA Announcements each August for application announcement]",
+     "url": "https://advising.duke.edu/sites/default/files/How%20to%20Find%20Health%20Care%20Experiences_1.docx",
+     "status": "verified-current",
+     "applies": "HPA handout revised Nov 2026"
+    },
+    {
+     "claim": "GoDurham route 6 links Duke Hospital area and Duke Regional.",
+     "evidence": "Duke VA - Duke Rgnl - Danube Ln",
+     "url": "https://transitapp.com/en/region/raleigh/godurham/bus-6",
+     "status": "verified-current",
+     "applies": "GoDurham route 6 (Transit app listing, Dec 2026)"
+    }
+   ],
+   "tradeoffs": "ED exposure is rare for undergraduate volunteers (no ED role appears on the current DUH listing), but the year-long weekly 4-hour shift plus bus travel is a larger time cost than the DUH program.",
+   "gaps": "The ER Ambassador program is documented only in the HPA handout, not on a Duke Regional page I could read; exact duties and current-year status unconfirmed; GoDurham fare status after June 2026 not verified."
+  },
+  {
+   "id": "duke-raleigh-college-volunteers",
+   "title": "Duke Raleigh Hospital college student volunteers",
+   "kind": "program",
+   "summary": "Duke Raleigh Hospital takes college volunteers who are 18+, give at least four hours per week and commit for two academic semesters. It requires flu and COVID-19 vaccination (exemptions may be filed), references, background screening and health clearance. For a Duke student without a car it is impractical: it is in Raleigh, roughly 25 miles from campus, and is better suited to summer or students with transportation.",
+   "patientContact": "unknown",
+   "paid": "unpaid",
+   "earliest": "Any term once 18 (no class-year limit stated)",
+   "time": "Minimum 4 hours/week for two academic semesters",
+   "access": "Raleigh; not practical without a car (no Duke Transit service; regional bus trip not verified).",
+   "howToJoin": "Complete the College Student Volunteer application on dukehealth.org or call 919-954-3887.",
+   "facts": [
+    {
+     "claim": "Weekly minimum.",
+     "evidence": "Weekly volunteer attendance of a minimum of four hours per week.",
+     "url": "https://www.dukehealth.org/volunteer-services/become-volunteer-duke-raleigh-hospital/college-student-volunteers",
+     "status": "verified-current",
+     "applies": "Duke Raleigh college volunteers (undated page, fetched Dec 2026)"
+    },
+    {
+     "claim": "Vaccination requirements.",
+     "evidence": "Flu (Seasonal) and COVID-19 full vaccination and booster required (exemptions may be filed).",
+     "url": "https://www.dukehealth.org/volunteer-services/become-volunteer-duke-raleigh-hospital/college-student-volunteers",
+     "status": "verified-current",
+     "applies": "Duke Raleigh college volunteers"
+    },
+    {
+     "claim": "Two-semester commitment.",
+     "evidence": "The expected volunteer commitment is a minimum of two academic semesters.",
+     "url": "https://www.dukehealth.org/volunteer-services/become-volunteer-duke-raleigh-hospital/college-student-volunteers",
+     "status": "verified-current",
+     "applies": "Duke Raleigh college volunteers"
+    }
+   ],
+   "tradeoffs": "Double the weekly hours of the DUH program and a COVID booster rule that DUH's spring 2027 page does not list, plus a long commute; only worthwhile if you have a car or live in Raleigh in summer.",
+   "gaps": "Roles, patient contact level and application timing are not stated on the page."
+  },
+  {
+   "id": "durham-va-college-volunteer-program",
+   "title": "Durham VA Medical Center College Student Volunteer Program",
+   "kind": "program",
+   "summary": "The Durham VA, directly across Erwin Road from Duke Hospital, runs a college volunteer program that explicitly accepts freshmen, with fixed application windows (fall: June 1-July 5; spring: Oct 1-Nov 5). Sample roles include hospice visiting, emergency department support (phones, patient bells, stocking, hourly patient rounds) and dementia engagement, so patient contact is direct. The packet is heavier than Duke's (federal forms, fingerprinting, TB test within a year) and there is no summer program.",
+   "patientContact": "direct",
+   "paid": "unpaid",
+   "earliest": "Possibly fall of first year (apply June 1-July 5 before arriving) if 'currently enrolled' covers incoming students; otherwise spring of first year (apply Oct 1-Nov 5)",
+   "time": "Minimum 2 hours per assigned day for at least 2 academic semesters",
+   "access": "Durham VA on Fulton St, across Erwin Rd from Duke Hospital; walkable/Duke Transit to the medical center.",
+   "howToJoin": "Download the packet from the VA Durham volunteer page; submit the complete packet plus health clearance to vhavhadurvoluntaryservices@va.gov inside the window; attend the virtual interview and the mandatory Saturday virtual orientation.",
+   "facts": [
+    {
+     "claim": "Freshmen are eligible.",
+     "evidence": "Freshmen, sophomores, juniors, and seniors currently enrolled in a 2–4-year degree program.",
+     "url": "https://www.va.gov/durham-health-care/work-with-us/volunteer-or-donate/",
+     "status": "verified-current",
+     "applies": "Durham VA college program (fetched Dec 2026; fetched summary wording)"
+    },
+    {
+     "claim": "Hard application windows.",
+     "evidence": "No applications will be accepted outside of these dates, and no exceptions will be made.",
+     "url": "https://www.va.gov/durham-health-care/work-with-us/volunteer-or-donate/",
+     "status": "verified-current",
+     "applies": "Durham VA college program"
+    },
+    {
+     "claim": "No summer cohort.",
+     "evidence": "we do not offer summer college experiences.",
+     "url": "https://www.va.gov/durham-health-care/work-with-us/volunteer-or-donate/",
+     "status": "verified-current",
+     "applies": "Durham VA college program"
+    },
+    {
+     "claim": "HPA lists the VA as across from Duke Hospital with fall and spring windows.",
+     "evidence": "Fall volunteers apply between June 1 to July 5. Spring volunteers apply between October 1 to November 5.",
+     "url": "https://advising.duke.edu/sites/default/files/How%20to%20Find%20Health%20Care%20Experiences_1.docx",
+     "status": "verified-current",
+     "applies": "HPA handout revised Nov 2026"
+    }
+   ],
+   "tradeoffs": "Earlier first-year entry and ED/hospice roles that DUH does not currently list for students, at the cost of federal paperwork and fingerprinting; patient population is veterans only.",
+   "gaps": "Whether an incoming first-year who has not yet matriculated counts as 'currently enrolled' for the June-July fall window; number of slots; whether ED/hospice roles are open in a given term."
+  },
+  {
+   "id": "duke-homecare-hospice-volunteer",
+   "title": "Duke HomeCare & Hospice volunteer (incl. Hock Family Pavilion inpatient hospice)",
+   "kind": "role",
+   "summary": "Hospice volunteering is one of the most substantive patient-contact options open to an 18-year-old with no certification: 18 hours of training, then companionship, family respite, vigil (Compassionate Care) or concierge work at the Hock Family Pavilion inpatient facility. The minimum is only 4 hours per month, and training runs roughly every two months, so a first-year can start in the fall. Several roles are in patients' homes, which needs a car; the inpatient Pavilion concierge role is the realistic no-car option, but its location and bus access were not verified.",
+   "patientContact": "varies",
+   "paid": "unpaid",
+   "earliest": "Fall of first year (training dates in 2026 were bi-monthly, e.g., Oct 17 and Dec 19)",
+   "time": "Minimum 4 hours per month after 18 hours of training",
+   "access": "Home-based roles require a car (HPA marks this listing 'requires a car'); Hock Family Pavilion inpatient role is facility-based; transit access not verified.",
+   "howToJoin": "Complete the interest survey, attend a Zoom information session, interview one-on-one, submit the application, complete 18 hours of training, background check, health clearance and annual flu vaccine. Contact dhch-hospicevolunteerservices@dm.duke.edu or 919-479-0396.",
+   "facts": [
+    {
+     "claim": "Age requirement.",
+     "evidence": "Adult community volunteers must be 18 years or older at the time of application submission.",
+     "url": "https://www.dukehealth.org/volunteer-services/opportunities-homecare-hospice",
+     "status": "verified-current",
+     "applies": "Duke HomeCare & Hospice adult volunteers"
+    },
+    {
+     "claim": "Minimum commitment.",
+     "evidence": "All volunteers are required to commit to a minimum 4 hours per month.",
+     "url": "https://www.dukehealth.org/volunteer-services/opportunities-homecare-hospice",
+     "status": "verified-current",
+     "applies": "Duke HomeCare & Hospice adult volunteers"
+    },
+    {
+     "claim": "Inpatient concierge role supports patients and families.",
+     "evidence": "This role will provide support to patients and families at our inpatient facility.",
+     "url": "https://www.dukehealth.org/volunteer-services/opportunities-homecare-hospice",
+     "status": "verified-current",
+     "applies": "Hock Family Pavilion Concierge"
+    },
+    {
+     "claim": "HPA flags car requirement.",
+     "evidence": "DUKE HOMECARE & HOSPICE (requires a car)",
+     "url": "https://advising.duke.edu/sites/default/files/How%20to%20Find%20Health%20Care%20Experiences_1.docx",
+     "status": "verified-current",
+     "applies": "HPA handout revised Nov 2026"
+    }
+   ],
+   "tradeoffs": "Fewer required hours but much deeper, end-of-life patient interaction than hospital wayfinding; emotionally demanding. Administrative/clerical hospice roles have no patient contact, so ask for a patient-facing role if clinical exposure is the goal.",
+   "gaps": "Pavilion address and transit route; whether students without a car are placed only in facility roles; recent-loss policy may delay patient roles for one year."
+  },
+  {
+   "id": "hpa-shadowing-hiatus-visiting-observer",
+   "title": "Shadowing at Duke: HPA program on hiatus 2026-27; DUHS Visiting Observer route",
+   "kind": "policy",
+   "summary": "The Health Professions Advising (HPA) sponsored shadowing program is on hiatus for the 2026-27 year, so there is currently no Duke-run matching service. Students can still shadow in Duke Health under the DUHS Visiting Observer Policy, but you must find the physician yourself, be 18+, finish a forms packet (confidentiality, TB attestation, background check, immunizations, code of conduct), and the sponsor must get manager approval. Observation is capped at 21 days, without computer access or patient-care participation. HPA's general page describes Duke shadowing clearance as for sophomores through seniors. Alternatives HPA recommends: shadow hometown physicians during breaks, ask your research PI for affiliated clinicians, use the Duke Alumni Network, and ask each physician for the next referral.",
+   "patientContact": "indirect",
+   "paid": "unpaid",
+   "earliest": "Unknown for first-years; HPA describes Duke shadowing clearance as for sophomores-seniors, and observers must be 18+",
+   "time": "Observation experiences limited to 21 days per agreement; HPA notes most students shadow at least 50 hours total",
+   "access": "Duke Health sites; most Durham clinics reachable by Duke Transit/GoDurham, others vary.",
+   "howToJoin": "Identify a willing Duke provider (research PI's clinical colleagues, physician mentors, alumni); the provider (sponsor) gets department manager approval and completes Form A; you complete forms B-H and immunization documentation from the HPA Box link before day one. Outside Duke: email providers with your year, courses, interests and availability; follow up after 7-10 days; log hours.",
+   "facts": [
+    {
+     "claim": "Program paused for the year.",
+     "evidence": "The HPA-Sponsored Shadowing Program will be on hiatus for the 2026-2027 school year.",
+     "url": "https://advising.duke.edu/prehealth/shadowing/",
+     "status": "verified-current",
+     "applies": "2026-27 academic year"
+    },
+    {
+     "claim": "Observers may not participate in care.",
+     "evidence": "Observers may participate in observation only and may not engage in patient care activities.",
+     "url": "https://advising.duke.edu/prehealth/shadowing/",
+     "status": "verified-current",
+     "applies": "DUHS Visiting Observer Policy"
+    },
+    {
+     "claim": "Agreement must precede observation.",
+     "evidence": "A completed Visiting Observer Agreement is required before any observation experience begins.",
+     "url": "https://advising.duke.edu/prehealth/shadowing/",
+     "status": "verified-current",
+     "applies": "DUHS Visiting Observer Policy"
+    },
+    {
+     "claim": "Typical shadowing volume.",
+     "evidence": "Most students shadow for at least 50 hours and many will shadow for many more.",
+     "url": "https://advising.duke.edu/prehealth/prepare/gain-experience/",
+     "status": "verified-current",
+     "applies": "HPA guidance"
+    },
+    {
+     "claim": "HPA recommends asking research mentors.",
+     "evidence": "ask your PI or research mentor if there are physicians connected with the research project that you could reach out to.",
+     "url": "https://advising.duke.edu/sites/default/files/How%20to%20Find%20Health%20Care%20Experiences_1.docx",
+     "status": "verified-current",
+     "applies": "HPA handout revised Nov 2026"
+    },
+    {
+     "claim": "Hour ranges vary.",
+     "evidence": "Some applicants will shadow for 50 hours, others for 100 to 200 hours.",
+     "url": "https://advising.duke.edu/sites/default/files/How%20to%20Find%20Health%20Care%20Experiences_1.docx",
+     "status": "verified-current",
+     "applies": "HPA handout revised Nov 2026"
+    },
+    {
+     "claim": "HPA says shadowing is expected.",
+     "evidence": "Yes, shadowing is a key component to help students understand each healthcare role.",
+     "url": "https://advising.duke.edu/frequently-asked-prehealth-questions/",
+     "status": "verified-current",
+     "applies": "HPA FAQ"
+    }
+   ],
+   "tradeoffs": "Shadowing shows the physician's role but is not patient contact; it complements, and cannot replace, volunteer or paid patient care. Without the HPA matching program, students with research mentors in clinical departments have an advantage.",
+   "gaps": "Whether the HPA program returns for 2027-28 (the Class of 2031's first year); whether first-years can use the Visiting Observer route (the policy page states only the 18+ rule)."
+  },
+  {
+   "id": "duke-university-ems-duems",
+   "title": "Duke University EMS (DUEMS) – student-run volunteer event medicine squad",
+   "kind": "organization",
+   "summary": "DUEMS is an all-volunteer, student-run event-medicine squad under Duke Life Flight's medical oversight that covers Duke football and basketball games and campus events. It is not a 911 ambulance service: Durham County EMS answers campus 911 calls. Joining is an annual, competitive fall process (the FAQ cites roughly 15-30 applicants for 3-5 spots per window); the join page requires EMT-B certification and four active semesters after joining, though the FAQ says enthusiasm can offset lack of state certification. Members volunteer about 20 hours a month, unpaid.",
+   "patientContact": "direct",
+   "paid": "unpaid",
+   "earliest": "Fall of first year only if already EMT-B certified before arrival; otherwise realistically sophomore fall after a spring EMT course",
+   "time": "About 20 hours per month; weekly continuing education; event-driven shifts",
+   "access": "On campus (Duke athletics venues); office at 301 Swift Ave; no car needed.",
+   "howToJoin": "Get EMT-B (or contact duemspersonnel@duke.edu about the Durham Tech class), hold AHA BLS, apply during the fall membership drive, interview with two scenarios.",
+   "facts": [
+    {
+     "claim": "Organizational status.",
+     "evidence": "an all-volunteer, student-run division of the police department and Duke Life Flight",
+     "url": "https://duke-ems.squarespace.com/about-us",
+     "status": "verified-current",
+     "applies": "DUEMS about page"
+    },
+    {
+     "claim": "Time commitment.",
+     "evidence": "volunteer 20 hours per month in order to serve their community",
+     "url": "https://duke-ems.squarespace.com/about-us",
+     "status": "verified-current",
+     "applies": "DUEMS about page"
+    },
+    {
+     "claim": "EMT-B required on join page.",
+     "evidence": "Holds a valid national registration or state certification as an EMT-B or higher",
+     "url": "https://duke-ems.squarespace.com/joining-the-squad",
+     "status": "verified-current",
+     "applies": "Requirements as of Fall 2025; Fall 2026 cohort"
+    },
+    {
+     "claim": "Durham County EMS handles 911 transport for campus.",
+     "evidence": "Durham County EMS is the county-run Advanced Life Support transport agency",
+     "url": "https://duke-ems.squarespace.com/faq",
+     "status": "verified-current",
+     "applies": "DUEMS FAQ (fetched summary wording)"
+    }
+   ],
+   "tradeoffs": "Real assessment and treatment responsibility on campus with no commute, but patient volume is lower and more episodic than a transporting ambulance agency or an ED; low acceptance rate. Compared with scribing, more hands-on and unpaid; compared with hospital volunteering, requires certification first.",
+   "gaps": "Conflict between join page (EMT-B required) and FAQ (enthusiasm can offset certification); exact current acceptance numbers; an 'Empowerment Scholarship' for EMT training appeared only in search snippets and was not confirmed on pages read."
+  },
+  {
+   "id": "durham-tech-emt-course",
+   "title": "Durham Tech EMT (initial provider) course – certification route used by Duke students",
+   "kind": "program",
+   "summary": "The EMT-B course DUEMS points Duke undergraduates to is run and taught by Durham Tech (not for Duke credit). The listed sections run late January to late April, either evenings/weekends (Tue/Thu 5-10 pm plus Saturdays) or daytime (Mon/Wed/Fri 8 am-3 pm), with at least 48 clinical hours and 10 patient assessments. Listed cost is $251 tuition (estimated $251-$684 total); DUEMS's page lists $285 tuition plus about $300 in pants, boots, stethoscope and textbook. Requirements include a valid driver's license and an in-person information session at the Orange County Campus in Hillsborough, which is hard to reach without a car.",
+   "patientContact": "direct",
+   "paid": "unpaid",
+   "earliest": "Spring of first year (Jan-Apr sections), though the evening section is a heavy load alongside first-year chemistry",
+   "time": "Evening section: about 16 hours/week of class plus clinicals; daytime section conflicts with most class schedules",
+   "access": "Orange County Campus (Hillsborough) classroom; clinical sites vary; requires a car or rides; driver's license required.",
+   "howToJoin": "Email duemspersonnel@duke.edu (Duke undergrads) to express interest; attend the mandatory in-person info session; register in Durham Tech Continuing Education; upload immunizations, drug test and health forms to Castlebranch.",
+   "facts": [
+    {
+     "claim": "Course is a Durham Tech course.",
+     "evidence": "it is operated and instructed by Durham Tech staff",
+     "url": "https://duke-ems.squarespace.com/emt-training",
+     "status": "verified-current",
+     "applies": "DUEMS EMT training page"
+    },
+    {
+     "claim": "Clinical requirements.",
+     "evidence": "A minimum of 48 hours of clinicals",
+     "url": "https://www.durhamtech.edu/continuing-education/emt-initial-provider",
+     "status": "verified-current",
+     "applies": "Durham Tech EMT page, spring sections (fetched summary wording)"
+    },
+    {
+     "claim": "Info session is in person only.",
+     "evidence": "There are no virtual options available.",
+     "url": "https://www.durhamtech.edu/continuing-education/emt-initial-provider",
+     "status": "verified-current",
+     "applies": "Durham Tech EMT page"
+    },
+    {
+     "claim": "Age rule.",
+     "evidence": "must be 17 years old on or before the official end date of the EMT course.",
+     "url": "https://www.durhamtech.edu/continuing-education/emt-initial-provider",
+     "status": "verified-current",
+     "applies": "Durham Tech EMT page"
+    }
+   ],
+   "tradeoffs": "Unlocks DUEMS and paid EMT work, but the Hillsborough location and driver's license requirement are real barriers without a car; a summer EMT course near home before or after first year may be more practical.",
+   "gaps": "Exact 2027-28 section dates and Duke-student fee waivers; the 'registration fee waived for qualified participants' rule is not explained; travel from campus to Hillsborough by transit not verified."
+  },
+  {
+   "id": "duke-life-flight-ride-along-and-emt-academy",
+   "title": "Duke Life Flight: ride-alongs (restricted) and paid EMT Academy (on hold)",
+   "kind": "program",
+   "summary": "Duke Life Flight's paid EMT Academy, which paid trainees through a 3-month Durham Tech EMT course and then hired them as EMTs, ran once in 2023 and is on hold. Its ride-along program is not open to undergraduates as such: participants must be 18+ and already a pre-hospital provider, respiratory therapist, firefighter, dispatcher, nurse or physician, so a certified EMT student could qualify for a single day-shift ride per year (October-April only).",
+   "patientContact": "indirect",
+   "paid": "varies",
+   "earliest": "After EMT certification (ride-along); EMT Academy unavailable",
+   "time": "Ride-along: one day shift per calendar year, max two per five years",
+   "access": "Durham, Henderson or Smithfield bases; Durham base transport not verified.",
+   "howToJoin": "Ride-along: submit the online request at least 14 days ahead with ID and vaccination verification; sign waiver. EMT Academy: call 1-800-362-5433 to ask about reopening.",
+   "facts": [
+    {
+     "claim": "EMT Academy paused.",
+     "evidence": "The EMT Cadet Program is currently on hold.",
+     "url": "https://lifeflight.duhs.duke.edu/node/18",
+     "status": "verified-current",
+     "applies": "Life Flight EMT Academy page (undated)"
+    },
+    {
+     "claim": "Ride-along eligibility is limited to providers.",
+     "evidence": "Must be a respiratory therapist, pre-hospital provider, fire fighter, 911 dispatcher",
+     "url": "https://lifeflight.duhs.duke.edu/node/17",
+     "status": "verified-current",
+     "applies": "Life Flight ride-along page"
+    },
+    {
+     "claim": "Frequency limit.",
+     "evidence": "Participants are limited to one ride-along per calendar year, with a maximum of two per five-year period.",
+     "url": "https://lifeflight.duhs.duke.edu/node/17",
+     "status": "verified-current",
+     "applies": "Life Flight ride-along page"
+    }
+   ],
+   "tradeoffs": "A one-time observation, not a sustained experience; useful only after EMT certification.",
+   "gaps": "Whether the EMT Academy restarts; whether DUEMS members get preferential ride-along access."
+  },
+  {
+   "id": "durham-county-ems-students",
+   "title": "Durham County EMS: no public ride-along; student rides through school EMS programs; jobs need NC certification",
+   "kind": "organization",
+   "summary": "Durham County EMS is the county 911 ambulance service covering Duke's campus. No public observer or volunteer ride-along program was documented on the county pages; student ride time is arranged through contracts with EMS educational programs, which in practice means through a course such as Durham Tech's. Paid county EMT jobs require North Carolina EMS certification (National Registry cannot substitute) and a two-day in-person assessment center, which is a heavy commitment for a full-time undergraduate.",
+   "patientContact": "direct",
+   "paid": "varies",
+   "earliest": "During an EMT course (clinical rides); paid work only after NC certification",
+   "time": "Not documented for part-time/student employees",
+   "access": "County stations; requires transport.",
+   "howToJoin": "Ride time: through your EMT program's clinical coordinator. Employment: Durham County Careers application, then the assessment center.",
+   "facts": [
+    {
+     "claim": "NC certification required for hire.",
+     "evidence": "This includes obtaining North Carolina EMS certification (National Registry cannot be substituted).",
+     "url": "https://dconc.gov/county-departments/departments-a-e/emergency-medical-services/ems-students",
+     "status": "verified-current",
+     "applies": "Durham County EMS hiring page"
+    },
+    {
+     "claim": "In-person assessment center.",
+     "evidence": "Candidates must be physically present for one of the two-day Assessment Center to be considered for hire.",
+     "url": "https://dconc.gov/county-departments/departments-a-e/emergency-medical-services/ems-students",
+     "status": "verified-current",
+     "applies": "Durham County EMS hiring page"
+    }
+   ],
+   "tradeoffs": "The highest-acuity patient contact available to an EMT, but not realistic as a volunteer role; DUEMS is the on-campus alternative.",
+   "gaps": "Whether part-time/PRN EMT-B positions exist for students; a county page describing education-contract ride-alongs appeared only in search snippets and was not read."
+  },
+  {
+   "id": "paid-cna-nursing-care-assistant",
+   "title": "Paid route: Nurse Aide I (CNA) certification, then Duke Health Nursing Care Assistant jobs",
+   "kind": "role",
+   "summary": "Becoming a North Carolina Nurse Aide I is the main way an undergraduate can be paid to give hands-on bedside care (vitals, bathing, ambulation) at Duke hospitals. Durham Tech's continuing-education Nurse Aide I course takes about 11 weeks (6-week summer option), needs AHA BLS and immunizations, and the hospital-based section requires age 18. Duke posts Nursing Care Assistant I roles, including PRN (per diem) ones, but every posting I opened had closed, so pay and minimum-shift rules could not be verified. Duke's 'Professional Nursing Assistant' summer role is for nursing students, not premeds.",
+   "patientContact": "direct",
+   "paid": "paid",
+   "earliest": "Summer after first year (6-week summer course), then PRN work",
+   "time": "Course ~11 weeks (or 6 in summer); PRN shift minimums vary by posting (unverified)",
+   "access": "Durham Tech Main Campus (Durham), Orange County Campus or Carrboro site; clinical site assigned; Duke hospitals reachable by Duke Transit.",
+   "howToJoin": "Get AHA BLS; enroll in Nurse Aide I (Durham Tech or a hometown program in summer); pass the state competency test via Credentia; get listed on the NC Nurse Aide I registry; search careers.dukehealth.org for 'Nursing Care Assistant I PRN'.",
+   "facts": [
+    {
+     "claim": "Course length.",
+     "evidence": "Approximately 11 weeks.",
+     "url": "https://www.durhamtech.edu/continuing-education/nurse-aide-I-continuing-education/faq",
+     "status": "verified-current",
+     "applies": "Durham Tech Nurse Aide I FAQ"
+    },
+    {
+     "claim": "Age rule for hospital-based section.",
+     "evidence": "18 years old for hospital-based course (3240B)",
+     "url": "https://www.durhamtech.edu/continuing-education/nurse-aide-I-continuing-education/faq",
+     "status": "verified-current",
+     "applies": "Durham Tech Nurse Aide I FAQ"
+    },
+    {
+     "claim": "Duke nursing-assistant job description requires registry listing.",
+     "evidence": "Currently listed as a Nursing Assistant I (NA I) with the Division of North Carolina Facility Services",
+     "url": "https://forms.hr.duke.edu/descriptions/duhs/select.php?ID=4600",
+     "status": "verified-current",
+     "applies": "DUHS job code 4600 (PNA; nursing-student role)"
+    },
+    {
+     "claim": "Career Center lists CNA as direct patient care.",
+     "evidence": "Direct patient care, teamwork, communication",
+     "url": "https://careerhub.students.duke.edu/resources/clinical-opportunities-for-prehealth-students/",
+     "status": "verified-current",
+     "applies": "Duke Career Center prehealth clinical page"
+    }
+   ],
+   "tradeoffs": "Most hands-on paid clinical role available; physically demanding 8-12 hour shifts are hard to combine with a science course load. Compared with scribing: more patient care, less exposure to physician reasoning.",
+   "gaps": "Current Duke CNA pay, PRN minimums and whether units hire part-time undergraduates; Durham Tech Nurse Aide course cost for 2027."
+  },
+  {
+   "id": "paid-medical-scribe",
+   "title": "Paid route: medical scribe (Duke and Triangle employers)",
+   "kind": "role",
+   "summary": "Scribing pays you to document visits in real time beside physicians, giving close exposure to clinical reasoning but limited hands-on patient care. Duke's own School of Medicine posted a medical scribe job in Durham (now closed), and the Career Center lists scribing as a recognized prehealth role. Pay and hiring patterns for Durham-area scribe companies were seen only in job-board search snippets, not on pages read, so treat them as unverified.",
+   "patientContact": "indirect",
+   "paid": "paid",
+   "earliest": "Varies by employer; many require training and set minimum shifts",
+   "time": "Unknown; employer-specific",
+   "access": "Duke clinics are reachable by Duke Transit; private practices vary.",
+   "howToJoin": "Search careers.duke.edu and careers.dukehealth.org for 'scribe'; check Duke CareerHub job postings; apply to scribe companies serving Triangle clinics.",
+   "facts": [
+    {
+     "claim": "Duke posted a Durham medical scribe role, now closed.",
+     "evidence": "Thank you for your interest, this position is no longer available.",
+     "url": "https://careers.duke.edu/job/Durham-Medical-Scribe-NC-27710/1302280500",
+     "status": "verified-current",
+     "applies": "Duke careers requisition (closed as of Dec 2026)"
+    },
+    {
+     "claim": "Career Center lists Medical Scribe among clinical roles.",
+     "evidence": "Medical Scribe",
+     "url": "https://careerhub.students.duke.edu/resources/clinical-opportunities-for-prehealth-students/",
+     "status": "verified-current",
+     "applies": "Duke Career Center prehealth clinical page"
+    }
+   ],
+   "tradeoffs": "Scribe vs EMT: scribing shows physician decision-making and documentation; EMT gives your own patient assessments. Scribe vs CNA: less bedside care. Admissions advisors often treat scribing as between shadowing and patient care (student-forum opinion, not verified on Duke pages).",
+   "gaps": "Current Duke scribe openings, pay, minimum hours, and whether Duke EDs use undergraduate scribes."
+  },
+  {
+   "id": "clinical-research-crisp-and-study-teams",
+   "title": "Clinical research assistant roles: CTSI CRISP internships and study-team positions",
+   "kind": "program",
+   "summary": "Duke undergraduates can work on clinical studies two ways: as paid or work-study staff added to a study's Key Personnel through the study coordinator, or as unpaid (or for-credit) interns placed through the CTSI Clinical Research Internship Portal (CRISP). Interns can help with recruitment and observe screening, and Duke undergraduates may help with consent on some minimal-risk studies, but cannot perform procedures. CRISP does not guarantee placement. Note: unlike some medical centers, I found no Duke undergraduate Emergency Department research-associate program; Duke EM's clinical research page describes only full-time coordinators and research staff.",
+   "patientContact": "varies",
+   "paid": "varies",
+   "earliest": "Any semester; timing set with the supervising preceptor",
+   "time": "A full semester to a summer; hours set with supervisor",
+   "access": "Duke medical campus and DCRI; most reachable by Duke Transit.",
+   "howToJoin": "Email crisp@duke.edu with a resume and answers to seven questions (interests, timeframe, hours, goals, credit, unpaid status); or contact a study coordinator directly for paid/work-study roles; complete the 'Getting Started with Your Clinical Research Internship' module.",
+   "facts": [
+    {
+     "claim": "Internship length.",
+     "evidence": "Internships may range from a full semester to a summer.",
+     "url": "https://ctsi.duke.edu/career-development/clinical-research-internship-portal-crisp/students",
+     "status": "verified-current",
+     "applies": "CTSI CRISP student page"
+    },
+    {
+     "claim": "No guaranteed placement.",
+     "evidence": "CRISP does NOT guarantee placement with a preceptor.",
+     "url": "https://ctsi.duke.edu/career-development/clinical-research-internship-portal-crisp/students",
+     "status": "verified-current",
+     "applies": "CTSI CRISP student page"
+    },
+    {
+     "claim": "Procedure limits.",
+     "evidence": "Interns cannot perform medical procedures on participants and record those data for a study.",
+     "url": "https://ctsi.duke.edu/career-development/clinical-research-internship-portal-crisp/students",
+     "status": "verified-current",
+     "applies": "CTSI CRISP student page"
+    },
+    {
+     "claim": "Duke ED research is staffed by full-time coordinators.",
+     "evidence": "Our program employs highly trained, full time research coordinators and a variable number of additional research staff.",
+     "url": "https://emergencymedicine.duke.edu/research/clinical-research/collaborate-us",
+     "status": "verified-current",
+     "applies": "Duke EM clinical research page"
+    }
+   ],
+   "tradeoffs": "Combines research credit with structured participant contact; less bedside time than volunteering or CNA work. Pairs well with a physician-scientist path because coordinators and PIs can become letter writers.",
+   "gaps": "Volume of openings; whether oncology (Duke Cancer Institute) trials take CRISP interns. Absence of a Duke ED undergraduate RA program is based on pages read, not department confirmation."
+  },
+  {
+   "id": "help-desk-paralleled-navigators",
+   "title": "Help Desk / ParallelED – student community resource navigators (Duke ED, Lincoln CHC, Duke Endocrinology)",
+   "kind": "organization",
+   "summary": "Help Desk is a student-led program, run with Duke Health and Lincoln Community Health Center, in which trained undergraduates screen patients for unmet social needs (food, housing, utilities) and refer and follow up, including in Duke's emergency department waiting room (the ParallelED arm). It gives repeated, direct patient conversations and fits global/public health and social-determinants interests. Volunteers trained for about two months before taking shifts (2022 reporting), commit at least 4 hours per week, and the site said it was not accepting applications when checked.",
+   "patientContact": "direct",
+   "paid": "unpaid",
+   "earliest": "Any semester when recruiting opens (recruits each semester; not open when checked Dec 2026)",
+   "time": "Minimum 4 hours/week; ~2 months of initial training (2022 report)",
+   "access": "Duke ED and Endocrinology on the medical campus (Duke Transit); Lincoln CHC on Fayetteville St (GoDurham; not verified).",
+   "howToJoin": "Monitor sites.duke.edu/sdohhelpdesk for semester recruitment; Spanish speakers are specifically recruited.",
+   "facts": [
+    {
+     "claim": "What volunteers do.",
+     "evidence": "trained student volunteers serve patients by screening them for unmet social needs",
+     "url": "https://sites.duke.edu/sdohhelpdesk/help-desk-model/",
+     "status": "verified-current",
+     "applies": "Help Desk site"
+    },
+    {
+     "claim": "Application status when checked.",
+     "evidence": "Currently not accepting applications.",
+     "url": "https://sites.duke.edu/sdohhelpdesk/volunteer/apply-to-be-a-volunteer/",
+     "status": "verified-current",
+     "applies": "Help Desk site, Dec 2026"
+    },
+    {
+     "claim": "Training length.",
+     "evidence": "go through about two months of training before they can sign up for a shift.",
+     "url": "https://www.northcarolinahealthnews.org/2022/04/27/these-undergraduates-help-connect-patients-in-dukes-er-with-food-housing-and-utility-support/",
+     "status": "historical",
+     "applies": "NC Health News, April 2022"
+    }
+   ],
+   "tradeoffs": "More patient conversation and public-health substance than hospital wayfinding, plus ED exposure; it is social-needs navigation, not clinical care.",
+   "gaps": "Next recruitment date; selectivity; current shift structure."
+  },
+  {
+   "id": "lincoln-chc-refugee-health-internship",
+   "title": "Lincoln Community Health Center refugee health internship (language-based)",
+   "kind": "program",
+   "summary": "Lincoln Community Health Center, Durham's federally qualified health center, has hosted a refugee-patient internship open to undergraduates that needs no medical experience: interns work with social workers, nurses and physicians to remind patients of appointments, connect them to services and arrange transport. It favors students who speak a language other than English. The only source is a July 2024 story, so current availability and pay status are unknown.",
+   "patientContact": "direct",
+   "paid": "unknown",
+   "earliest": "unknown",
+   "time": "unknown",
+   "access": "Lincoln CHC, Durham (GoDurham bus likely; not verified).",
+   "howToJoin": "Email the contact listed in the 2024 article (bahar.esmaili@duke.edu) to ask about current openings.",
+   "facts": [
+    {
+     "claim": "Open to undergraduates without medical experience.",
+     "evidence": "open to undergraduate or graduate students",
+     "url": "https://globalhealth.duke.edu/news/easing-way-refugee-patients",
+     "status": "historical",
+     "applies": "DGHI news, July 30, 2024"
+    },
+    {
+     "claim": "Language skill matters.",
+     "evidence": "Talking to patients in their preferred language puts them at ease.",
+     "url": "https://globalhealth.duke.edu/news/easing-way-refugee-patients",
+     "status": "historical",
+     "applies": "DGHI news, July 30, 2024"
+    }
+   ],
+   "tradeoffs": "Strong fit for global health plus community health; depends on language skills.",
+   "gaps": "Current status, pay, hours."
+  },
+  {
+   "id": "durham-free-clinics-samaritan",
+   "title": "Durham free/charitable clinics for undergraduates (Samaritan Health Center) – limited roles",
+   "kind": "organization",
+   "summary": "Durham free-clinic volunteering for undergraduates is thinner than at many universities. Samaritan Health Center's own volunteer page asks for clinicians (physicians, optometrists, nurses, nursing assistants, respiratory therapists) and interpreters, while Duke's HPA handout describes non-medical roles there (children's activities, projects, data) and flags that it requires a car. I found no Duke undergraduate-run free clinic; the well-known student-run clinic in the area (SHAC) belongs to UNC.",
+   "patientContact": "varies",
+   "paid": "unpaid",
+   "earliest": "unknown",
+   "time": "Clinician volunteers: monthly or quarterly shifts; undergraduate roles not specified",
+   "access": "Durham; HPA says requires a car.",
+   "howToJoin": "Use the 'Get Started' volunteer form on Samaritan's site or email info@samaritanhealthcenter.org; ask specifically about non-medical or interpreter roles.",
+   "facts": [
+    {
+     "claim": "HPA describes non-medical volunteering and a car requirement.",
+     "evidence": "SAMARITAN HEALTH CENTER (requires a car): Be a non-medical volunteer and help play with children, do projects, manage data",
+     "url": "https://advising.duke.edu/sites/default/files/How%20to%20Find%20Health%20Care%20Experiences_1.docx",
+     "status": "verified-current",
+     "applies": "HPA handout revised Nov 2026"
+    },
+    {
+     "claim": "Clinic's page focuses on licensed volunteers.",
+     "evidence": "Board certification (or a resident training license)",
+     "url": "https://dahlia-plantain-6ek6.squarespace.com/volunteer",
+     "status": "verified-current",
+     "applies": "Samaritan volunteer page (clinician requirement)"
+    }
+   ],
+   "tradeoffs": "Interpreter or certified (CNA) volunteers get the most patient contact; non-medical volunteers may have little.",
+   "gaps": "Whether Duke medical-student-run community clinics accept undergraduate volunteers was not established; the Lincoln, Samaritan and Help Desk options are the documented ones."
+  },
+  {
+   "id": "duke-benefits-enrollment-center-call-center",
+   "title": "Duke Benefits Enrollment Center call-center volunteer (Division of Community Health)",
+   "kind": "role",
+   "summary": "Duke undergraduates staff the Benefits Enrollment Center call center, helping low-income, mostly older Durham patients connect to benefits so they do not have to choose between care and necessities. Contact is by phone, so it builds patient-communication and social-determinants knowledge, but it is not in-person clinical exposure. It is listed in HPA's November 2026 handout with a coordinator contact.",
+   "patientContact": "indirect",
+   "paid": "unpaid",
+   "earliest": "unknown (no class-year rule stated)",
+   "time": "unknown",
+   "access": "Not stated (call center); likely Duke-affiliated office.",
+   "howToJoin": "Call 919-681-7356 or email the BEC coordinator listed in the HPA handout (david.regan@duke.edu).",
+   "facts": [
+    {
+     "claim": "Undergraduates work the call center.",
+     "evidence": "Duke Undergraduate students work as call center representatives assist patients with connecting to benefits offered by the BEC.",
+     "url": "https://advising.duke.edu/sites/default/files/How%20to%20Find%20Health%20Care%20Experiences_1.docx",
+     "status": "verified-current",
+     "applies": "HPA handout revised Nov 2026"
+    }
+   ],
+   "tradeoffs": "Easy to fit in a schedule and strong for public health or implementation interests; weaker than bedside roles as 'clinical' experience.",
+   "gaps": "Hours, location, training, selectivity."
+  },
+  {
+   "id": "hpa-prehealth-advising-structure",
+   "title": "Duke Health Professions Advising (HPA): how and when you meet advisors",
+   "kind": "advising",
+   "summary": "Every first-year at Duke has an assigned prehealth advisor based on first-year dorm, booked through that advisor's Calendly; upper-class students must register with HPA to be assigned. Before 1:1 meetings HPA expects a completed Pulse Check (self-assessment of expected experiences) and a Four-Year Plan, and it runs first-year workshops (HPA 101-150) and drop-in hours for quick questions. HPA does not advise admitted-but-not-enrolled students, so advising starts when you arrive.",
+   "patientContact": "none",
+   "paid": "unpaid",
+   "earliest": "Fall of first year",
+   "time": "Workshops plus 1:1 appointments as needed",
+   "access": "HPA office, 333 Old Chem Building, West Campus.",
+   "howToJoin": "Register with HPA, join the prehealth listserv (clinical openings are posted there), complete the Pulse Check and Four-Year Plan, then book with your dorm-assigned advisor.",
+   "facts": [
+    {
+     "claim": "First-years are pre-assigned by dorm.",
+     "evidence": "All first years have an assigned prehealth advisor based on first year dorms below.",
+     "url": "https://advising.duke.edu/prehealth/advising/",
+     "status": "verified-current",
+     "applies": "2025-26/2026-27 HPA page"
+    },
+    {
+     "claim": "No advising for prospective students.",
+     "evidence": "We are not able to meet with or advise prospective students.",
+     "url": "https://advising.duke.edu/prehealth/advising/",
+     "status": "verified-current",
+     "applies": "HPA page"
+    },
+    {
+     "claim": "Listserv carries clinical openings.",
+     "evidence": "We frequently receive notices for clinical volunteering opportunities throughout the academic year and during the summer.",
+     "url": "https://advising.duke.edu/sites/default/files/How%20to%20Find%20Health%20Care%20Experiences_1.docx",
+     "status": "verified-current",
+     "applies": "HPA handout revised Nov 2026"
+    }
+   ],
+   "tradeoffs": "Advisors are generalists with large caseloads; specialized MD/PhD or MD/MBA planning may need faculty mentors as well.",
+   "gaps": "Advisor caseload size; whether 2027-28 dorm assignments follow the same model."
+  },
+  {
+   "id": "prehealth-course-requirements-duke-numbers",
+   "title": "Prehealth coursework at Duke by course number (chemistry, math, biology, physics, statistics, social science, writing)",
+   "kind": "policy",
+   "summary": "HPA's list for clinical health professions is: a chemistry series ending in BIOCHEM 301 (e.g., CHEM 101DL, 201DL, 202L, 210DL; AP credit changes the entry point); one Calculus I (MATH 111L, or 105L+106L, or AP); BIOLOGY 201L + 202L plus physiology for Trinity students; PHYSICS 121L + 122L for Trinity (151L/152L for Pratt); one statistics course (STA 101L, 102L, 198L or 199L, or Soc 333, or PSY 204L+205L together); PSY 101 or similar; one medical sociology course; and two writing courses (WRITING 101/120 plus a W-coded course). HPA advises Trinity students to start with chemistry and math, then add biology and then physics, and to delay statistics until you know your major unless you plan to major in statistics. Requirements vary by medical school, and Duke's own School of Medicine calls its list recommended, not required.",
+   "patientContact": "none",
+   "paid": "credit",
+   "earliest": "Fall of first year",
+   "time": "Roughly 12-16 courses across 3-4 years",
+   "access": "On campus.",
+   "howToJoin": "Take placement exams, then build a Four-Year Plan with your HPA advisor.",
+   "facts": [
+    {
+     "claim": "Statistics options.",
+     "evidence": "Statistics 101L, 102L, 198L or 199L",
+     "url": "https://advising.duke.edu/prehealth/prepare/course/",
+     "status": "verified-current",
+     "applies": "HPA course page"
+    },
+    {
+     "claim": "Physics sequence for Trinity.",
+     "evidence": "Physics 121L + 122L (Trinity students); 151L + 152L (Pratt students)",
+     "url": "https://advising.duke.edu/prehealth/prepare/course/",
+     "status": "verified-current",
+     "applies": "HPA course page"
+    },
+    {
+     "claim": "Typical Trinity sequence.",
+     "evidence": "Most Trinity students will begin with Chemistry and Math, then add Biology and then Physics.",
+     "url": "https://advising.duke.edu/prehealth/prepare/planning-classes/",
+     "status": "verified-current",
+     "applies": "HPA planning page"
+    },
+    {
+     "claim": "Duke SOM coursework is advisory.",
+     "evidence": "not required",
+     "url": "https://medschool.duke.edu/education/health-professions-education/doctor-medicine-program/admissions/admissions-process-1",
+     "status": "verified-current",
+     "applies": "Duke SOM academic expectations"
+    }
+   ],
+   "tradeoffs": "Front-loading all science leaves less room for the global health co-major, economics or arts; HPA notes most Duke premeds apply with a gap year, which relieves this pressure.",
+   "gaps": "Specific physiology course numbers vary (EvAnth 330, Biology 329D, etc.); requirements for individual target schools must be checked separately."
+  },
+  {
+   "id": "prehealth-ap-credit-su-and-outside-courses",
+   "title": "AP credit, pass/fail (S/U), and outside-course rules for Duke premeds",
+   "kind": "policy",
+   "summary": "AP credit usually satisfies medical school requirements, but a few schools will not accept AP for required courses; HPA's AP-based chemistry and physics tracks (e.g., CHEM 21 by AP) still require upper-level lab courses at Duke. Prerequisites should be taken for a letter grade when grading is offered, and S/U is fine only for non-prerequisites. Take most requirements at Duke: community-college and online courses are discouraged, courses abroad are 'routinely not' accepted, and you should not repeat at Duke a course taken elsewhere. Duke's own medical school accepts AP if the undergraduate institution approves it, and it prefers in-person, letter-graded science labs.",
+   "patientContact": "none",
+   "paid": "credit",
+   "earliest": "Applies from first semester",
+   "time": "n/a",
+   "access": "n/a",
+   "howToJoin": "Confirm AP placements with HPA and departments before first-year registration; check each target school's AP policy.",
+   "facts": [
+    {
+     "claim": "AP usually works.",
+     "evidence": "AP credit will usually satisfy admissions requirements.",
+     "url": "https://advising.duke.edu/prehealth/prepare/course/",
+     "status": "verified-current",
+     "applies": "HPA course page"
+    },
+    {
+     "claim": "Some schools reject AP.",
+     "evidence": "There are a few schools that will not accept AP credit for a required course.",
+     "url": "https://advising.duke.edu/prehealth/prepare/course/",
+     "status": "verified-current",
+     "applies": "HPA course page"
+    },
+    {
+     "claim": "Do not repeat outside courses at Duke.",
+     "evidence": "Do not take a course elsewhere and then return and repeat it at Duke.",
+     "url": "https://advising.duke.edu/prehealth/prepare/planning-classes/",
+     "status": "verified-current",
+     "applies": "HPA planning page"
+    },
+    {
+     "claim": "Duke SOM preference for labs.",
+     "evidence": "We prefer, however, that science and laboratory classes are conducted in person and for a letter grade.",
+     "url": "https://medschool.duke.edu/education/health-professions-education/doctor-medicine-program/admissions/admissions-process-1",
+     "status": "verified-current",
+     "applies": "Duke SOM 2026-27 cycle"
+    }
+   ],
+   "tradeoffs": "For a student arriving with dual-credit college coursework from an early-college program, how Duke posts that credit (transfer vs AP) matters; using it to skip intro courses saves time but some schools may want upper-level replacements.",
+   "gaps": "How Duke treats dual-enrollment/early-college transcripts for prehealth purposes was not covered on pages read (ask HPA and the Registrar)."
+  },
+  {
+   "id": "med-school-application-timeline-institutional-letter",
+   "title": "Applying from Duke: timeline, RMA meetings and the Duke Institutional Letter Packet",
+   "kind": "advising",
+   "summary": "Duke does not write a traditional committee recommendation; HPA prepares an Institutional Letter Packet that includes a 'Duke Institutional Letter' summarizing your academics, which is not a letter of recommendation, plus your recommenders' letters. For the 2027-entry cycle, applicants attended Assessing Candidacy workshops in fall, had Review My Application (RMA) meetings January-March, declared intent by April 1, had letters uploaded to PrivateFolio by about June 1, and requested packets by August 3. The medical packet needs letters from a science instructor, someone outside the classroom (e.g., research mentor), and one more writer. Nearly 90% of Duke premeds apply with at least one gap year, so a Class of 2031 student would typically apply in spring-summer 2031 (after graduation) or 2030 (no gap).",
+   "patientContact": "none",
+   "paid": "unpaid",
+   "earliest": "Planning starts fall of the year before applying",
+   "time": "About 10 months from first workshop to submission",
+   "access": "n/a",
+   "howToJoin": "Complete Pulse Check, attend AC 400-405 workshops, schedule an RMA meeting, declare intent, set up PrivateFolio.",
+   "facts": [
+    {
+     "claim": "Institutional letter is not a recommendation.",
+     "evidence": "The Duke Institutional Letter is not a Letter of Recommendation.",
+     "url": "https://advising.duke.edu/prehealth/apply/letters-of-recommendation/",
+     "status": "verified-current",
+     "applies": "HPA letters page, 2026 cycle"
+    },
+    {
+     "claim": "RMA meeting window.",
+     "evidence": "RMA meetings are held January through the end of March 2026 for first time applicants",
+     "url": "https://advising.duke.edu/MedSchool2027M/",
+     "status": "verified-current",
+     "applies": "Fall 2027 matriculation cycle"
+    },
+    {
+     "claim": "Gap year norm.",
+     "evidence": "Nearly 90% of all premeds apply with at least one gap year from Duke.",
+     "url": "https://advising.duke.edu/frequently-asked-prehealth-questions/",
+     "status": "verified-current",
+     "applies": "HPA FAQ"
+    },
+    {
+     "claim": "Do not over-collect letters.",
+     "evidence": "You can add up to 3 more additional letters but more is not more.",
+     "url": "https://advising.duke.edu/prehealth/apply/letters-of-recommendation/",
+     "status": "verified-current",
+     "applies": "HPA letters page"
+    }
+   ],
+   "tradeoffs": "A sustained research mentor and a clinical supervisor who know you well are worth more than many shallow experiences; plan by sophomore year whose letters you will need.",
+   "gaps": "Exact dates for the 2030/2031 cycles will change."
+  },
+  {
+   "id": "duke-md-mba-program",
+   "title": "Duke MD/MBA (School of Medicine + Fuqua) and Health Sector Management",
+   "kind": "program",
+   "summary": "Duke's MD/MBA is a 5-year program: two years of medicine, then a third year combining medicine with the Fuqua core and Health Sector Management (HSM) courses, and two final years of medicine with Fuqua electives and a thesis. Students usually apply to Fuqua during their second year of medical school, and admission to one school does not guarantee the other. HSM is a certificate available to any Duke MBA student, pursued by roughly 20% of each MBA class. There is no undergraduate admission route; as an undergraduate you can prepare with economics, statistics, and health policy or entrepreneurship coursework.",
+   "patientContact": "none",
+   "paid": "unknown",
+   "earliest": "After admission to Duke School of Medicine (apply to Fuqua in MS2)",
+   "time": "5 years total",
+   "access": "Durham.",
+   "howToJoin": "Indicate dual-degree interest when admitted to Duke SOM; apply separately to Fuqua, typically in the second year of medical school.",
+   "facts": [
+    {
+     "claim": "Length.",
+     "evidence": "5 years",
+     "url": "https://www.fuqua.duke.edu/node/522",
+     "status": "verified-current",
+     "applies": "Fuqua MD/MBA page"
+    },
+    {
+     "claim": "Application timing.",
+     "evidence": "Students typically apply to Fuqua during their second year at the School of Medicine.",
+     "url": "https://www.fuqua.duke.edu/node/522",
+     "status": "verified-current",
+     "applies": "Fuqua MD/MBA page"
+    },
+    {
+     "claim": "Separate admissions.",
+     "evidence": "Admission to one school does not guarantee admission to the other.",
+     "url": "https://www.fuqua.duke.edu/node/522",
+     "status": "verified-current",
+     "applies": "Fuqua MD/MBA page"
+    },
+    {
+     "claim": "HSM participation.",
+     "evidence": "Roughly 20% of each MBA class pursues the HSM Certificate.",
+     "url": "https://hsm.fuqua.duke.edu/students/hsm-daytime-mba/",
+     "status": "verified-current",
+     "applies": "HSM Daytime MBA page"
+    }
+   ],
+   "tradeoffs": "Adds one year to medical school and blended tuition; an alternative is an MBA later or HSM-style coursework without a degree. Combining MD/PhD and MBA is not documented.",
+   "gaps": "Tuition amounts; how many MD/MBA students per year; whether MSTP students can add an MBA."
+  },
+  {
+   "id": "duke-mstp-physician-scientist-path",
+   "title": "Duke MSTP (MD/PhD): admissions scale and entry routes; no undergraduate feeder program",
+   "kind": "program",
+   "summary": "Duke's Medical Scientist Training Program is highly selective: averages of about 686 applications and 61 interviews a year over 2022-2026, with 9 matriculants in 2025 (average GPA 3.9, MCAT 520). There is also a 'third-year' route where current Duke MD students in year two or three can join the MSTP. I found no Duke MSTP-branded undergraduate pipeline; the practical preparation is years of sustained, hypothesis-driven research with a mentor, plus summer programs such as PUMP, STAR and PRIME-Cancer.",
+   "patientContact": "none",
+   "paid": "unknown",
+   "earliest": "Apply via AMCAS after undergraduate research years",
+   "time": "Multi-year research commitment as an undergraduate",
+   "access": "n/a",
+   "howToJoin": "Apply through AMCAS selecting 'MSTP Only' or 'MSTP with MD Consideration'; contact mstp@duke.edu.",
+   "facts": [
+    {
+     "claim": "2025 matriculant statistics.",
+     "evidence": "| 2025 | 9 | 0 | 3.9 (3.72-4.0) | 520 (515-526) |",
+     "url": "https://medschool.duke.edu/education/health-professions-education-programs/medical-scientist-training-program/admissions/2022",
+     "status": "verified-current",
+     "applies": "2025 MSTP entering class"
+    },
+    {
+     "claim": "Third-year admissions route.",
+     "evidence": "The program is open to current Duke University School of Medicine students in the second or third year of the MD program.",
+     "url": "https://medschool.duke.edu/education/health-professions-education-programs/medical-scientist-training-program/admissions/third",
+     "status": "verified-current",
+     "applies": "2026 cycle"
+    }
+   ],
+   "tradeoffs": "MSTP is fully research-oriented; MD/MBA is management-oriented. Both are possible goals, but undergraduate preparation for MSTP (deep lab ownership, publications) differs from MD/MBA preparation (leadership, economics), so you should decide by about junior year.",
+   "gaps": "MSTP admit rate is not exactly computable from published averages; research-hour expectations are not published."
+  },
+  {
+   "id": "opsd-pump-uronephrology",
+   "title": "OPSD PRIME Paired Undergraduate Mentoring Program (PUMP) in Uronephrology – research + clinic shadowing",
+   "kind": "program",
+   "summary": "Run by the Office of Physician-Scientist Development, PUMP is an 8-week summer research program with a $7,000 stipend that also lets participants shadow in pediatric and adult nephrology clinics, which is rare among summer research programs. Rising sophomores, juniors and seniors with U.S. citizenship or permanent residency may apply; no prior research is required; only six students are selected and they arrange their own housing. For summer 2027 the deadline is February 8 or 9, 2027 (the page lists both).",
+   "patientContact": "indirect",
+   "paid": "paid",
+   "earliest": "Summer after first year (as a rising sophomore)",
+   "time": "Full-time 8 weeks (June 1-July 23, 2027) plus year-long virtual programming",
+   "access": "Duke medical campus; housing not provided.",
+   "howToJoin": "Apply on YOJO (opens Dec 1); two letters of support; questions to opsd@dm.duke.edu.",
+   "facts": [
+    {
+     "claim": "Stipend.",
+     "evidence": "Participants receive a $7,000 stipend for the eight-week summer research experience.",
+     "url": "https://medschool.duke.edu/research/research-support/research-support-offices/office-physician-scientist-development-0",
+     "status": "verified-current",
+     "applies": "Summer 2027 cohort"
+    },
+    {
+     "claim": "Shadowing component.",
+     "evidence": "Participants also have the opportunity to shadow in pediatric and adult nephrology clinics.",
+     "url": "https://medschool.duke.edu/research/research-support/research-support-offices/office-physician-scientist-development-0",
+     "status": "verified-current",
+     "applies": "Summer 2027 cohort"
+    },
+    {
+     "claim": "No prior research needed.",
+     "evidence": "Prior research experience is not required.",
+     "url": "https://medschool.duke.edu/research/research-support/research-support-offices/office-physician-scientist-development-0",
+     "status": "verified-current",
+     "applies": "Summer 2027 cohort"
+    }
+   ],
+   "tradeoffs": "Nephrology/urology rather than oncology, but one of the few summer programs open to rising sophomores and explicitly physician-scientist-oriented.",
+   "gaps": "Whether Duke's own undergraduates are favored or disfavored (page encourages students from institutions without big research programs)."
+  },
+  {
+   "id": "dcri-star-program",
+   "title": "DCRI Summer Training in Academic Research (STAR) – clinical research + shadowing",
+   "kind": "program",
+   "summary": "STAR at the Duke Clinical Research Institute trains high school, undergraduate and medical students in research methods and scientific writing, with mentored projects ending in a full paper. DCRI reports that more than 95% of students since 2013 became co-authors on peer-reviewed papers, and participants 18 and older shadow physicians on hospital rounds. The 2026 cohort (33) was mostly medical students; the 2027 program runs June 21-July 23 with applications for college students Nov 16, 2026-Jan 6, 2027.",
+   "patientContact": "indirect",
+   "paid": "paid",
+   "earliest": "Summer after first year (listed as open to all years with no previous research needed)",
+   "time": "About 5 weeks in person (June 21-July 23, 2027) plus virtual instruction",
+   "access": "DCRI, downtown Durham (Duke Transit/bus access not verified).",
+   "howToJoin": "Apply on dcri.org during the window (Nov 16, 2026-Jan 6, 2027 for summer 2027).",
+   "facts": [
+    {
+     "claim": "Who it serves.",
+     "evidence": "STAR is a research training program for high school, undergraduate, and medical students",
+     "url": "https://dcri.org/news/stars-largest-cohort-builds-research-skills-meets-teams-behind-trials",
+     "status": "verified-current",
+     "applies": "DCRI news, Sept 1, 2026"
+    },
+    {
+     "claim": "Clinical exposure.",
+     "evidence": "Participants who are 18 years and older will also experience clinical medicine firsthand.",
+     "url": "https://dcri.org/education/dukes-star-program/",
+     "status": "verified-current",
+     "applies": "Summer 2027"
+    },
+    {
+     "claim": "Duke SOM lists STAR as stipend-only, open to all years.",
+     "evidence": "US Citizen, open to all years no previous research necessary",
+     "url": "https://medschool.duke.edu/research/summer-undergraduate-research-opportunities",
+     "status": "verified-current",
+     "applies": "Duke SOM summer research list"
+    }
+   ],
+   "tradeoffs": "High publication yield in a short program, but clinical-trials/pediatric pharmacology focus and competition from medical students; not a long-term lab home.",
+   "gaps": "Stipend amount; undergraduate acceptance numbers."
+  },
+  {
+   "id": "duke-prime-cancer-research-program",
+   "title": "Duke PRIME-Cancer Research Program (Duke Cancer Institute, NCI-funded)",
+   "kind": "program",
+   "summary": "PRIME-Cancer places rising juniors and seniors in Duke Cancer Institute labs for 8 summer weeks with lectures in cancer biology, followed by a year of virtual programming; it is the most directly oncology-focused summer research program at Duke. Duke undergraduates are listed as eligible. Stipend is $4,800 for the summer plus $1,680 after the virtual year; the 2027 deadline is February 1, 2027 for May 30-July 23, 2027. U.S. citizens, nationals or permanent residents only; the GPA minimum is listed inconsistently as 3.0 and 3.3.",
+   "patientContact": "none",
+   "paid": "paid",
+   "earliest": "Summer after sophomore year (rising junior)",
+   "time": "8 weeks in summer (listed as part-time, under 30 hours/week) plus academic-year virtual program",
+   "access": "Duke campus, Durham.",
+   "howToJoin": "Apply via undergraduateresearch.duke.edu by the February deadline; contact prime_cancer@duke.edu.",
+   "facts": [
+    {
+     "claim": "Deadline and dates.",
+     "evidence": "February 1, 2027",
+     "url": "https://experiences.duke.edu/opportunities/duke-prime-cancer-research-program/",
+     "status": "verified-current",
+     "applies": "Summer 2027 cohort"
+    },
+    {
+     "claim": "Stipend.",
+     "evidence": "$4,800 upon completion of the summer program",
+     "url": "https://experiences.duke.edu/opportunities/duke-prime-cancer-research-program/",
+     "status": "verified-current",
+     "applies": "Summer 2027 cohort"
+    },
+    {
+     "claim": "Eligibility class years.",
+     "evidence": "rising junior or senior undergraduate students",
+     "url": "https://undergraduateresearch.duke.edu/duke-prime-cancer-research-program",
+     "status": "verified-current",
+     "applies": "PRIME-Cancer page"
+    }
+   ],
+   "tradeoffs": "Bench cancer research rather than clinical work; best used to deepen an existing Duke cancer-lab relationship or to try a new one; competitive.",
+   "gaps": "GPA minimum conflict (3.0 vs 3.3); acceptance rate."
+  },
+  {
+   "id": "snyderman-scholars-genomics",
+   "title": "Snyderman Scholars – applied genomics & precision medicine summer program (Duke undergrads already in a lab)",
+   "kind": "program",
+   "summary": "This program funds Duke second-, third- or fourth-year students to continue research over the summer in the Duke lab they already work in, on applied genomics or precision medicine (including diagnostics, policy, health economics, bioethics). It pays a $5,000 stipend plus campus housing if requested; 2026 applications were due February 15 with a faculty support letter. It rewards students who join a lab early in their first year.",
+   "patientContact": "none",
+   "paid": "paid",
+   "earliest": "Summer after first year (must be in second year or later and already in a Duke lab)",
+   "time": "Full summer (May 18-July 24 in 2026)",
+   "access": "On campus; housing offered.",
+   "howToJoin": "Apply by mid-February with a letter from your Duke faculty mentor sent to the program director.",
+   "facts": [
+    {
+     "claim": "Eligibility.",
+     "evidence": "open to undergraduate Duke students in their second, third or fourth year currently working in a Duke lab",
+     "url": "https://medicine.duke.edu/divisions/general-internal-medicine/education-and-training/snyderman-scholars-applied-genomics",
+     "status": "verified-current",
+     "applies": "2026 program"
+    },
+    {
+     "claim": "Funding.",
+     "evidence": "Students will receive campus housing (if requested) and a $5,000 stipend.",
+     "url": "https://medicine.duke.edu/divisions/general-internal-medicine/education-and-training/snyderman-scholars-applied-genomics",
+     "status": "verified-current",
+     "applies": "2026 program"
+    }
+   ],
+   "tradeoffs": "Lets you stay with one mentor rather than restart elsewhere, which supports a long-term lab relationship; topic must fit genomics/precision medicine (several past scholars worked on cancer).",
+   "gaps": "2027 deadline not yet confirmed."
+  },
+  {
+   "id": "global-health-co-major-and-minor",
+   "title": "Global Health co-major and minor (Duke Global Health Institute)",
+   "kind": "program",
+   "summary": "Global health at Duke is offered only as a co-major (paired with another major) or a minor. The co-major is eleven courses plus an approved experiential learning activity: GLHLTH 101, an ethics course (GLHLTH 210, 241, 341 or 373) taken before the field experience, GLHLTH 371 research methods, three foundation courses, statistics (STA or listed equivalents), three electives and the GLHLTH 499 capstone. The minor is five courses (101, an ethics course, three electives). Statistics for the major can overlap with the prehealth statistics requirement.",
+   "patientContact": "none",
+   "paid": "credit",
+   "earliest": "Fall of first year (GLHLTH 101)",
+   "time": "11 courses + field experience (co-major); 5 courses (minor)",
+   "access": "On campus.",
+   "howToJoin": "Take GLHLTH 101; declare with a DGHI advisor (gh-education@duke.edu).",
+   "facts": [
+    {
+     "claim": "Co-major rule.",
+     "evidence": "The global health major is offered only as part of a double major program of study.",
+     "url": "https://undergraduate.bulletins.duke.edu/programs/U-GLHL-AB2",
+     "status": "verified-current",
+     "applies": "2026-27 Bulletin"
+    },
+    {
+     "claim": "Course count.",
+     "evidence": "Students must complete eleven courses and an experiential learning requirement.",
+     "url": "https://undergraduate.bulletins.duke.edu/programs/U-GLHL-AB2",
+     "status": "verified-current",
+     "applies": "2026-27 Bulletin"
+    },
+    {
+     "claim": "Experiential learning definition.",
+     "evidence": "An experiential learning activity must address and/or engage a global health question, context or challenge.",
+     "url": "https://registrar.bulletins.duke.edu/programs/U-GLHL-AB2/requirements-IkDU1",
+     "status": "verified-current",
+     "applies": "2026-27 Bulletin requirements"
+    },
+    {
+     "claim": "Minor gateway course.",
+     "evidence": "Global Health 101 (Fundamentals of Global Health)",
+     "url": "https://undergraduate.bulletins.duke.edu/programs/U-GLHL-MIN/requirements-IkDU1",
+     "status": "verified-current",
+     "applies": "2026-27 Bulletin minor"
+    }
+   ],
+   "tradeoffs": "The co-major adds eleven courses to an already heavy premed load; the minor gives the coursework without the experiential requirement. The ethics course must precede the field experience, so take it by sophomore year if you want SRT.",
+   "gaps": "Foundation course lists are on DGHI's site, not the Bulletin page read."
+  },
+  {
+   "id": "dghi-student-research-training-srt",
+   "title": "DGHI Student Research Training (SRT) Program – funded global health fieldwork",
+   "kind": "program",
+   "summary": "SRT is a year-long, team-based research program with a full-time 8-week summer field experience, open to second- and third-year undergraduates who have shown global health interest through coursework; it fulfills the co-major's experiential requirement if you complete an approved ethics course first. Program cost is covered in full. Sites for 2027 are India, Peru, Cambodia and Pamlico County, NC. The 2026-27 application is closed (the previous cycle's deadline was November 6, 2025), so a Class of 2031 student would apply in fall of sophomore year (about fall 2028) for summer 2029.",
+   "patientContact": "unknown",
+   "paid": "credit",
+   "earliest": "Apply fall of sophomore year for the following summer",
+   "time": "Year-long project with biweekly meetings plus 8 full-time summer weeks",
+   "access": "International or rural NC sites; travel funded.",
+   "howToJoin": "Take GLHLTH 101 and an approved ethics course; apply in the fall cycle on the DGHI site.",
+   "facts": [
+    {
+     "claim": "Eligibility.",
+     "evidence": "open to second-year and third-year undergraduates who have demonstrated an interest in global health through coursework",
+     "url": "https://globalhealth.duke.edu/education-and-training/undergraduate/student-research-training-program",
+     "status": "verified-current",
+     "applies": "DGHI SRT page, 2027 sites"
+    },
+    {
+     "claim": "Funding.",
+     "evidence": "Program cost covered in full",
+     "url": "https://experiences.duke.edu/opportunities/student-research-training-program-srt/",
+     "status": "verified-current",
+     "applies": "Summer 2026 listing"
+    },
+    {
+     "claim": "Prior cycle deadline.",
+     "evidence": "November 6, 2025",
+     "url": "https://experiences.duke.edu/opportunities/student-research-training-program-srt/",
+     "status": "historical",
+     "applies": "Summer 2026 cycle"
+    }
+   ],
+   "tradeoffs": "Research rather than clinical work, and HPA warns against paid 'clinical' abroad programs; SRT is the vetted global-health route. Takes a summer that might otherwise go to a lab or PRIME-Cancer.",
+   "gaps": "Fall 2027/2028 deadlines unpublished; whether any site involves patient contact."
+  },
+  {
+   "id": "camp-kesem-duke",
+   "title": "Camp Kesem at Duke – student-run camp for kids affected by a parent's cancer",
+   "kind": "organization",
+   "summary": "Camp Kesem Duke is the student-led chapter of a national nonprofit that runs a free, weeklong sleep-away camp for children 6-18 affected by a parent's or caregiver's cancer. It is a cancer-survivorship and family-support role, not clinical care, and it suits interests in oncology, mentoring and leadership. Counselor duties, time commitment and recruitment timing are not stated on the chapter page.",
+   "patientContact": "indirect",
+   "paid": "unpaid",
+   "earliest": "Fall of first year (join via club signup; counselor selection timing unknown)",
+   "time": "Summer camp week plus year-round fundraising/family support (hours unknown)",
+   "access": "On campus; camp location unknown.",
+   "howToJoin": "Use the JOIN button on duke.campusgroups.com/CKDuke or email duke@campkesem.org.",
+   "facts": [
+    {
+     "claim": "Mission.",
+     "evidence": "Camp Kesem is a weeklong, sleep-away camp for children aged 6-18 who are affected by a parent or caregiver's cancer.",
+     "url": "https://duke.campusgroups.com/CKDuke",
+     "status": "verified-current",
+     "applies": "Duke chapter page (fetched Dec 2026)"
+    }
+   ],
+   "tradeoffs": "Leadership and oncology-adjacent service that does not count as patient care; pairs well with a clinical role such as cancer-center or hospice volunteering.",
+   "gaps": "Counselor selectivity, training, camp dates and location."
+  },
+  {
+   "id": "prehealth-summer-impact-experience",
+   "title": "Duke Summer Session Prehealth Summer Impact Experience",
+   "kind": "program",
+   "summary": "A cohort program for students taking prehealth prerequisite courses in Duke Summer Session, adding activities that 'may include' shadowing, MCAT workshops and advising, a School of Medicine tour and talks with residents. There is no extra cost beyond normal summer tuition, fees and housing, which are themselves substantial. Applications for 2027 run March 1-April 15, 2027.",
+   "patientContact": "indirect",
+   "paid": "unpaid",
+   "earliest": "Summer after first year",
+   "time": "Summer term(s); up to four courses",
+   "access": "On campus; housing extra.",
+   "howToJoin": "Apply via summersession.duke.edu between March 1 and April 15; enroll in prehealth prerequisite summer courses.",
+   "facts": [
+    {
+     "claim": "Cost model.",
+     "evidence": "There is no additional cost for participating in the cohort or associated experiential activities.",
+     "url": "https://summersession.duke.edu/experiences/prehealth-summer-impact-experience",
+     "status": "verified-current",
+     "applies": "Summer 2027"
+    },
+    {
+     "claim": "Shadowing is possible, not guaranteed.",
+     "evidence": "may include",
+     "url": "https://summersession.duke.edu/experiences/prehealth-summer-impact-experience",
+     "status": "verified-current",
+     "applies": "Summer 2027 (activity list wording)"
+    }
+   ],
+   "tradeoffs": "Useful if you plan to take summer prerequisites anyway; paying tuition mainly for shadowing access is a poor trade versus funded research programs.",
+   "gaps": "Shadowing guarantee, course list (marked 'coming soon')."
+  },
+  {
+   "id": "cardea-fellows-program",
+   "title": "Cardea Fellows Program (first-year health-professions cohort) – eligibility hinges on CHEM 99 placement",
+   "kind": "program",
+   "summary": "Cardea is a multi-year support program for first-year Duke students heading toward medicine and other health professions, with SAGE study sessions for the four-course introductory chemistry sequence, a weekly first-year seminar, mentoring, prehealth textbooks and help with professional-school application costs. Eligibility requires placing into CHEM 99, so students who place higher (common with AP or college chemistry credit) do not qualify. Its sample plans assume a fifth 'gap' year of full-time work before medical school.",
+   "patientContact": "none",
+   "paid": "unpaid",
+   "earliest": "Fall of first year",
+   "time": "Weekly seminar and study sessions",
+   "access": "On campus.",
+   "howToJoin": "See the Apply page on cardeafellows.duke.edu (deadline not stated on pages read).",
+   "facts": [
+    {
+     "claim": "Placement requirement.",
+     "evidence": "Students must place into CHEM 99 to qualify.",
+     "url": "https://cardeafellows.duke.edu/program",
+     "status": "verified-current",
+     "applies": "Cardea program page"
+    },
+    {
+     "claim": "Audience.",
+     "evidence": "welcomes first-year Duke undergraduate students interested in pursuing careers in medicine",
+     "url": "https://cardeafellows.duke.edu/program",
+     "status": "verified-current",
+     "applies": "Cardea program page"
+    },
+    {
+     "claim": "Plans include a work year.",
+     "evidence": "One year of full-time professional work experience.",
+     "url": "https://cardeafellows.duke.edu/program/academic-plans",
+     "status": "verified-current",
+     "applies": "Cardea academic plans"
+    }
+   ],
+   "tradeoffs": "Strong support structure for students starting at CHEM 99; not available to students placing into CHEM 101 or higher.",
+   "gaps": "Application deadline and cohort size."
+  }
+ ]
+}

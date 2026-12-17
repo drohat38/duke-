@@ -12,13 +12,32 @@ import { Backup, Editor, Calendar, usePlan, status } from "./Plan";
 import { Credits } from "./Cover";
 import { Atlas } from "./Atlas";
 import type { Entry } from "./guide";
-const modes = ["Journey", "Explore", "Map", "Calendar", "Story", "Saved"];
+import { Courses } from "./Courses";
+import { Groups } from "./Groups";
+import { Research } from "./Research";
+import { Upcoming } from "./Upcoming";
+const modes = [
+  "Journey",
+  "Courses",
+  "Research",
+  "Groups",
+  "Explore",
+  "Map",
+  "Calendar",
+  "Story",
+  "Saved",
+];
 function route() {
-  const [m, c, id] = location.hash.slice(1).split("/");
+  const [m, c, ...rest] = location.hash.slice(1).split("/");
+  const id = rest.length ? rest.join("/") : undefined;
+  let open = id ?? (m ? "" : "gateway");
+  try {
+    open = decodeURIComponent(open);
+  } catch {}
   return {
     mode: modes.includes(m) ? m : "Journey",
     chapter: chapters[+c] ? +c : 0,
-    open: id ?? (m ? "" : "gateway"),
+    open,
   };
 }
 import { scenes } from "./story";
@@ -49,7 +68,7 @@ function App() {
     return () => window.removeEventListener("hashchange", back);
   }, []);
   useLayoutEffect(() => {
-    const h = "#" + mode + "/" + chapter + "/" + open;
+    const h = "#" + mode + "/" + chapter + "/" + encodeURIComponent(open);
     if (location.hash !== h)
       try {
         history.pushState(null, "", h);
@@ -174,7 +193,13 @@ function App() {
         </>
       )}
       <main>
-        {mode === "Map" ? (
+        {mode === "Courses" ? (
+          <Courses open={open} setOpen={O} />
+        ) : mode === "Groups" ? (
+          <Groups open={open} setOpen={O} />
+        ) : mode === "Research" ? (
+          <Research open={open} setOpen={O} />
+        ) : mode === "Map" ? (
           <Atlas jump={jump} />
         ) : mode === "Calendar" ? (
           <Calendar plan={plan} jump={jump} />
@@ -218,6 +243,7 @@ function App() {
             </h2>
             {mode === "Journey" && chapter === 0 && (
               <>
+                <Upcoming jump={jump} open={(m, id) => { go(m); O(id); }} />
                 <div className="filters months">
                   {[
                     "All",

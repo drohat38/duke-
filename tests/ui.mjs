@@ -1,6 +1,13 @@
 import { chromium } from "@playwright/test";
 import test from "node:test";
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+// Counts derived from the source, so adding a guide entry or a published date
+// does not require editing fixtures.
+const guide = readFileSync(new URL("../src/guide.ts", import.meta.url), "utf8");
+const ENTRIES = guide.split("export const entries")[1].match(/^  \[$/gm).length;
+const plan = readFileSync(new URL("../src/Plan.tsx", import.meta.url), "utf8");
+const FIXED = plan.split("export const fixed")[1].split("};")[0].match(/^\s+\w+: "\d{4}-\d\d-\d\d",$/gm).length;
 for (const width of [390, 1440])
   test("Journey " + width, async () => {
     const b = await chromium.launch({ executablePath: process.env.CHROMIUM });
@@ -21,7 +28,7 @@ for (const width of [390, 1440])
       await click("Saved · 1");
       assert.equal(await p.locator("#root .item").count(), 1);
       await click("Explore");
-      assert.equal(await p.locator("#root .item").count(), 37);
+      assert.equal(await p.locator("#root .item").count(), ENTRIES);
       await p.getByRole("searchbox").fill("muser");
       assert.equal(await p.locator("#root .item").count(), 3);
       await click("Story");
@@ -54,7 +61,7 @@ test("Reading edition without JavaScript", async () => {
     await p.goto(new URL("../dist/index.html", import.meta.url).href);
     assert.equal(
       await p.locator("#reader .chapter:not(#story) .item").count(),
-      37,
+      ENTRIES,
     );
     await p.getByText("Graduation", { exact: true }).first().click();
     assert.ok(p.url().endsWith("#part8"));
@@ -100,8 +107,8 @@ test("Local planner, backup, calendar, routes and campus", async () => {
       "Meeting with partner",
     );
     await click("Calendar");
-    assert.equal(await p.locator(".event").count(), 14);
-    const ics = await save("Export 14 dates ↓");
+    assert.equal(await p.locator(".event").count(), FIXED + 1);
+    const ics = await save(`Export ${FIXED + 1} dates ↓`);
     assert.match(ics, /DTSTART;VALUE=DATE:20270407/);
     assert.ok(!ics.includes("partner"));
     await p.getByLabel("Only my reminders").check();
