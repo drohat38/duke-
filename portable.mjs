@@ -20,7 +20,7 @@ try {
       .replace(script[0], "")
       .replace(
         "</body>",
-        () => markup + "<script>" + script[1] + "</script></body>",
+        () => markup + "<script type=\"module\">" + script[1] + "</script></body>",
       ),
   );
 } finally {

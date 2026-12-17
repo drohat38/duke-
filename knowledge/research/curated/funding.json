@@ -1,0 +1,1720 @@
+{
+ "topic": "funding",
+ "checked": "2026-12-17",
+ "items": [
+  {
+   "id": "urs-assistantship",
+   "title": "URS Research Assistantship Award (Trinity)",
+   "kind": "grant",
+   "summary": "Pays part of an undergraduate's hourly research wages so a Duke faculty mentor can hire them at little or no cost; it pairs with work-study. Only Trinity students with a mentor whose primary appointment is at Duke qualify, and the research cannot be for course credit. You can hold an assistantship or an independent study award in a semester, not both. Awards are first-come, first-served until money runs out.",
+   "eligibleYears": [
+    "first-year",
+    "sophomore",
+    "junior",
+    "senior"
+   ],
+   "earliest": "Spring 2028 (after joining a lab in first year; Fall 2027 if a mentor is already lined up)",
+   "deadline": "Rolling each term; Spring 2027 portal reopens Dec 29, 2026 (review from week of Jan 4); reviewed about two weeks after mentor endorsement",
+   "amount": "Typically $275-$550 per semester and $112-$225 per summer toward wages; ~$1,100/semester if truly ineligible for work-study; $400/semester if work-study eligible but no FAFSA filed",
+   "time": "Hourly research job during the semester or summer (hours set with mentor)",
+   "selection": "First-come, first-served until funds run out; needs mentor endorsement and CITI RCR training",
+   "fallback": "Use work-study alone with a willing mentor, earn Research Independent Study credit instead, or apply for a paid lab job on the Student Employment site",
+   "facts": [
+    {
+     "claim": "URS covers part of a work-study research wage",
+     "evidence": "typically contributing $275-$550 per semester during the academic year and $112-$225 during the summer",
+     "url": "https://undergraduateresearch.duke.edu/urs-assistantships",
+     "status": "verified-current",
+     "applies": "2026-27"
+    },
+    {
+     "claim": "Eligibility limited to Trinity students with Duke-appointed mentors",
+     "evidence": "Only Trinity students conducting research with faculty or mentors whose primary academic appointment is at Duke are eligible for URS Independent Study Awards.",
+     "url": "https://undergraduateresearch.duke.edu/urs-independent-study-grants",
+     "status": "verified-current",
+     "applies": "2026-27 (shared URS rule)"
+    },
+    {
+     "claim": "Research must be separate from credit",
+     "evidence": "The research assistantship must be separate from any course or for-credit work.",
+     "url": "https://undergraduateresearch.duke.edu/urs-assistantships",
+     "status": "verified-current",
+     "applies": "2026-27"
+    },
+    {
+     "claim": "Federal vs Duke work-study split",
+     "evidence": "Federal Work Study will cover 75% of wages and Duke Work Study will cover 50%.",
+     "url": "https://undergraduateresearch.duke.edu/resources-work-study",
+     "status": "verified-current",
+     "applies": "2026-27"
+    }
+   ],
+   "gaps": "Weekly hour caps not stated on the page; amounts vary case by case."
+  },
+  {
+   "id": "urs-independent-study-award",
+   "title": "URS Independent Study Award",
+   "kind": "grant",
+   "summary": "Covers up to $500 of research supplies for a Trinity student enrolled in a for-credit independent study, thesis, or research capstone. It cannot pay wages, textbooks, training, or personal items, and you cannot also hold a URS assistantship that semester. Human-subjects projects need IRB approval before money is released.",
+   "eligibleYears": [
+    "first-year",
+    "sophomore",
+    "junior",
+    "senior"
+   ],
+   "earliest": "Fall 2028 (realistically once enrolled in Research Independent Study, usually sophomore year or later)",
+   "deadline": "Spring 2027 portal reopens Jan 13, 2027; closes when funds run out or at mid-semester; IRB approval due Oct 15 (fall) / Mar 15 (spring)",
+   "amount": "Up to $500 per award",
+   "time": "Tied to a one-semester independent study course",
+   "selection": "Reviewed within two weeks; limited funds",
+   "fallback": "Ask the mentor's lab or department to cover supplies; departmental undergraduate research funds",
+   "facts": [
+    {
+     "claim": "Maximum award is $500",
+     "evidence": "The maximum amount of the award is $500 and all funds must be used before the last day of classes of the semester.",
+     "url": "https://undergraduateresearch.duke.edu/urs-independent-study-grants",
+     "status": "verified-current",
+     "applies": "2026-27 (page updated 8/31/26)"
+    },
+    {
+     "claim": "Cannot combine with assistantship",
+     "evidence": "Each student can receive a URS assistantship OR independent study funding, but not both, regardless of whether they are two different projects, mentors, etc.",
+     "url": "https://undergraduateresearch.duke.edu/urs-independent-study-grants",
+     "status": "verified-current",
+     "applies": "2026-27"
+    },
+    {
+     "claim": "Spring 2027 reopening date",
+     "evidence": "Spring 2027 applications will reopen for Independent Study on Wednesday, January 13.",
+     "url": "https://undergraduateresearch.duke.edu/urs-independent-study-grants",
+     "status": "verified-current",
+     "applies": "Spring 2027"
+    }
+   ],
+   "gaps": "Older forms (2021-2025) listed $400; current page says $500."
+  },
+  {
+   "id": "urs-conference-award",
+   "title": "URS Conference Award",
+   "kind": "grant",
+   "summary": "Gives Trinity students up to $800 toward registration and travel to present Duke faculty-mentored research at a regional or national meeting. Attendance without presenting is not funded, you must apply before the conference, and you get at most one award per academic year.",
+   "eligibleYears": [
+    "first-year",
+    "sophomore",
+    "junior",
+    "senior"
+   ],
+   "earliest": "Academic year 2028-29 or later (once you have results to present)",
+   "deadline": "Rolling by term; Spring 2027 window reopens Dec 29, 2026; must apply before the conference (no retroactive funding)",
+   "amount": "Up to $800",
+   "time": "One conference trip",
+   "selection": "Application review; one award per academic year",
+   "fallback": "Department travel funds (e.g., Mathematics offers travel support for majors presenting papers), mentor's grant, or the society's student travel award",
+   "facts": [
+    {
+     "claim": "Award size and use",
+     "evidence": "an award of up to $800 for Trinity students to use towards registration, travel, or other expenses",
+     "url": "https://undergraduateresearch.duke.edu/opportunity/urs/urs-conference-grants",
+     "status": "verified-current",
+     "applies": "2026-27"
+    },
+    {
+     "claim": "Must be presenting",
+     "evidence": "We are not able to fund attendance-only participation at this time.",
+     "url": "https://undergraduateresearch.duke.edu/opportunity/urs/urs-conference-grants",
+     "status": "verified-current",
+     "applies": "2026-27"
+    }
+   ],
+   "gaps": ""
+  },
+  {
+   "id": "t-sumr",
+   "title": "Trinity Summer Undergraduate Mentored Research (T-SUMR) Fellowship",
+   "kind": "fellowship",
+   "summary": "Trinity's main summer research stipend: $3,600 for 6 weeks or $6,000 for 10 weeks of full-time, faculty-mentored research on or off campus, with preference for projects heading toward a senior thesis. The page conflicts on class year: the eligibility section says all Trinity students except graduating seniors, while the FAQ says rising juniors and seniors. It replaced the older Deans' Summer Research Fellowships.",
+   "eligibleYears": [
+    "sophomore",
+    "junior"
+   ],
+   "earliest": "Summer 2029 (as a rising junior; possibly Summer 2028 if the broader eligibility wording holds)",
+   "deadline": "Summer 2027 cycle: priority March 5, 2027; final April 1, 2027 (11:59 pm); opens Dec 15",
+   "amount": "$3,600 (6 weeks) or $6,000 (10 weeks); taxable",
+   "time": "Full-time, 6 or 10 weeks",
+   "selection": "Competitive; faculty mentor required; thesis-track projects preferred",
+   "fallback": "TRI-PATH (if new to research), a department program (Summer Neuroscience Program, PRUV, Chem-SURF), or a URS summer assistantship",
+   "facts": [
+    {
+     "claim": "Stipend amounts",
+     "evidence": "Students can choose to apply for a 6-week fellowship of $3600 or a 10-week fellowship of $6000",
+     "url": "https://undergraduateresearch.duke.edu/T-SUMR",
+     "status": "verified-current",
+     "applies": "Summer 2027"
+    },
+    {
+     "claim": "Class-year wording in FAQ",
+     "evidence": "Duke's T-SUMR Fellowship is for rising Juniors and Seniors who will be enrolled at Duke in the following Fall semester.",
+     "url": "https://undergraduateresearch.duke.edu/T-SUMR",
+     "status": "verified-current",
+     "applies": "Summer 2027"
+    },
+    {
+     "claim": "Old DSRF URL now redirects to T-SUMR",
+     "evidence": "The goal of the T-SUMR Fellowship is to provide an opportunity to students for full-time research engagement for 6 or 10 weeks",
+     "url": "https://undergraduateresearch.duke.edu/summer-research-program-resources",
+     "status": "verified-current",
+     "applies": "2026-27"
+    }
+   ],
+   "gaps": "Eligibility conflict on the official page (all non-seniors vs rising juniors/seniors); confirm with ursoffice@duke.edu."
+  },
+  {
+   "id": "tri-path",
+   "title": "TRInity PATHways to Research (TRI-PATH)",
+   "kind": "summer-program",
+   "summary": "A new (first run Summer 2026) Trinity summer program for rising sophomores and juniors with under six months of research experience, combining a for-credit Summer Session II course, a mentored research placement with a stipend, and a cohort. It is the clearest funded research on-ramp for a Duke first-year. Housing is not provided.",
+   "eligibleYears": [
+    "first-year",
+    "sophomore"
+   ],
+   "earliest": "Summer 2028 (apply during first year)",
+   "deadline": "Rolling from Dec 15; portal may stay open to late March/early April (Summer 2027 cycle)",
+   "amount": "$6,200 stipend (Summer 2027 page); the 2026 launch announcement cited $3,000",
+   "time": "Full-time, June 28-Aug 6, 2027 (6 weeks); no other Summer II courses",
+   "selection": "About 20 fellows; competitive",
+   "fallback": "Code+, iiD+/Data+, Kenan Summer Fellows, or a volunteer/work-study lab position during the year",
+   "facts": [
+    {
+     "claim": "Stipend for 2027",
+     "evidence": "$6,200 fellowship, paid as a stipend,",
+     "url": "https://undergraduateresearch.duke.edu/TRI-Path",
+     "status": "verified-current",
+     "applies": "Summer 2027"
+    },
+    {
+     "claim": "Cohort size",
+     "evidence": "approximately 20 fellows selected",
+     "url": "https://undergraduateresearch.duke.edu/TRI-Path",
+     "status": "verified-current",
+     "applies": "Summer 2027"
+    },
+    {
+     "claim": "Eligibility",
+     "evidence": "will offer a program for rising Sophomores and Juniors that are new to research (< 6 months) in the Summer of 2027",
+     "url": "https://undergraduateresearch.duke.edu/urs-funding-opportunities",
+     "status": "verified-current",
+     "applies": "Summer 2027"
+    },
+    {
+     "claim": "Program dates",
+     "evidence": "June 28, 2027 through August 6, 2027",
+     "url": "https://undergraduateresearch.duke.edu/TRI-Path",
+     "status": "verified-current",
+     "applies": "Summer 2027"
+    }
+   ],
+   "gaps": "Fields limited to natural/quantitative sciences and quantitative social science; Trinity only."
+  },
+  {
+   "id": "urs-surf",
+   "title": "URS Summer Undergraduate Research Fellowship (SURF; successor to B-SURF)",
+   "kind": "summer-program",
+   "summary": "An 8-week program for rising sophomores in biological, social science, or arts/humanities research with a $4,000 stipend. It is paused (listed as 'Paused for 2026'), and no 2027 cycle is posted; TRI-PATH appears to fill the rising-sophomore slot for now.",
+   "eligibleYears": [
+    "first-year"
+   ],
+   "earliest": "Unknown - paused; would be Summer 2028 if revived",
+   "deadline": "Paused",
+   "amount": "$4,000 stipend (last published)",
+   "time": "Full-time, 8 weeks",
+   "selection": "Not currently running",
+   "fallback": "TRI-PATH, Code+, iiD+, Kenan Summer Fellows",
+   "facts": [
+    {
+     "claim": "Paused status",
+     "evidence": "DeadlinePaused for 2026",
+     "url": "https://experiences.duke.edu/opportunities/summer-undergraduate-research-fellowship-surf/",
+     "status": "verified-current",
+     "applies": "Summer 2026"
+    },
+    {
+     "claim": "Design and stipend",
+     "evidence": "SURF is an 8-week summer program for rising sophomores interested in Biological, Social Sciences, or Arts & Humanities research.",
+     "url": "https://experiences.duke.edu/opportunities/summer-undergraduate-research-fellowship-surf/",
+     "status": "historical",
+     "applies": "last active cycle"
+    }
+   ],
+   "gaps": "Old SURF and B-SURF pages on the URS site now return 404; status for 2027-2028 unknown."
+  },
+  {
+   "id": "huang-fellows",
+   "title": "Huang Fellows Program (Science & Society)",
+   "kind": "fellowship",
+   "summary": "A selective program that placed first-year STEM students in a Duke lab the summer after first year with a stipend, alongside ethics/policy seminars. Duke's Summer Experiences listing now says it is not recruiting new cohorts, so do not plan on it. It is not a Hong Kong program.",
+   "eligibleYears": [
+    "first-year"
+   ],
+   "earliest": "Not currently available (would have been Summer 2028)",
+   "deadline": "TBD / not recruiting",
+   "amount": "Stipend (amount not published)",
+   "time": "Full-time summer lab research, May-August",
+   "selection": "Highly selective (historically); not recruiting",
+   "fallback": "TRI-PATH, Duke SURE (cardiovascular), STAR (DCRI), or a URS assistantship in a lab during first year",
+   "facts": [
+    {
+     "claim": "Not recruiting",
+     "evidence": "The Huang Fellows program is not currently recruiting new cohorts.",
+     "url": "https://experiences.duke.edu/opportunities/huang-fellowship/",
+     "status": "verified-current",
+     "applies": "listing current as of Dec 2026"
+    },
+    {
+     "claim": "Target year",
+     "evidence": "trains rising 2nd-year students to understand science in the context of and in service to society",
+     "url": "https://experiences.duke.edu/opportunities/huang-fellowship/",
+     "status": "historical",
+     "applies": "historical program design"
+    }
+   ],
+   "gaps": "Science & Society program pages returned 404; search snippets mention a 2026 cohort, which conflicts with the listing. Confirm with Science & Society."
+  },
+  {
+   "id": "iid-plus-data-plus",
+   "title": "iiD+ (formerly Data+, includes Climate+, Computing+, AI+)",
+   "kind": "summer-program",
+   "summary": "A paid 10-week, full-time summer team research program run by the Rhodes Information Initiative; undergraduates work in small teams on data-driven projects, including many health projects. It is open to all undergraduates, including first-years applying for the summer after first year, with a 3.0 GPA listed. No classes or other jobs are allowed during the program.",
+   "eligibleYears": [
+    "first-year",
+    "sophomore",
+    "junior",
+    "senior"
+   ],
+   "earliest": "Summer 2028",
+   "deadline": "Typically: applications open mid-January, rolling review, first offers February, close mid-late March",
+   "amount": "$5,000 living stipend (off campus) or on-campus room/board plus $1,000",
+   "time": "Full-time (40 hrs/week), late May-late July",
+   "selection": "Competitive team placement; rolling until spots fill",
+   "fallback": "Code+, TRI-PATH, Kenan Summer Fellows, or a part-time lab job",
+   "facts": [
+    {
+     "claim": "Stipend",
+     "evidence": "Undergrads are project team members and receive a $5,000 living stipend or on campus room/board and $1,000 stipend for 10 weeks.",
+     "url": "https://experiences.duke.edu/opportunities/iid-formerly-data/",
+     "status": "verified-current",
+     "applies": "Summer 2027"
+    },
+    {
+     "claim": "Open to all undergraduates",
+     "evidence": "iiD+ is open to all undergraduates.",
+     "url": "https://experiences.duke.edu/opportunities/iid-formerly-data/",
+     "status": "verified-current",
+     "applies": "Summer 2027"
+    },
+    {
+     "claim": "Typical timeline",
+     "evidence": "Mid-January – Applications open; applications are reviewed on a rolling basis until all spots are filled.",
+     "url": "https://bassconnections.duke.edu/summer-programs/data/",
+     "status": "historical",
+     "applies": "2025 cycle"
+    },
+    {
+     "claim": "Full-time, no other work",
+     "evidence": "Students are expected to work 40 hours per week on their project and are not allowed to take classes or have other employment",
+     "url": "https://bassconnections.duke.edu/summer-programs/data/",
+     "status": "historical",
+     "applies": "2025 cycle"
+    }
+   ],
+   "gaps": "2027 application dates not yet posted; GPA 3.0 appears on the listing only."
+  },
+  {
+   "id": "code-plus",
+   "title": "Code+",
+   "kind": "summer-program",
+   "summary": "A 10-week paid summer software-development program run by Duke OIT for students with little tech experience; first-years and sophomores are preferred, and juniors are considered only if newly in a tech major or minor. Participants build products in teams with IT professionals.",
+   "eligibleYears": [
+    "first-year",
+    "sophomore"
+   ],
+   "earliest": "Summer 2028",
+   "deadline": "Applications open mid-January; rolling review; close mid-to-late March",
+   "amount": "Off campus $5,000; on campus $1,000 plus housing and meal plan (non-compensatory award)",
+   "time": "Full-time, mid-May to late July",
+   "selection": "Competitive; rolling",
+   "fallback": "iiD+, Innovation Co-Lab Roots classes and grants, CS+",
+   "facts": [
+    {
+     "claim": "Year preference",
+     "evidence": "first-years and sophomores preferred",
+     "url": "https://codeplus.duke.edu/about/",
+     "status": "historical",
+     "applies": "Summer 2026 cycle"
+    },
+    {
+     "claim": "Award levels",
+     "evidence": "On campus students receive $1,000.00 in addition to a housing and a meal plan",
+     "url": "https://plusprograms.duke.edu/about",
+     "status": "historical",
+     "applies": "2025 cycle"
+    },
+    {
+     "claim": "Program design",
+     "evidence": "Ten-week project and team-based coding experience for 1st and 2nd yr students with limited experience with technology",
+     "url": "https://experiences.duke.edu/opportunities/code/",
+     "status": "historical",
+     "applies": "2025 listing"
+    }
+   ],
+   "gaps": "2027 dates not posted at time of check."
+  },
+  {
+   "id": "story-plus",
+   "title": "Story+ (Franklin Humanities Institute)",
+   "kind": "summer-program",
+   "summary": "A paid six-week humanities research program that has been on pause since Summer 2024 with no announced return. Treat it as unavailable; the FHI now posts other one-off fellowships instead.",
+   "eligibleYears": [
+    "first-year",
+    "sophomore",
+    "junior",
+    "senior"
+   ],
+   "earliest": "Unavailable (paused)",
+   "deadline": "None posted",
+   "amount": "Stipend (amount not stated on current page)",
+   "time": "Six weeks, summer",
+   "selection": "Paused",
+   "fallback": "Benenson Awards (arts), Kenan Summer Fellows, T-SUMR for humanities thesis work",
+   "facts": [
+    {
+     "claim": "Paused",
+     "evidence": "Story+ is on pause for Summer 2024.",
+     "url": "https://fhi.duke.edu/education/story/",
+     "status": "historical",
+     "applies": "Summer 2024 (no later update)"
+    }
+   ],
+   "gaps": "No statement on later summers."
+  },
+  {
+   "id": "bass-connections",
+   "title": "Bass Connections project teams",
+   "kind": "team",
+   "summary": "Year-long interdisciplinary research teams (faculty, grad students, undergrads) usually earning course credit; some teams pay students in summer. Incoming first-years cannot apply, but enrolled first-years can apply in the January-February cycle for a team the following year. You may apply to up to three teams and join one per year.",
+   "eligibleYears": [
+    "first-year",
+    "sophomore",
+    "junior",
+    "senior"
+   ],
+   "earliest": "2028-29 academic year (apply Jan-Feb 2028 as a first-year)",
+   "deadline": "Main cycle mid-January to mid-February each year; first-round decisions by mid-March",
+   "amount": "Usually academic credit; some team leaders pay summer work (amounts not published centrally)",
+   "time": "9-12 months; about 12 hours/week",
+   "selection": "Team leaders select; up to three applications",
+   "fallback": "Bass Connections-affiliated courses, Data+/iiD+, or joining a faculty lab directly",
+   "facts": [
+    {
+     "claim": "Incoming first-years excluded",
+     "evidence": "No, incoming first-year undergraduate students cannot apply for a project team.",
+     "url": "https://bassconnections.duke.edu/get-involved/students/student-faq/",
+     "status": "verified-current",
+     "applies": "2026-27 FAQ"
+    },
+    {
+     "claim": "Application window",
+     "evidence": "generally runs from mid-January through mid-February each year",
+     "url": "https://bassconnections.duke.edu/get-involved/students/student-faq/",
+     "status": "verified-current",
+     "applies": "annual"
+    },
+    {
+     "claim": "Up to three applications",
+     "evidence": "You may apply to up to three projects, but you should only apply to those that are of genuine interest to you.",
+     "url": "https://bassconnections.duke.edu/get-involved/students/student-faq/",
+     "status": "verified-current",
+     "applies": "annual"
+    }
+   ],
+   "gaps": "Summer pay is team-specific and not centrally published."
+  },
+  {
+   "id": "dukeengage",
+   "title": "DukeEngage group programs",
+   "kind": "service",
+   "summary": "Fully funded eight-week immersive community-engagement summers in Durham, the U.S., or abroad; DukeEngage pays travel, lodging, meals (often via stipend), visas, and vaccines. Students must have finished two semesters, so the first possible summer is after first year, but the application closes in late October of the year before (about two months into first year). You can do one group program; acceptance has historically been about 50%.",
+   "eligibleYears": [
+    "first-year",
+    "sophomore",
+    "junior"
+   ],
+   "earliest": "Summer 2028 (apply by late October 2027)",
+   "deadline": "Summer 2027 cycle closed Oct 29, 2026; info sessions (DukeEngage Days) early-mid October",
+   "amount": "Core costs covered plus site-specific stipend; no program cost",
+   "time": "Full-time, eight weeks; spring pre-departure training; no other jobs, classes, or research during program",
+   "selection": "Program directors select; historically about 50% acceptance; one application at a time",
+   "fallback": "Hart SOL, Kenan Summer Fellows, Groundwork Fellows, or reapply the next year (withdrawing after committing bars reapplication)",
+   "facts": [
+    {
+     "claim": "Two-semester rule",
+     "evidence": "have completed at least two semesters at Duke prior to the summer of participation",
+     "url": "https://dukeengage.duke.edu/policies-requirements/",
+     "status": "verified-current",
+     "applies": "Summer 2027 agreement"
+    },
+    {
+     "claim": "October deadline",
+     "evidence": "Summer 2027 group program applications closed on October 29, 2026.",
+     "url": "https://dukeengage.duke.edu/how-to-apply/",
+     "status": "verified-current",
+     "applies": "Summer 2027"
+    },
+    {
+     "claim": "Acceptance rate",
+     "evidence": "DukeEngage has traditionally been selective, with an overall acceptance rate of approximately 50%.",
+     "url": "https://dukeengage.duke.edu/how-to-apply/",
+     "status": "verified-current",
+     "applies": "historical average"
+    },
+    {
+     "claim": "Applicant mix",
+     "evidence": "approximately 25% of applicants to DukeEngage programs are rising sophomores, 50% are rising juniors, and 25% are rising seniors",
+     "url": "https://dukeengage.duke.edu/learn-more/",
+     "status": "verified-current",
+     "applies": "historical"
+    },
+    {
+     "claim": "Costs covered",
+     "evidence": "There is no cost for the program; all living expenses are covered.",
+     "url": "https://dukeengage.duke.edu/learn-more/",
+     "status": "verified-current",
+     "applies": "current"
+    }
+   ],
+   "gaps": "Exact Summer 2028 deadline not posted; expect late October 2027. Passport needed for international programs."
+  },
+  {
+   "id": "dukeengage-gateway",
+   "title": "DukeEngage Gateway (pre-matriculation summer)",
+   "kind": "service",
+   "summary": "Open only to incoming first-years: at least 100 hours over five or more weeks in your home community with a local partner organization, plus virtual Duke workshops, for a $1,500 stipend paid after you start at Duke. Projects led solely by students, or partnerships with a student's own nonprofit, are not funded, so a student-founded group would need to partner with a separate organization. About 20-30 students are selected.",
+   "eligibleYears": [
+    "first-year"
+   ],
+   "earliest": "Summer 2027 (before arriving at Duke)",
+   "deadline": "2026 cycle: opened week of Apr 13, due May 15, notifications week of May 18; 2027 applications open April 2027",
+   "amount": "$1,500 stipend (paid after fall matriculation)",
+   "time": "100+ hours over at least five weeks; weekly virtual sessions July-August; optional four-day Durham retreat",
+   "selection": "20-30 students per summer",
+   "fallback": "Volunteer with the same organization anyway; apply to DukeEngage group programs in October of first year",
+   "facts": [
+    {
+     "claim": "Open to incoming first-years",
+     "evidence": "Open to all incoming first-year Duke undergraduates",
+     "url": "https://dukeengage.duke.edu/gateway-2-2/",
+     "status": "verified-current",
+     "applies": "2027"
+    },
+    {
+     "claim": "Stipend",
+     "evidence": "Receive a $1500 stipend for participating in the above program requirements.",
+     "url": "https://dukeengage.duke.edu/gateway-2-2/",
+     "status": "verified-current",
+     "applies": "2026-27"
+    },
+    {
+     "claim": "Own ventures excluded",
+     "evidence": "Gateway will not fund projects that are led solely by students.",
+     "url": "https://dukeengage.duke.edu/gateway-2-2/",
+     "status": "verified-current",
+     "applies": "2027"
+    },
+    {
+     "claim": "Timing for 2027",
+     "evidence": "Applications will open in April 2027.",
+     "url": "https://dukeengage.duke.edu/gateway-2-2/",
+     "status": "verified-current",
+     "applies": "Summer 2027"
+    },
+    {
+     "claim": "Cohort size",
+     "evidence": "20-30 students are selected each summer to participate in the DukeEngage Gateway Program.",
+     "url": "https://dukeengage.duke.edu/gateway-2-2/",
+     "status": "verified-current",
+     "applies": "recent cycles"
+    }
+   ],
+   "gaps": "Exact May 2027 deadline not yet posted; 2026 deadline was May 15. Projects with minors are not allowed."
+  },
+  {
+   "id": "brodhead-service-program",
+   "title": "DukeEngage Brodhead Service Program (second summer)",
+   "kind": "service",
+   "summary": "Funds up to five students for an 8-week independent U.S. community project with a $5,000 stipend, prioritizing Durham-area partners. Only students who completed DukeEngage Gateway or a group program are eligible, so finishing Gateway before matriculation makes a student eligible as early as the summer after first year. Graduating seniors cannot apply.",
+   "eligibleYears": [
+    "first-year",
+    "sophomore",
+    "junior"
+   ],
+   "earliest": "Summer 2028 (if Gateway completed in Summer 2027)",
+   "deadline": "Applications open week of Jan 11, 2027 for Summer 2027; partner and supervisor named by about March 8",
+   "amount": "$5,000 stipend; summer earnings requirement waived for aid recipients",
+   "time": "Eight consecutive weeks, 35-40 hrs/week, mid-May to mid-August",
+   "selection": "Up to five students per summer",
+   "fallback": "Hart SOL, Kenan Summer Fellows, a DukeEngage group program",
+   "facts": [
+    {
+     "claim": "Stipend and size",
+     "evidence": "Brodhead Fellows will receive a stipend of $5000.",
+     "url": "https://dukeengage.duke.edu/after-your-experience/brodhead-service-program/",
+     "status": "verified-current",
+     "applies": "current"
+    },
+    {
+     "claim": "Up to five",
+     "evidence": "The program funds up to five students each summer.",
+     "url": "https://dukeengage.duke.edu/after-your-experience/brodhead-service-program/",
+     "status": "verified-current",
+     "applies": "current"
+    },
+    {
+     "claim": "Gateway counts",
+     "evidence": "Duke undergraduate students who participated in DukeEngage Gateway and/or a DukeEngage group program.",
+     "url": "https://dukeengage.duke.edu/after-your-experience/brodhead-service-program/",
+     "status": "verified-current",
+     "applies": "current"
+    },
+    {
+     "claim": "Application opening",
+     "evidence": "Applications open for the Brodhead Service Program and the Chelsea Decaminada Memorial Fellowship the week of January 11, 2027.",
+     "url": "https://dukeengage.duke.edu/policies-requirements/",
+     "status": "verified-current",
+     "applies": "Summer 2027"
+    }
+   ],
+   "gaps": ""
+  },
+  {
+   "id": "melissa-doug-entrepreneurs",
+   "title": "Melissa & Doug Entrepreneurs (Duke I&E accelerator)",
+   "kind": "fellowship",
+   "summary": "Duke I&E's year-long, not-for-credit accelerator for current students already working on a venture (revenue not required): coaching, mentors, two funded trips, and $5,000 in venture funding tied to milestones with a possible $5,000 follow-on. Ten spots; up to 15 applicants interviewed in mid-May. Prior Duke I&E program participation gets preference.",
+   "eligibleYears": [
+    "first-year",
+    "sophomore",
+    "junior"
+   ],
+   "earliest": "2028-29 cohort (apply spring 2028, starts August 2028)",
+   "deadline": "Spring; interviews mid-May; program starts with an August workshop",
+   "amount": "$5,000 venture funding plus possible $5,000 follow-on",
+   "time": "Nine months in person, balanced with coursework",
+   "selection": "Up to 15 interviewed for 10 spots; preference for prior I&E participants",
+   "fallback": "Duke I&E Startup Sprint or Launch, Duke Startup Showcase, Innovation Co-Lab grants",
+   "facts": [
+    {
+     "claim": "Funding",
+     "evidence": "$5,000 in funding to assist with expenses for your venture (eligibility depends on progress towards defined goals)",
+     "url": "https://entrepreneurship.duke.edu/experiences-programs/melissa-doug-entrepreneurs/",
+     "status": "verified-current",
+     "applies": "2026-27 cohort"
+    },
+    {
+     "claim": "Selectivity",
+     "evidence": "up to 15 students will be interviewed for 10 program spots. Interviews are conducted in mid-May.",
+     "url": "https://entrepreneurship.duke.edu/experiences-programs/melissa-doug-entrepreneurs/",
+     "status": "verified-current",
+     "applies": "2026-27 cohort"
+    },
+    {
+     "claim": "Venture required",
+     "evidence": "Applicants must be actively working on a venture; revenue is not a requirement.",
+     "url": "https://entrepreneurship.duke.edu/experiences-programs/melissa-doug-entrepreneurs/",
+     "status": "verified-current",
+     "applies": "2026-27 cohort"
+    }
+   ],
+   "gaps": ""
+  },
+  {
+   "id": "duke-startup-showcase",
+   "title": "John Shen Duke Startup Showcase",
+   "kind": "grant",
+   "summary": "Duke's university-wide student venture competition (successor to the old Duke Startup Challenge): a four-month process from December applications to an April pitch night with more than $110,000 in non-dilutive prizes. Founders from any Duke degree program can enter; about 100 ventures are cut to 50, then 36 exhibitors and finalists.",
+   "eligibleYears": [
+    "first-year",
+    "sophomore",
+    "junior",
+    "senior"
+   ],
+   "earliest": "Spring 2028 (apply December 2027-January 2028)",
+   "deadline": "2027 cycle: applications close Jan 25; live pitch round Feb 23; Showcase April 8, 2027",
+   "amount": "Over $110,000 in total prizes",
+   "time": "December-April, multi-round",
+   "selection": "About 100 ventures narrowed to top 50, then 36 showcased; top undergrad and grad finalists pitch",
+   "fallback": "Innovation Co-Lab grants, Duke I&E Startup Sprint, Melissa & Doug Entrepreneurs",
+   "facts": [
+    {
+     "claim": "Prize pool and timing",
+     "evidence": "finalist teams pitch before investors, alumni, mentors, and community leaders for more than $110,000 in non-dilutive funding",
+     "url": "https://entrepreneurship.duke.edu/startup-support/duke-startup-showcase/",
+     "status": "verified-current",
+     "applies": "2027 cycle"
+    },
+    {
+     "claim": "Funnel",
+     "evidence": "100 teams narrowed to top 50 selected to move on.",
+     "url": "https://entrepreneurship.duke.edu/startup-support/duke-startup-showcase/",
+     "status": "verified-current",
+     "applies": "2027 cycle"
+    },
+    {
+     "claim": "Showcase date",
+     "evidence": "April 8, 2027 – Duke Startup Showcase.",
+     "url": "https://entrepreneurship.duke.edu/startup-support/duke-startup-showcase/",
+     "status": "verified-current",
+     "applies": "2027 cycle"
+    }
+   ],
+   "gaps": ""
+  },
+  {
+   "id": "seed-stage-startup-award",
+   "title": "Duke I&E Seed Stage Startup Award",
+   "kind": "grant",
+   "summary": "Up to $20,000 in non-dilutive funding plus a mentor team for a full-time student whose venture shows traction. It requires completing the New Ventures Deliver program first and staying enrolled at least one more semester, so it is a later-stage step, not a first-year option.",
+   "eligibleYears": [
+    "sophomore",
+    "junior",
+    "senior"
+   ],
+   "earliest": "2029 or later (after New Ventures Deliver)",
+   "deadline": "Not stated",
+   "amount": "Up to $20,000",
+   "time": "Venture-dependent",
+   "selection": "Must show traction and market validation",
+   "fallback": "Duke Startup Showcase prizes, Melissa & Doug follow-on funding",
+   "facts": [
+    {
+     "claim": "Award and prerequisites",
+     "evidence": "provides up to $20,000 in non-dilutive funding and a dedicated mentor support team to a full-time student who has completed New Ventures Deliver",
+     "url": "https://entrepreneurship.duke.edu/resource/seed-stage-startup-award/",
+     "status": "verified-current",
+     "applies": "current"
+    }
+   ],
+   "gaps": "Deadline and number of awards not published."
+  },
+  {
+   "id": "colab-grants",
+   "title": "Innovation Co-Lab Grants",
+   "kind": "grant",
+   "summary": "Small seed grants (most are a couple hundred dollars) plus staff mentoring for new student technology and making projects: hardware, prototyping, software, AI. They cover materials, not stipends, travel, food, or marketing, and they do not fund projects that are mostly finished. Two application cycles a year.",
+   "eligibleYears": [
+    "first-year",
+    "sophomore",
+    "junior",
+    "senior"
+   ],
+   "earliest": "Spring 2028 (or Fall 2027 cycle)",
+   "deadline": "Two annual cycles; the next reopens January 6 (2027)",
+   "amount": "Most awards are a couple hundred dollars; taxable",
+   "time": "Project-based",
+   "selection": "Judged on originality, feasibility, educational value, and fit with Co-Lab resources",
+   "fallback": "Free Co-Lab Roots classes and 3D printers; Duke I&E programs; club fund codes",
+   "facts": [
+    {
+     "claim": "Typical size",
+     "evidence": "Most awards are a couple hundred dollars",
+     "url": "https://colab.duke.edu/grants/",
+     "status": "verified-current",
+     "applies": "2026-27"
+    },
+    {
+     "claim": "Restrictions",
+     "evidence": "Grants may not be used to pay for stipends, housing, travel, consultants, contract labor, food, drink, or entertainment.",
+     "url": "https://colab.duke.edu/grants/",
+     "status": "verified-current",
+     "applies": "2026-27"
+    },
+    {
+     "claim": "Next opening",
+     "evidence": "will re-open on January 6th.",
+     "url": "https://colab.duke.edu/grants/",
+     "status": "verified-current",
+     "applies": "Spring 2027 cycle"
+    }
+   ],
+   "gaps": ""
+  },
+  {
+   "id": "duke-in-silicon-valley",
+   "title": "Ronald & Carrie Ludwig Duke in Silicon Valley",
+   "kind": "summer-program",
+   "summary": "A four-week, one-credit summer course in the Bay Area with visits to startups and tech firms, open to all majors and run with the Global Education Office. It costs program fees, but a dedicated Ludwig scholarship (limited funds) and summer financial aid can apply.",
+   "eligibleYears": [
+    "first-year",
+    "sophomore",
+    "junior"
+   ],
+   "earliest": "Summer 2028",
+   "deadline": "Final application deadline February 1; decisions mid-January and mid-February",
+   "amount": "Program fee applies; Ludwig scholarship available (amount not published)",
+   "time": "Four weeks, one Duke credit",
+   "selection": "Competitive admission in two waves",
+   "fallback": "Duke I&E VC Foundations workshop, Startup Sprint, or I&E certificate courses on campus",
+   "facts": [
+    {
+     "claim": "Format",
+     "evidence": "Spend four weeks in Silicon Valley",
+     "url": "https://entrepreneurship.duke.edu/programs/duke-silicon-valley/",
+     "status": "verified-current",
+     "applies": "current"
+    },
+    {
+     "claim": "Deadline",
+     "evidence": "Applications must be received by the final deadline of February 1 to be considered.",
+     "url": "https://entrepreneurship.duke.edu/programs/duke-silicon-valley/",
+     "status": "verified-current",
+     "applies": "current cycle"
+    },
+    {
+     "claim": "Scholarship",
+     "evidence": "Limited funding is available to full-time Duke students who are attending the Ronald & Carrie Ludwig Duke in Silicon Valley summer program.",
+     "url": "https://globaled.duke.edu/finances/scholarships/",
+     "status": "verified-current",
+     "applies": "current"
+    }
+   ],
+   "gaps": "Program cost and scholarship amount not published on pages read."
+  },
+  {
+   "id": "kenan-summer-fellows",
+   "title": "Kenan Summer Fellows",
+   "kind": "fellowship",
+   "summary": "Up to $5,000 for a self-designed, eight-week (300-hour) summer project on what it means to live an ethical life, with a Duke faculty mentor, cohort workshops, and reflective essays. Only first- and second-year students may apply, so it is one of the few funded summers a first-year can design independently. KSF can be combined with other Duke funds if disclosed.",
+   "eligibleYears": [
+    "first-year",
+    "sophomore"
+   ],
+   "earliest": "Summer 2028 (apply by March 1, 2028)",
+   "deadline": "March 1 (midnight); decisions by March 18 (2026 cycle)",
+   "amount": "Up to $5,000; mentor receives $500",
+   "time": "Eight consecutive weeks (300 hours) between June 1 and August 14; spring orientation; September debrief",
+   "selection": "Proposal-based; priority to Ethics & Society certificate students",
+   "fallback": "Groundwork Fellows, ReMed, Hart SOL",
+   "facts": [
+    {
+     "claim": "Eligibility",
+     "evidence": "Duke undergraduates who are in their first or second year of study at the time of application",
+     "url": "https://kenan.ethics.duke.edu/kenan-summer-fellows/",
+     "status": "historical",
+     "applies": "Summer 2026 cycle"
+    },
+    {
+     "claim": "Amount",
+     "evidence": "Up to $5,000 to support a project with spans eight consecutive weeks during the summer of 2026.",
+     "url": "https://kenan.ethics.duke.edu/kenan-summer-fellows/",
+     "status": "historical",
+     "applies": "Summer 2026"
+    },
+    {
+     "claim": "Deadline",
+     "evidence": "Applications are due by midnight on March 1.",
+     "url": "https://kenan.ethics.duke.edu/kenan-summer-fellows/",
+     "status": "historical",
+     "applies": "2026 cycle"
+    }
+   ],
+   "gaps": ""
+  },
+  {
+   "id": "remed-fellowship",
+   "title": "Re-Imagining Medicine (ReMed) Fellowship (Kenan / Purpose Project)",
+   "kind": "fellowship",
+   "summary": "A summer medical-humanities fellowship for first- through third-year pre-health students: an on-campus immersive week in May (including time at Duke Hospital and Duke Regional), then eight weekly virtual seminars. You must arrange your own health-related job, volunteering, or research of at least 20 hours/week for eight weeks; ReMed pays a $1,000 honorarium plus immersive-week housing and meals. Limited to 20 students.",
+   "eligibleYears": [
+    "first-year",
+    "sophomore",
+    "junior"
+   ],
+   "earliest": "Summer 2028",
+   "deadline": "Priority Feb 14 (2026 cycle), then rolling until full",
+   "amount": "$1,000 honorarium plus housing and meals during immersive week",
+   "time": "Immersive week in mid-May plus 8 weekly 90-minute Zoom seminars",
+   "selection": "Limited to 20 fellows",
+   "fallback": "Pair a clinical volunteer role with Kenan Summer Fellows or Groundwork Fellows",
+   "facts": [
+    {
+     "claim": "Eligibility",
+     "evidence": "invites first-, second-, and third-year undergraduates planning on working in health care to apply",
+     "url": "https://kenan.ethics.duke.edu/call-for-applications-re-imagining-medicine-fellowship/",
+     "status": "historical",
+     "applies": "Summer 2026"
+    },
+    {
+     "claim": "Honorarium",
+     "evidence": "$1000 honorarium",
+     "url": "https://kenan.ethics.duke.edu/call-for-applications-re-imagining-medicine-fellowship/",
+     "status": "historical",
+     "applies": "Summer 2026"
+    },
+    {
+     "claim": "Cap",
+     "evidence": "The Reimagining Medicine Fellowship is limited to 20 students.",
+     "url": "https://kenan.ethics.duke.edu/call-for-applications-re-imagining-medicine-fellowship/",
+     "status": "historical",
+     "applies": "Summer 2026"
+    },
+    {
+     "claim": "Paired practicum",
+     "evidence": "Practicum experiences must be at least twenty hours a week for eight weeks over the summer",
+     "url": "https://kenan.ethics.duke.edu/call-for-applications-re-imagining-medicine-fellowship/",
+     "status": "historical",
+     "applies": "Summer 2026"
+    }
+   ],
+   "gaps": ""
+  },
+  {
+   "id": "groundwork-fellows",
+   "title": "Groundwork Fellows (Kenan Institute for Ethics)",
+   "kind": "fellowship",
+   "summary": "A new nine-month Kenan fellowship for first- through third-years who already have a summer commitment with any collective (job, nonprofit, team); fellows study how groups build belonging and then pilot a recurring campus gathering in the fall. Pays $500 for summer and $500 for fall, plus small activity budgets.",
+   "eligibleYears": [
+    "first-year",
+    "sophomore",
+    "junior"
+   ],
+   "earliest": "Summer 2028",
+   "deadline": "Priority deadline April 3 (2026 cycle)",
+   "amount": "$500 summer + $500 fall stipend",
+   "time": "15-20 hrs/week for 8+ weeks in your own summer setting; biweekly Zoom; spring training; fall pilot",
+   "selection": "Requires pre-approved summer commitment",
+   "fallback": "Kenan Summer Fellows; Hart SOL",
+   "facts": [
+    {
+     "claim": "Stipend",
+     "evidence": "Students who successfully complete the program will receive a $500 stipend for the summer and a $500 stipend for the fall.",
+     "url": "https://kenan.ethics.duke.edu/call-for-applications-groundwork-fellows/",
+     "status": "historical",
+     "applies": "2026 cycle"
+    },
+    {
+     "claim": "Eligibility",
+     "evidence": "invites first, second and third-year students to apply to a new fellowship program, Groundwork Fellows.",
+     "url": "https://kenan.ethics.duke.edu/call-for-applications-groundwork-fellows/",
+     "status": "historical",
+     "applies": "2026 cycle"
+    }
+   ],
+   "gaps": "New in 2026; continuation not confirmed."
+  },
+  {
+   "id": "dghi-srt",
+   "title": "Duke Global Health Institute Student Research Training (SRT)",
+   "kind": "summer-program",
+   "summary": "A year-long, team-based community global health research project with an 8-week funded summer field experience (sites have included Pamlico County NC, Cusco, Delhi, Kisumu). Open to second- and third-year students with global health coursework; program costs are covered. The application is due in fall, roughly six to seven months before the summer.",
+   "eligibleYears": [
+    "sophomore",
+    "junior"
+   ],
+   "earliest": "Summer 2029 (apply fall 2028 as a sophomore)",
+   "deadline": "Fall (Summer 2026 cycle deadline was Nov 6, 2025); 2026-27 applications closed",
+   "amount": "Program cost covered in full; fieldwork grants",
+   "time": "Year-long: pre-departure workshops, 8-week full-time field work, re-entry retreat, showcase",
+   "selection": "Competitive; project-site based",
+   "fallback": "DukeEngage, Bass Connections global health teams, DGHI independent research grants",
+   "facts": [
+    {
+     "claim": "Eligibility",
+     "evidence": "The SRT program is open to second-year and third-year undergraduates who have demonstrated an interest in global health through coursework.",
+     "url": "https://globalhealth.duke.edu/education/student-research-training-program",
+     "status": "verified-current",
+     "applies": "2026-27"
+    },
+    {
+     "claim": "Funding",
+     "evidence": "Compensation/fundingProgram cost covered in full",
+     "url": "https://experiences.duke.edu/opportunities/student-research-training-program-srt/",
+     "status": "historical",
+     "applies": "Summer 2026 listing"
+    },
+    {
+     "claim": "Fall deadline",
+     "evidence": "DeadlineNovember 6, 2025",
+     "url": "https://experiences.duke.edu/opportunities/student-research-training-program-srt/",
+     "status": "historical",
+     "applies": "Summer 2026 cycle"
+    }
+   ],
+   "gaps": "Dollar value of grants not published. Global health ethics course needed for ELA credit."
+  },
+  {
+   "id": "hart-sol",
+   "title": "Hart Leadership Program: Service Opportunities in Leadership (SOL)",
+   "kind": "fellowship",
+   "summary": "A 12-month program: a spring gateway course (PUBPOL 263S), a funded eight-week summer immersion with a community partner, and a fall capstone (PUBPOL 415). First-years may apply, though Hart says it suits second- and third-years better. Applications open in the fall for the following summer.",
+   "eligibleYears": [
+    "first-year",
+    "sophomore",
+    "junior"
+   ],
+   "earliest": "Summer 2028 (apply fall 2027; gateway course spring 2028)",
+   "deadline": "SOL 2028 applications open Fall 2027 (exact date not posted)",
+   "amount": "Summer funding provided (amount not published)",
+   "time": "Spring course, eight-week summer, fall capstone",
+   "selection": "Competitive; students with other summer funding asked to disclose it",
+   "fallback": "Kenan Summer Fellows, Groundwork Fellows, DukeEngage",
+   "facts": [
+    {
+     "claim": "Year eligibility",
+     "evidence": "Duke undergraduate students in their first-, second-, or third-year of study are welcome to apply to SOL.",
+     "url": "https://hart.sanford.duke.edu/program/sol/",
+     "status": "verified-current",
+     "applies": "current"
+    },
+    {
+     "claim": "Suitability note",
+     "evidence": "SOL is generally more suited for second- or third-year students.",
+     "url": "https://hart.sanford.duke.edu/program/sol/",
+     "status": "verified-current",
+     "applies": "current"
+    },
+    {
+     "claim": "Funding",
+     "evidence": "SOL funds its students to engage in an eight-week immersive summer experience with a community partner.",
+     "url": "https://hart.sanford.duke.edu/program/sol/",
+     "status": "verified-current",
+     "applies": "current"
+    },
+    {
+     "claim": "Next cycle",
+     "evidence": "Applications for SOL 2028 will open in Fall 2027.",
+     "url": "https://hart.sanford.duke.edu/programs/sol-how-to-apply/",
+     "status": "verified-current",
+     "applies": "SOL 2028"
+    }
+   ],
+   "gaps": "Stipend amount and exact deadline not published (an unread advising page reportedly cites an Oct 1 close)."
+  },
+  {
+   "id": "laidlaw-scholars",
+   "title": "Laidlaw Scholars Research & Leadership Program (Hart)",
+   "kind": "fellowship",
+   "summary": "A 24-month program for first- and second-year students: a spring gateway course on community-based research, then two funded six-week summers (one research, one leadership-in-action, one of them outside your home country), plus an Oxford Character Project certificate and the global Laidlaw network. Cohorts of 25.",
+   "eligibleYears": [
+    "first-year",
+    "sophomore"
+   ],
+   "earliest": "Summers 2028 and 2029 (apply fall 2027 for the 2028-29 cohort)",
+   "deadline": "Laidlaw 2028-29 applications open Fall 2027",
+   "amount": "Two funded summers (amount not published)",
+   "time": "Two years including two six-week summers",
+   "selection": "25 per cohort",
+   "fallback": "Hart SOL, Kenan Summer Fellows, iiD+",
+   "facts": [
+    {
+     "claim": "Eligibility",
+     "evidence": "Undergraduate students in their first and second years of study at Duke are eligible to apply.",
+     "url": "https://hart.sanford.duke.edu/program/laidlaw-scholars/",
+     "status": "verified-current",
+     "applies": "current"
+    },
+    {
+     "claim": "Cohort size",
+     "evidence": "Each cohort is comprised of 25 students",
+     "url": "https://hart.sanford.duke.edu/program/laidlaw-scholars/",
+     "status": "verified-current",
+     "applies": "current"
+    },
+    {
+     "claim": "Next cycle",
+     "evidence": "Applications for Laidlaw 2028-9 will open in Fall 2027.",
+     "url": "https://hart.sanford.duke.edu/programs/laidlaw-how-to-apply/",
+     "status": "verified-current",
+     "applies": "2028-29 cohort"
+    }
+   ],
+   "gaps": "Funding amount and exact deadline not published."
+  },
+  {
+   "id": "hart-patman-lapi",
+   "title": "Hart: Patman Political Engagement Project and Leadership in Arts Policy Internship (LAPI)",
+   "kind": "fellowship",
+   "summary": "Two narrower funded Hart summers. Patman is for juniors: a spring course and mentoring, then a funded political internship or thesis research. LAPI funds sophomores and juniors for an internship combining leadership and creativity, with priority (and in practice a requirement) for public policy majors meeting the major's internship rules.",
+   "eligibleYears": [
+    "sophomore",
+    "junior"
+   ],
+   "earliest": "LAPI Summer 2029; Patman Summer 2030",
+   "deadline": "Applications open each fall (Patman Summer 2027 opened Fall 2026)",
+   "amount": "Funded (amounts not published)",
+   "time": "Spring course plus summer",
+   "selection": "Competitive",
+   "fallback": "Hart SOL; Sanford internship funding",
+   "facts": [
+    {
+     "claim": "Patman year",
+     "evidence": "open to students in their junior year, regardless of major",
+     "url": "https://hart.sanford.duke.edu/programs/",
+     "status": "verified-current",
+     "applies": "current"
+    },
+    {
+     "claim": "LAPI eligibility",
+     "evidence": "provides funding for sophomores and juniors from any major to complete an internship at the intersection of leadership and creativity",
+     "url": "https://hart.sanford.duke.edu/programs/",
+     "status": "verified-current",
+     "applies": "current"
+    },
+    {
+     "claim": "LAPI policy-major rule",
+     "evidence": "LAPI internships must qualify for the Public Policy major requirement in order to receive the LAPI grant.",
+     "url": "https://hart.sanford.duke.edu/faq/",
+     "status": "verified-current",
+     "applies": "current"
+    }
+   ],
+   "gaps": ""
+  },
+  {
+   "id": "duke-in-dc",
+   "title": "Duke in DC (Sanford, spring semester)",
+   "kind": "summer-program",
+   "summary": "A spring-semester study-away program in Washington: four courses plus a 24-hour/week policy internship, in shared apartments downtown. Usually sophomores or juniors, open to all majors. It is not a stipend program; cost runs through the Global Education Office and regular financial aid.",
+   "eligibleYears": [
+    "sophomore",
+    "junior",
+    "senior"
+   ],
+   "earliest": "Spring 2029",
+   "deadline": "Through GEO application portal (date not on pages read)",
+   "amount": "Program cost via GEO; financial aid applies (no stipend)",
+   "time": "Full spring semester",
+   "selection": "Select cohort",
+   "fallback": "Summer policy internship with Sanford or Hart funding",
+   "facts": [
+    {
+     "claim": "Who participates",
+     "evidence": "Students that take part in the program are typically sophomores or juniors",
+     "url": "https://sanford.duke.edu/academics/special-programs/duke-dc/",
+     "status": "verified-current",
+     "applies": "current"
+    },
+    {
+     "claim": "Structure",
+     "evidence": "Students in the Duke in DC program take four full-credit courses and simultaneously complete a 24-hour/week internship.",
+     "url": "https://sanford.duke.edu/academics/special-programs/duke-dc/",
+     "status": "verified-current",
+     "applies": "current"
+    }
+   ],
+   "gaps": "Cost and deadline not captured."
+  },
+  {
+   "id": "ousf-goldwater",
+   "title": "Goldwater Scholarship (via OUSF nomination)",
+   "kind": "fellowship",
+   "summary": "Up to $7,500 a year toward undergraduate costs for students committed to STEM research careers; Duke must nominate you, through an internal application due in early November. Apply as a sophomore (two years of funding) or junior. U.S. citizens or permanent residents only. Sustained lab research starting in first year is the realistic prerequisite.",
+   "eligibleYears": [
+    "sophomore",
+    "junior"
+   ],
+   "earliest": "Apply November 2028 (sophomore year) for 2029-2031 funding",
+   "deadline": "Duke campus deadline Friday Nov 6, 2026 at noon (2026-27 cycle); nominees named mid-December",
+   "amount": "Up to $7,500 per academic year",
+   "time": "Application in fall",
+   "selection": "Campus nomination then national competition (Duke had four 2026 winners)",
+   "fallback": "Strong research record still feeds Churchill, NSF GRFP, and MD-PhD applications",
+   "facts": [
+    {
+     "claim": "Award",
+     "evidence": "$7,500 per academic year to support the cost of undergraduate study for those interested in STEM research careers.",
+     "url": "https://ousf.duke.edu/award/goldwater-scholarship/",
+     "status": "verified-current",
+     "applies": "2026-27"
+    },
+    {
+     "claim": "Timing",
+     "evidence": "Students selected as sophomores will receive the scholarship in their junior and senior years",
+     "url": "https://ousf.duke.edu/award/goldwater-scholarship/",
+     "status": "verified-current",
+     "applies": "2026-27"
+    },
+    {
+     "claim": "Campus deadline",
+     "evidence": "Friday, November 6, 12p.m. (noon)",
+     "url": "https://ousf.duke.edu/award/goldwater-scholarship/",
+     "status": "verified-current",
+     "applies": "2026-27 cycle"
+    },
+    {
+     "claim": "Recent Duke winners",
+     "evidence": "Four Undergraduate Scientists Named 2026 Goldwater Scholars",
+     "url": "https://ousf.duke.edu/award/goldwater-scholarship/",
+     "status": "verified-current",
+     "applies": "2026"
+    }
+   ],
+   "gaps": ""
+  },
+  {
+   "id": "ousf-truman",
+   "title": "Truman Scholarship (via OUSF nomination)",
+   "kind": "fellowship",
+   "summary": "$30,000 toward graduate school for juniors committed to public-service careers (government, nonprofits, legal/medical aid, education), plus programming and federal hiring authority. Requires Duke nomination via a late-October campus deadline in junior year and a record of service and leadership. Relevant to public-health and health-policy paths.",
+   "eligibleYears": [
+    "junior"
+   ],
+   "earliest": "Apply October 2029 (junior year)",
+   "deadline": "Duke campus deadline Friday Oct 30, 2026 at noon (2026-27 cycle)",
+   "amount": "$30,000 for graduate study",
+   "time": "Fall application",
+   "selection": "Campus nomination, then national",
+   "fallback": "Public-health graduate funding, Hart Fellowship after graduation",
+   "facts": [
+    {
+     "claim": "Award",
+     "evidence": "$30,000 to support graduate study at any university in the US for those committed to public service careers.",
+     "url": "https://ousf.duke.edu/award/harry-s-truman-scholarship/",
+     "status": "verified-current",
+     "applies": "2026-27"
+    },
+    {
+     "claim": "Junior year",
+     "evidence": "must be in their junior year of college",
+     "url": "https://ousf.duke.edu/award/harry-s-truman-scholarship/",
+     "status": "verified-current",
+     "applies": "2026-27"
+    },
+    {
+     "claim": "Campus deadline",
+     "evidence": "Friday, October 30, 12pm (noon)",
+     "url": "https://ousf.duke.edu/award/harry-s-truman-scholarship/",
+     "status": "verified-current",
+     "applies": "2026-27 cycle"
+    }
+   ],
+   "gaps": ""
+  },
+  {
+   "id": "ousf-postgraduate",
+   "title": "Rhodes, Marshall, Churchill, Fulbright (OUSF advising)",
+   "kind": "fellowship",
+   "summary": "Post-graduation awards handled by Duke's NCS advisors: Rhodes and Marshall (two years in the UK, campus deadline around August 1 before senior year, 3.7 GPA), Churchill (one year of STEM at Cambridge, campus deadline mid-September of senior year), and Fulbright (one year abroad, campus review in late August). They matter now only because they reward a four-year record of research, service, and leadership; OUSF offers one-on-one advising at any stage.",
+   "eligibleYears": [
+    "senior"
+   ],
+   "earliest": "Applications summer/fall 2030 (for after graduation in 2031)",
+   "deadline": "Rhodes/Marshall Aug 1; Fulbright Aug 21; Churchill Sept 11 (2026 campus deadlines)",
+   "amount": "Rhodes/Marshall: full costs for two years; Churchill: about $65,000; Fulbright: living stipend plus airfare",
+   "time": "Summer before senior year",
+   "selection": "Campus nomination for Rhodes (some constituencies), Marshall, Churchill",
+   "fallback": "Gates Cambridge, Knight-Hennessy, NIH or NSF postbac and graduate fellowships",
+   "facts": [
+    {
+     "claim": "Rhodes/Marshall GPA bar",
+     "evidence": "must be graduating seniors or recent alumni under the age of 24 with a cumulative GPA of 3.7 or higher",
+     "url": "https://ousf.duke.edu/award/rhodes-scholarship/",
+     "status": "verified-current",
+     "applies": "2026 cycle"
+    },
+    {
+     "claim": "Marshall campus deadline",
+     "evidence": "Saturday, August 1, 12pm (noon)",
+     "url": "https://ousf.duke.edu/award/marshall-scholarship/",
+     "status": "verified-current",
+     "applies": "2026 cycle"
+    },
+    {
+     "claim": "Churchill value",
+     "evidence": "with a total value estimated around $65,000",
+     "url": "https://ousf.duke.edu/award/churchill-scholarships/",
+     "status": "verified-current",
+     "applies": "2026 cycle"
+    },
+    {
+     "claim": "OUSF scope",
+     "evidence": "The NCS office supports current Duke undergraduates and alumni in finding and applying for scholarships from external foundations.",
+     "url": "https://ousf.duke.edu/scholarships-beyond-duke/",
+     "status": "verified-current",
+     "applies": "current"
+    }
+   ],
+   "gaps": ""
+  },
+  {
+   "id": "pratt-research-fellows",
+   "title": "Pratt Research Fellows",
+   "kind": "fellowship",
+   "summary": "Pratt's flagship research track: three semesters of independent study plus one 10-week full-time summer on campus with a $6,000 stipend, earning four course credits and typically leading to graduation with distinction. Third-year and advanced second-year engineering students apply by October 31.",
+   "eligibleYears": [
+    "sophomore",
+    "junior"
+   ],
+   "earliest": "Apply Oct 2028 or 2029; summer 2029 or 2030",
+   "deadline": "October 31 each fall",
+   "amount": "$6,000 summer stipend",
+   "time": "Three semesters plus a 10-week summer",
+   "selection": "Rank faculty projects; faculty reference letter required",
+   "fallback": "Duke Engineering REU, T-SUMR (Trinity), Grand Challenges Scholars",
+   "facts": [
+    {
+     "claim": "Eligibility and deadline",
+     "evidence": "Third-year and advanced second-year students are encouraged to apply. Applications are accepted each fall, with a deadline of October 31.",
+     "url": "https://pratt.duke.edu/academics/undergrad/research/pratt-fellows/",
+     "status": "verified-current",
+     "applies": "current"
+    },
+    {
+     "claim": "Stipend",
+     "evidence": "Students receive a stipend of $6,000 to cover living expenses incurred during the summer research experience.",
+     "url": "https://pratt.duke.edu/academics/undergrad/research/pratt-fellows/",
+     "status": "verified-current",
+     "applies": "current"
+    }
+   ],
+   "gaps": "Engineering students only (the page addresses Pratt majors)."
+  },
+  {
+   "id": "pruv-math",
+   "title": "Program for Research for Undergraduates (PRUV, Mathematics)",
+   "kind": "summer-program",
+   "summary": "Pairs juniors with a math (or related) faculty mentor, runs a six-week summer research session before senior year with a $3,500 stipend, and continues into a senior thesis aimed at graduation with distinction. Open to students with serious mathematical interest, not only math majors.",
+   "eligibleYears": [
+    "junior"
+   ],
+   "earliest": "Summer 2030 (paired early junior year)",
+   "deadline": "No fixed deadline; apply early (PRUV 2027 application open)",
+   "amount": "$3,500 stipend",
+   "time": "Six weeks, late May-end of June, then senior-year thesis",
+   "selection": "Application to the department",
+   "fallback": "Math+ (plus programs), T-SUMR",
+   "facts": [
+    {
+     "claim": "Stipend",
+     "evidence": "Students will be provided a stipend (currently $3500) for this period.",
+     "url": "https://math.duke.edu/undergraduate/pruv",
+     "status": "verified-current",
+     "applies": "PRUV 2027"
+    },
+    {
+     "claim": "Timing",
+     "evidence": "During the summer before a Fellow’s senior year, they will participate in a 6-week summer intensive research session",
+     "url": "https://math.duke.edu/undergraduate/pruv",
+     "status": "verified-current",
+     "applies": "current"
+    }
+   ],
+   "gaps": ""
+  },
+  {
+   "id": "benenson-arts",
+   "title": "Benenson Awards in the Arts",
+   "kind": "grant",
+   "summary": "Pays $2,500 or $4,500 for a summer arts project or intensive (theater, writing, visual art, film, music), open to any undergraduate including non-arts majors and graduating seniors. Non-arts students need two recommendation letters, one from a Duke faculty member who knows their creative work, and every proposal needs a backup plan.",
+   "eligibleYears": [
+    "first-year",
+    "sophomore",
+    "junior",
+    "senior"
+   ],
+   "earliest": "Summer 2028",
+   "deadline": "March 15, 2027 (Summer 2027 cycle); applications open in spring",
+   "amount": "$2,500 or $4,500 (taxable)",
+   "time": "Summer project, May-August",
+   "selection": "Committee review; repeat applications allowed",
+   "fallback": "Department arts awards, Duke Libraries creative-writing awards",
+   "facts": [
+    {
+     "claim": "Award sizes",
+     "evidence": "Awards are either $2,500 or $4,500 and can be used to cover fees, travel, and other educational expenses related to your project.",
+     "url": "https://arts.duke.edu/benenson-awards-in-the-arts/",
+     "status": "verified-current",
+     "applies": "Summer 2027"
+    },
+    {
+     "claim": "Deadline",
+     "evidence": "DeadlineMarch 15, 2027",
+     "url": "https://experiences.duke.edu/opportunities/benenson-awards-arts/",
+     "status": "verified-current",
+     "applies": "Summer 2027"
+    },
+    {
+     "claim": "Non-arts applicants",
+     "evidence": "you need to provide two letters of recommendation and one should be from a Duke faculty member who has knowledge of your creative work",
+     "url": "https://arts.duke.edu/benenson-awards-in-the-arts/",
+     "status": "verified-current",
+     "applies": "Summer 2027"
+    }
+   ],
+   "gaps": ""
+  },
+  {
+   "id": "work-study-student-jobs",
+   "title": "Work-study and campus jobs (including paid research)",
+   "kind": "job",
+   "summary": "Most aid applicants are offered Federal or Duke Work-Study; you still have to find and be hired for a job via the Student Employment site (JobX) or MUSER research postings. 2026-27 hourly ranges are $17.00-$21.50 (general) and $18.00-$24.50 (specialized, including research assistantships), with a 19.9 hours/week cap. A research lab can hire you on work-study at little cost when paired with a URS assistantship.",
+   "eligibleYears": [
+    "first-year",
+    "sophomore",
+    "junior",
+    "senior"
+   ],
+   "earliest": "Fall 2027 (can start job searching the summer before arrival)",
+   "deadline": "Rolling; apply in summer or early semester",
+   "amount": "$17.00-$21.50/hr general; $18.00-$24.50/hr specialized (effective July 1, 2026)",
+   "time": "Up to 19.9 hrs/week",
+   "selection": "Employer hiring; work-study award not a guaranteed job",
+   "fallback": "Non-work-study campus jobs; volunteer lab work toward later independent study",
+   "facts": [
+    {
+     "claim": "Pay ranges",
+     "evidence": "Student Assistant - Specialized$18.00/hr$24.50/hr",
+     "url": "https://financialaid.duke.edu/types-aid/work-study/",
+     "status": "verified-current",
+     "applies": "2026-27"
+    },
+    {
+     "claim": "Research counts as specialized",
+     "evidence": "Specialized examples include research assistantships, advanced computer work, and technical work",
+     "url": "https://financialaid.duke.edu/types-aid/work-study/",
+     "status": "verified-current",
+     "applies": "2026-27"
+    },
+    {
+     "claim": "Hours cap",
+     "evidence": "Enrolled students can work up to 19.9 hours per week.",
+     "url": "https://financialaid.duke.edu/types-aid/work-study/",
+     "status": "verified-current",
+     "applies": "2026-27"
+    },
+    {
+     "claim": "Where postings live",
+     "evidence": "they may find positions posted on the student employment site (JobX)",
+     "url": "https://undergraduateresearch.duke.edu/resources-work-study",
+     "status": "verified-current",
+     "applies": "2026-27"
+    },
+    {
+     "claim": "Early start",
+     "evidence": "You may begin as early as the summer before you arrive on campus.",
+     "url": "https://financialaid.duke.edu/types-aid/work-study/",
+     "status": "verified-current",
+     "applies": "current"
+    }
+   ],
+   "gaps": "Requires FAFSA; international students need need-based aid eligibility for Duke Work-Study."
+  },
+  {
+   "id": "prime-cancer",
+   "title": "Duke PRIME-Cancer Research Program",
+   "kind": "summer-program",
+   "summary": "An NCI-funded, eight-week mentored cancer research summer at Duke for rising juniors and seniors (any accredited U.S. university), followed by a year of virtual programming; scholars rank faculty mentors and get housing, a stipend, and travel. Requires a 3.3 GPA and U.S. citizenship or permanent residency; about three months of prior research is preferred.",
+   "eligibleYears": [
+    "sophomore",
+    "junior"
+   ],
+   "earliest": "Summer 2029 (apply by Feb 1, 2029)",
+   "deadline": "February 1, 2027 at 11:59 pm (Summer 2027 cycle)",
+   "amount": "Stipend, on-campus housing, travel (stipend amount not published on pages read)",
+   "time": "Eight weeks full-time plus year-long virtual programming",
+   "selection": "Competitive; two recommendation letters; national applicant pool",
+   "fallback": "Snyderman Scholars, Amgen Scholars, T-SUMR in a Duke Cancer Institute lab",
+   "facts": [
+    {
+     "claim": "Eligibility",
+     "evidence": "rising junior or rising senior undergraduates (anticipated graduation dates in 2028 or 2029)",
+     "url": "https://undergraduateresearch.duke.edu/application-instructions",
+     "status": "verified-current",
+     "applies": "Summer 2027"
+    },
+    {
+     "claim": "Deadline",
+     "evidence": "The deadline for receipt of COMPLETE application materials is February 1, 2027 at 11:59 pm.",
+     "url": "https://undergraduateresearch.duke.edu/application-instructions",
+     "status": "verified-current",
+     "applies": "Summer 2027"
+    },
+    {
+     "claim": "Benefits listed",
+     "evidence": "Duke PRIME-Cancer Research Program | H, $$, T",
+     "url": "https://medschool.duke.edu/research/summer-undergraduate-research-opportunities",
+     "status": "verified-current",
+     "applies": "current list"
+    }
+   ],
+   "gaps": "Stipend dollar amount not captured."
+  },
+  {
+   "id": "duke-sure-cardiovascular",
+   "title": "Duke SURE (Supporting Undergraduate Research Experiences) - cardiovascular research",
+   "kind": "summer-program",
+   "summary": "A 10-week cardiovascular research summer (Center for Precision Health, Sarnoff Foundation, American Heart Association) for students entering sophomore, junior, or senior year who are exploring health careers. Pays $6,000 plus funding for a scientific meeting, and housing/travel for non-local students; up to five students. If you already work in a Duke lab, one letter must come from that PI.",
+   "eligibleYears": [
+    "first-year",
+    "sophomore",
+    "junior"
+   ],
+   "earliest": "Summer 2028 (apply Dec 2027-Jan 2028)",
+   "deadline": "Dec 1, 2026-Jan 15, 2027 (Summer 2027 cycle)",
+   "amount": "$6,000 stipend plus conference funding; housing/travel for non-local students",
+   "time": "10 weeks, May 17-July 23 (2027)",
+   "selection": "Up to five students; virtual interview possible",
+   "fallback": "STAR (DCRI), TRI-PATH, cardiology lab work-study position",
+   "facts": [
+    {
+     "claim": "Eligibility",
+     "evidence": "designed for college students entering their sophomore, junior, or senior year who are exploring careers in a healthcare-related field",
+     "url": "https://ctsi.duke.edu/centers-pillars/center-precision-health/duke-supporting-undergraduate-research-experiences-sure",
+     "status": "verified-current",
+     "applies": "Summer 2027"
+    },
+    {
+     "claim": "Stipend",
+     "evidence": "Students will receive a $6,000 stipend plus additional funding to attend a professional scientific meeting.",
+     "url": "https://ctsi.duke.edu/centers-pillars/center-precision-health/duke-supporting-undergraduate-research-experiences-sure",
+     "status": "verified-current",
+     "applies": "Summer 2027"
+    },
+    {
+     "claim": "Window and size",
+     "evidence": "The 2027 Duke SURE Program will be held May 17 - July 23 and will support up to five students.",
+     "url": "https://ctsi.duke.edu/centers-pillars/center-precision-health/duke-supporting-undergraduate-research-experiences-sure",
+     "status": "verified-current",
+     "applies": "Summer 2027"
+    }
+   ],
+   "gaps": "Open nationally, not Duke-only; very small cohort."
+  },
+  {
+   "id": "snyderman-scholars",
+   "title": "Snyderman Scholars in Applied Genomics & Precision Medicine",
+   "kind": "summer-program",
+   "summary": "A $5,000 summer stipend plus optional campus housing for Duke students already working in a Duke lab on an applied genomics or precision-medicine project (many past projects are cancer biology). You must bring your own mentor and project; it funds continuing work, not a new placement.",
+   "eligibleYears": [
+    "first-year",
+    "sophomore",
+    "junior"
+   ],
+   "earliest": "Summer 2029 (as a rising junior; possibly Summer 2028 if 'second year' is read as rising sophomore)",
+   "deadline": "February 15 (2026 cycle)",
+   "amount": "$5,000 stipend plus housing if requested",
+   "time": "Summer, mid-May to late July",
+   "selection": "Based on project focus and faculty letter",
+   "fallback": "T-SUMR, PRIME-Cancer, URS summer assistantship",
+   "facts": [
+    {
+     "claim": "Eligibility",
+     "evidence": "open to undergraduate Duke students in their second, third or fourth year currently working in a Duke lab",
+     "url": "https://medicine.duke.edu/divisions/general-internal-medicine/education-and-training/snyderman-scholars-applied-genomics",
+     "status": "historical",
+     "applies": "Summer 2026"
+    },
+    {
+     "claim": "Stipend",
+     "evidence": "Students will receive campus housing (if requested) and a $5,000 stipend.",
+     "url": "https://medicine.duke.edu/divisions/general-internal-medicine/education-and-training/snyderman-scholars-applied-genomics",
+     "status": "historical",
+     "applies": "Summer 2026"
+    },
+    {
+     "claim": "Deadline",
+     "evidence": "APPLICATIONS DUE FEBRUARY 15, 2026",
+     "url": "https://medicine.duke.edu/divisions/general-internal-medicine/education-and-training/snyderman-scholars-applied-genomics",
+     "status": "historical",
+     "applies": "Summer 2026"
+    }
+   ],
+   "gaps": ""
+  },
+  {
+   "id": "dcri-star",
+   "title": "STAR (Summer Training in Academic Research), Duke Clinical Research Institute",
+   "kind": "summer-program",
+   "summary": "A clinical-research summer in which undergraduates join medical-student teams on a pharmacology/neonatal outcomes question, aiming for every participant to qualify for co-authorship on a peer-reviewed manuscript; participants 18+ shadow physicians on rounds. Undergraduates get a $5,000 stipend; no class-year or GPA minimum is listed.",
+   "eligibleYears": [
+    "first-year",
+    "sophomore",
+    "junior",
+    "senior"
+   ],
+   "earliest": "Summer 2028",
+   "deadline": "January 6, 2027 (Summer 2027 cycle)",
+   "amount": "$5,000 stipend (undergraduates)",
+   "time": "June 21-July 23, 2027, full-time",
+   "selection": "Competitive (numbers not published)",
+   "fallback": "Duke SURE, TRI-PATH, clinical volunteering paired with ReMed",
+   "facts": [
+    {
+     "claim": "Publication goal",
+     "evidence": "The goal of the program is to have every participant qualify for co-authorship on a peer-reviewed manuscript related to the team’s project.",
+     "url": "https://experiences.duke.edu/opportunities/star-program/",
+     "status": "verified-current",
+     "applies": "Summer 2027"
+    },
+    {
+     "claim": "Stipend",
+     "evidence": "Stipend $5,000. Undergrads will be placed in a group with medical students.",
+     "url": "https://experiences.duke.edu/opportunities/star-program/",
+     "status": "verified-current",
+     "applies": "Summer 2027"
+    },
+    {
+     "claim": "Deadline",
+     "evidence": "DeadlineJanuary 6, 2027",
+     "url": "https://experiences.duke.edu/opportunities/star-program/",
+     "status": "verified-current",
+     "applies": "Summer 2027"
+    },
+    {
+     "claim": "Shadowing",
+     "evidence": "Participants who are 18 years and older will also experience clinical medicine firsthand by shadowing a physician on hospital rounds.",
+     "url": "https://dcri.org/education/dukes-star-program",
+     "status": "verified-current",
+     "applies": "current"
+    }
+   ],
+   "gaps": "School of Medicine list says U.S. citizens; listing says year in school 'None'."
+  },
+  {
+   "id": "amgen-scholars-duke",
+   "title": "Amgen Scholars Program at Duke",
+   "kind": "summer-program",
+   "summary": "A 10-week biotechnology/drug-discovery research summer aimed at PhD-bound students, open to rising juniors and seniors who are U.S. citizens or permanent residents in biology, BME, biophysics, chemistry, or neuroscience, with a 3.0 GPA. Housing and stipend provided.",
+   "eligibleYears": [
+    "sophomore",
+    "junior"
+   ],
+   "earliest": "Summer 2029",
+   "deadline": "Opens Nov 1, closes Feb 1 (Summer 2027 cycle)",
+   "amount": "Stipend plus housing (amount not stated on pages read)",
+   "time": "Mid-May to end of July, full-time",
+   "selection": "Competitive, national",
+   "fallback": "PRIME-Cancer, T-SUMR",
+   "facts": [
+    {
+     "claim": "Eligibility",
+     "evidence": "Rising 3rd and 4th year undergraduates who are US citizens or permanent residents are eligible.",
+     "url": "https://experiences.duke.edu/opportunities/amgen/",
+     "status": "verified-current",
+     "applies": "Summer 2027"
+    },
+    {
+     "claim": "Deadline",
+     "evidence": "DeadlineOpens November 1/Closes February 1",
+     "url": "https://experiences.duke.edu/opportunities/amgen/",
+     "status": "verified-current",
+     "applies": "Summer 2027"
+    }
+   ],
+   "gaps": "Stipend amount not captured."
+  },
+  {
+   "id": "summer-neuroscience-program",
+   "title": "Summer Neuroscience Program (SNP)",
+   "kind": "summer-program",
+   "summary": "An 8-week full-time summer research stipend for Duke undergraduates in neuroscience labs: $5,000 full-time or $2,500 part-time, plus $1,000 to the mentor. Mainly for rising juniors and seniors heading to a thesis, but earlier students are considered if space allows; you must find your own mentor and write the proposal with them.",
+   "eligibleYears": [
+    "sophomore",
+    "junior"
+   ],
+   "earliest": "Summer 2029 (Summer 2028 if space allows)",
+   "deadline": "Feb 8, 2027 at 6 pm (Summer 2027 cycle); request application from program coordinator from Dec 11",
+   "amount": "$5,000 full-time; $2,500 part-time",
+   "time": "June 7-July 30, 2027 (pending funding)",
+   "selection": "Proposal-based; mentor required",
+   "fallback": "T-SUMR, URS assistantship",
+   "facts": [
+    {
+     "claim": "Stipend",
+     "evidence": "Full-time (40 hrs per week) participants receive a $5,000 stipend, and mentors receive $1,000 towards their discretionary fund.",
+     "url": "https://psychandneuro.duke.edu/undergraduate/neuroscience/current-students/summer-neuroscience-program",
+     "status": "verified-current",
+     "applies": "Summer 2027"
+    },
+    {
+     "claim": "Deadline",
+     "evidence": "Monday, February 8th, 2027 at 6pm we'll stop accepting applications",
+     "url": "https://psychandneuro.duke.edu/undergraduate/neuroscience/current-students/summer-neuroscience-program",
+     "status": "verified-current",
+     "applies": "Summer 2027"
+    }
+   ],
+   "gaps": ""
+  },
+  {
+   "id": "chem-surf",
+   "title": "Chemistry Summer Undergraduate Research Fellowship (Chem-SURF)",
+   "kind": "summer-program",
+   "summary": "A department fellowship that pays Duke students entering chemistry research for the first time to stay on campus for summer research; listed for rising juniors.",
+   "eligibleYears": [
+    "sophomore"
+   ],
+   "earliest": "Summer 2029",
+   "deadline": "Not captured",
+   "amount": "Financial support (amount not captured)",
+   "time": "Full-time, starting June 1",
+   "selection": "Department review",
+   "fallback": "TRI-PATH, T-SUMR",
+   "facts": [
+    {
+     "claim": "Purpose",
+     "evidence": "designed to support Duke undergraduate students who are entering chemistry research for the first time",
+     "url": "https://experiences.duke.edu/opportunities/chemistry-summer-undergraduate-research-fellowship-chem-surf/",
+     "status": "verified-current",
+     "applies": "current listing"
+    }
+   ],
+   "gaps": "Amount and deadline not captured; see sites.duke.edu/chemsurf."
+  },
+  {
+   "id": "geo-study-away-funding",
+   "title": "Global Education study-away funding (summer scholarships, aid, Gilman, Boren)",
+   "kind": "grant",
+   "summary": "Duke and federal financial aid apply to approved study-away programs (about 40% of students who study abroad receive aid). GEO also runs summer-only scholarships for Duke-administered programs: Babcock (automatic for aid recipients, replaces summer loans), Mac Anderson for foreign-language programs (Feb 1 deadline), and a general Study Away Scholarship. External options include Gilman (Pell recipients) and Boren (critical languages).",
+   "eligibleYears": [
+    "first-year",
+    "sophomore",
+    "junior"
+   ],
+   "earliest": "Summer 2028 (Duke-In summer program)",
+   "deadline": "Mac Anderson and general GEO scholarship form: Feb 1, 11:59 pm",
+   "amount": "Varies; Babcock replaces need-based summer loans; external awards such as $2,500 (AATJ, Japan) or $5,000 (Duke Phillips Ambassadors)",
+   "time": "Summer or semester abroad",
+   "selection": "Some automatic, some competitive; one GEO summer scholarship per summer",
+   "fallback": "DukeEngage international programs (fully funded), Laidlaw (one summer abroad)",
+   "facts": [
+    {
+     "claim": "Aid portability",
+     "evidence": "About 40% of students who study abroad each year are on financial aid.",
+     "url": "https://globaled.duke.edu/finances/financial-aid/",
+     "status": "verified-current",
+     "applies": "current"
+    },
+    {
+     "claim": "Babcock",
+     "evidence": "In most cases, the Babcock Scholarship will replace the need-based loan portion of the summer financial aid package",
+     "url": "https://globaled.duke.edu/finances/scholarships/",
+     "status": "verified-current",
+     "applies": "current"
+    },
+    {
+     "claim": "Deadline",
+     "evidence": "Deadline: February 1 by 11:59 p.m. EST.",
+     "url": "https://globaled.duke.edu/finances/scholarships/",
+     "status": "verified-current",
+     "applies": "current"
+    },
+    {
+     "claim": "One per summer",
+     "evidence": "Students may only receive one of these scholarships per summer",
+     "url": "https://globaled.duke.edu/finances/scholarships/",
+     "status": "verified-current",
+     "applies": "current"
+    }
+   ],
+   "gaps": ""
+  }
+ ]
+}

@@ -79,6 +79,10 @@ export const sources = {
     "https://undergrad.duke.edu/intellectual-community/student-faculty-engagement-office/muser/",
 
   bass: "https://bassconnections.duke.edu/get-involved/students/student-faq/",
+  embark:
+    "https://nicholas.duke.edu/marinelab/duke-embark-frequently-asked-questions",
+  embarkcourses: "https://nicholas.duke.edu/marinelab/duke-embark-courses",
+  immun: "https://students.duke.edu/wellness/studenthealth/immunizations/",
 };
 export const review = { checked: "2026-12-16", next: "2027-01-01" };
 export type Entry = [
@@ -90,6 +94,38 @@ export type Entry = [
   source?: keyof typeof sources,
 ];
 export const entries: Entry[] = [
+  [
+    "embark",
+    0,
+    "Jan 22, 2027",
+    "Embark preference deadline for Early Decision admits",
+    "Duke Embark is new for the Class of 2031: fall semester living and studying at the Duke Marine Lab in Beaufort, spring on East Campus. It is open to Trinity students in any field, not Pratt. Duke's FAQ says expressing preference is a commitment to participate if selected, so this is binding in a way the FOCUS and Constellations forms are not. Fall courses include two required Embark courses, with options such as CHEM 101DLA and BIOLOGY 201LA. Students not selected join FOCUS or a Constellation. Before deciding, weigh what you give up: an East Campus fall with the dorm and orientation group you will live beside, and easy access to Durham clubs, auditions and labs during the first semester.",
+    "embark",
+  ],
+  [
+    "orientq",
+    0,
+    "May 31, 2027",
+    "Orientation questionnaire due",
+    "Duke emails a personal link in mid-May. Your answers match you to one Experiential Orientation project; acknowledgments come in early July. Overnight projects such as WILD (four nights) and Waves (five nights) are phone-free and cost nothing extra. Compare the 21 projects and the student accounts before you answer.",
+    "week",
+  ],
+  [
+    "scores",
+    0,
+    "Jun 14, 2027",
+    "Official scores and the final school report",
+    "The Class of 2031 admit page asks for official test scores by June 14 and the Final School Report by July 6 or at graduation. If you took college courses during high school, request those transcripts now too: Trinity counts at most two pre-matriculation credits toward graduation, none toward curriculum codes, and only for courses not used toward your high school diploma.",
+    "admit",
+  ],
+  [
+    "immun",
+    0,
+    "Jun 15, 2027",
+    "Immunization forms (date to confirm)",
+    "Student Health lists 'Fall Admission: June 15' without a year, so confirm it in the Blue Book. A clinic, not a family member, must complete the immunization form; there is also a TB screening and a health history questionnaire. Fall students who are not compliant by September 22 may be withdrawn from classes.",
+    "immun",
+  ],
   [
     "portal",
     0,

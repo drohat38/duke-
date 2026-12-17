@@ -22,7 +22,11 @@ export default function Reader() {
       <main>
         <p>
           Open in a browser with JavaScript enabled for search, bookmarks and
-          story choices.
+          story choices. The interactive edition also holds the full 2026–27
+          course catalog with prerequisite maps and recent timetables, a
+          four-year course planner, every DukeGroups listing, undergraduate
+          honors theses with their advisors, and sourced notes on funding,
+          clinical work, the arts and pre-arrival deadlines.
         </p>
         <div className="contents">
           {chapters.map(([name], i) => (

@@ -1,0 +1,1197 @@
+{
+ "topic": "arrival",
+ "checked": "2026-12-17",
+ "items": [
+  {
+   "id": "duke-embark-overview",
+   "title": "Duke Embark: first fall at the Duke Marine Lab in Beaufort, spring in Durham",
+   "kind": "program",
+   "summary": "Duke Embark is a new First-Year Experience that starts with the Class of 2031 (fall 2027). It is a third option besides FOCUS and Constellations. Students spend the fall semester living and studying at the Duke University Marine Lab in Beaufort, NC, and move to East Campus in Durham for spring. It is open to Trinity students of any academic interest, not only marine or environmental science, but it is not open to Pratt engineering students. Duke pays need-based aid the same way as on the main campus, and tuition is the same.",
+   "facts": [
+    {
+     "claim": "Embark starts in fall 2027 and is for a small cohort of Trinity students.",
+     "evidence": "Beginning in Fall 2027, Duke Embark offers a small cohort of Trinity students the opportunity to begin their Duke experience",
+     "url": "https://admissions.duke.edu/your-first-year/",
+     "status": "verified-current",
+     "applies": "Class of 2031"
+    },
+    {
+     "claim": "Embark is a year-long residential FYE that begins at the Marine Lab.",
+     "evidence": "Duke Embark is a year-long, residential first-year experience that begins at the Duke University Marine Lab in Beaufort",
+     "url": "https://trinity.duke.edu/embark",
+     "status": "verified-current",
+     "applies": "Class of 2031"
+    },
+    {
+     "claim": "It is open to students across the arts and sciences, not only marine/environmental fields.",
+     "evidence": "Duke Embark is open to students across the arts and sciences—not only those interested in marine or environmental fields.",
+     "url": "https://trinity.duke.edu/embark",
+     "status": "verified-current",
+     "applies": "Class of 2031"
+    },
+    {
+     "claim": "Engineering (Pratt) students cannot do Embark.",
+     "evidence": "Embark is not currently available to engineering students.",
+     "url": "https://nicholas.duke.edu/marinelab/duke-embark-frequently-asked-questions",
+     "status": "verified-current",
+     "applies": "Class of 2031"
+    },
+    {
+     "claim": "Tuition is the same as in Durham.",
+     "evidence": "Embark students will pay the same tuition as students studying in Durham.",
+     "url": "https://nicholas.duke.edu/marinelab/duke-embark-frequently-asked-questions",
+     "status": "verified-current",
+     "applies": "Class of 2031"
+    },
+    {
+     "claim": "Need-based aid transfers, with no separate application.",
+     "evidence": "Your Duke need-based financial aid travels with you to the Marine Lab",
+     "url": "https://nicholas.duke.edu/marinelab/duke-embark-frequently-asked-questions",
+     "status": "verified-current",
+     "applies": "Class of 2031"
+    },
+    {
+     "claim": "Students who are not selected do FOCUS or a Constellation instead.",
+     "evidence": "Students who are not selected will participate in either a FOCUS or Constellation First-Year Experience.",
+     "url": "https://nicholas.duke.edu/marinelab/duke-embark-frequently-asked-questions",
+     "status": "verified-current",
+     "applies": "Class of 2031"
+    }
+   ],
+   "who": "Admitted Trinity College students entering fall 2027 (ED or RD). Not Pratt.",
+   "consequence": "Choosing Embark replaces FOCUS or a Constellation as your First-Year Experience and means your first fall is about 3 hours from Durham. You still get the East Campus spring semester and a West Campus quad link.",
+   "gaps": "Cohort size is not published (the Marine Lab hosts about 75 students in a typical semester, but that is not the Embark cap). The selection method when demand exceeds space (lottery, rolling, or review) is not published. Interaction with varsity athletics is not addressed.",
+   "date": null,
+   "dateKind": null
+  },
+  {
+   "id": "duke-embark-ed-preference-deadline",
+   "title": "Embark preference deadline for Early Decision admits: January 22, 2027 (binding if selected)",
+   "kind": "deadline",
+   "summary": "Early Decision admits who want Embark must express a preference by January 22, 2027. Doing so is a commitment: if you are selected, you are expected to take part. Embark selection happens before the other First-Year Experience programs, so the decision comes before FOCUS or Constellation placement. If you are unsure, email duml-embark@duke.edu before the deadline. Do not submit a preference to keep options open.",
+   "facts": [
+    {
+     "claim": "ED admits must express Embark preference by Jan 22, 2027.",
+     "evidence": "Deadlines to express preference for Duke Embark are January 22, 2027, for students admitted at Early Decision",
+     "url": "https://nicholas.duke.edu/marinelab/duke-embark-frequently-asked-questions",
+     "status": "verified-current",
+     "applies": "Class of 2031 (ED admits)"
+    },
+    {
+     "claim": "Expressing preference commits you to participate if selected.",
+     "evidence": "Expressing preference is a commitment to participate in Embark if selected.",
+     "url": "https://nicholas.duke.edu/marinelab/duke-embark-frequently-asked-questions",
+     "status": "verified-current",
+     "applies": "Class of 2031"
+    },
+    {
+     "claim": "Embark applications and acceptances come before other FYE programs because space is limited.",
+     "evidence": "applications and acceptances will occur in advance of other First-Year Experience programs",
+     "url": "https://nicholas.duke.edu/marinelab/academics/duke-embark-coastal-start-your-duke-education",
+     "status": "verified-current",
+     "applies": "Class of 2031"
+    },
+    {
+     "claim": "Trinity's FYE comparison says there is no separate application; preference is expressed at enrollment.",
+     "evidence": "No application; students express preference when enrolling at Duke, at early and regular decision.",
+     "url": "https://trinity.duke.edu/exploring-constellations-focus-and-duke-embark",
+     "status": "verified-current",
+     "applies": "Class of 2031"
+    }
+   ],
+   "date": "2027-01-22",
+   "dateKind": "deadline",
+   "who": "Class of 2031 Trinity students admitted Early Decision.",
+   "consequence": "If you miss it, you lose the ED-round chance at Embark. Whether ED admits can still use the RD-round window is not stated. If you express preference and are selected, you are committed to the Marine Lab fall.",
+   "gaps": "The page does not say how to express preference (presumably the admitted-student portal), when selections are announced, or whether a selected student can withdraw."
+  },
+  {
+   "id": "duke-embark-rd-preference-deadline",
+   "title": "Embark preference deadline for Regular Decision admits: May 7, 2027",
+   "kind": "deadline",
+   "summary": "Regular Decision admits have until May 7, 2027 to express an Embark preference. Duke's announcement says students can choose Embark 'while spaces are available', so space may be gone by the RD round. This date does not apply to Early Decision admits, whose deadline is January 22, 2027.",
+   "facts": [
+    {
+     "claim": "RD admits' Embark deadline is May 7, 2027.",
+     "evidence": "May 7, 2027, for students admitted at Regular Decision.",
+     "url": "https://nicholas.duke.edu/marinelab/duke-embark-frequently-asked-questions",
+     "status": "verified-current",
+     "applies": "Class of 2031 (RD admits)"
+    },
+    {
+     "claim": "Admits can apply at ED or RD while spaces remain.",
+     "evidence": "Students will be able to apply to Duke Embark after they are admitted to Duke.",
+     "url": "https://today.duke.edu/2026/08/marine-lab-host-new-first-year-experience",
+     "status": "verified-current",
+     "applies": "Class of 2031"
+    }
+   ],
+   "date": "2027-05-07",
+   "dateKind": "deadline",
+   "who": "Class of 2031 Trinity students admitted Regular Decision.",
+   "consequence": "Missing it means you will be placed through FOCUS or a Constellation.",
+   "gaps": "How many seats remain for RD is not published."
+  },
+  {
+   "id": "duke-embark-courses-housing-logistics",
+   "title": "Embark courses, housing, cars and travel courses for fall 2027",
+   "kind": "program",
+   "summary": "In the fall, Embark students take two required Embark courses (MARSCI 101EMA and MARSCI 102EMA) and choose from options including CHEM 101DLA, BIOLOGY 201LA, and Marine Science and Ethics courses. In spring they take Writing 120 in Durham. Pre-health students can therefore start general chemistry or molecular biology at Beaufort. Students live in double rooms at the Marine Lab, may bring a car there (parking is free), and move to East Campus in spring, where first-years may not have cars. Optional half-credit fall-break travel courses cost an extra program fee.",
+   "facts": [
+    {
+     "claim": "Required fall Embark course: MARSCI 101EMA.",
+     "evidence": "Knowing, Representing, and Imagining Peopled Oceans",
+     "url": "https://nicholas.duke.edu/marinelab/duke-embark-courses",
+     "status": "verified-current",
+     "applies": "Fall 2027"
+    },
+    {
+     "claim": "Required fall Embark course: MARSCI 102EMA.",
+     "evidence": "Oceans of Evidence: Discovery Through Natural Science",
+     "url": "https://nicholas.duke.edu/marinelab/duke-embark-courses",
+     "status": "verified-current",
+     "applies": "Fall 2027"
+    },
+    {
+     "claim": "Optional fall courses include CHEM 101DLA, BIOLOGY 201LA and others carrying NW/SB codes.",
+     "evidence": "Core Concepts in Chemistry",
+     "url": "https://nicholas.duke.edu/marinelab/duke-embark-courses",
+     "status": "verified-current",
+     "applies": "Fall 2027"
+    },
+    {
+     "claim": "Two core courses in the fall plus Writing 120 on main campus in spring.",
+     "evidence": "will take two core courses in the fall at the Marine Lab",
+     "url": "https://nicholas.duke.edu/marinelab/academics/duke-embark-coastal-start-your-duke-education",
+     "status": "verified-current",
+     "applies": "Class of 2031"
+    },
+    {
+     "claim": "Fall housing is in double rooms in one of five Marine Lab residence halls.",
+     "evidence": "you will live in a double-occupancy room in one of five residence halls",
+     "url": "https://nicholas.duke.edu/marinelab/duke-embark-frequently-asked-questions",
+     "status": "verified-current",
+     "applies": "Class of 2031"
+    },
+    {
+     "claim": "Spring housing is on East Campus.",
+     "evidence": "In the spring, you will move to Duke's East Campus in Durham.",
+     "url": "https://nicholas.duke.edu/marinelab/duke-embark-frequently-asked-questions",
+     "status": "verified-current",
+     "applies": "Class of 2031"
+    },
+    {
+     "claim": "Cars are allowed at the Marine Lab but not in Durham for first-years.",
+     "evidence": "You may bring a car to the Marine Lab and parking on campus is free.",
+     "url": "https://nicholas.duke.edu/marinelab/duke-embark-frequently-asked-questions",
+     "status": "verified-current",
+     "applies": "Class of 2031"
+    },
+    {
+     "claim": "Embark students are linked to a West Campus quad.",
+     "evidence": "connected to a West Campus quad",
+     "url": "https://nicholas.duke.edu/marinelab/academics/duke-embark-coastal-start-your-duke-education",
+     "status": "verified-current",
+     "applies": "Class of 2031"
+    }
+   ],
+   "who": "Embark participants.",
+   "consequence": "This determines whether your first fall includes general chemistry or biology, which affects pre-med sequencing.",
+   "gaps": "The A&S codes for MARSCI 101EMA and 102EMA are listed as TBA. The number of electives a student must take is not stated, and the travel-course fee is not published.",
+   "date": null,
+   "dateKind": null
+  },
+  {
+   "id": "duke-embark-move-in",
+   "title": "Embark students move into the Marine Lab on Friday, August 13, 2027",
+   "kind": "event",
+   "summary": "Embark students move into the Marine Lab on Friday, August 13, 2027. That is one day before the August 14 main-campus move-in. They join Experiential Orientation groups on Sunday, August 15, and transportation is coordinated.",
+   "facts": [
+    {
+     "claim": "Embark move-in is Aug 13, 2027.",
+     "evidence": "You will move into the Marine Lab on Friday, August 13, 2027.",
+     "url": "https://nicholas.duke.edu/marinelab/duke-embark-frequently-asked-questions",
+     "status": "verified-current",
+     "applies": "Class of 2031 Embark"
+    },
+    {
+     "claim": "Embark students join Experiential Orientation on Aug 15.",
+     "evidence": "On Sunday, August 15, you will join your Experiential Orientation groups.",
+     "url": "https://nicholas.duke.edu/marinelab/duke-embark-frequently-asked-questions",
+     "status": "verified-current",
+     "applies": "Class of 2031 Embark"
+    }
+   ],
+   "date": "2027-08-13",
+   "dateKind": "event",
+   "who": "Embark participants only.",
+   "consequence": "Plan travel to Beaufort, NC, not Durham.",
+   "gaps": "It is not stated whether Embark students can choose overnight projects such as WILD or Waves."
+  },
+  {
+   "id": "first-year-experience-three-paths",
+   "title": "Every Trinity first-year must complete one First-Year Experience: FOCUS, a Constellation, or Embark",
+   "kind": "policy",
+   "summary": "Under the Arts & Sciences Curriculum, every Trinity first-year takes three linked FYE courses, including a themed Writing 120. The three paths are FOCUS (two fall seminars plus Writing 120 in spring, with students living in a shared dorm), a Constellation (one course each semester plus Writing 120, with no shared housing), or Embark (fall at the Marine Lab). FOCUS and Constellations have no essay application. Students rank preferences on the First-Year Experience Preference Form, while Embark preference is expressed separately and earlier. Pratt students may join FOCUS or Constellations but should check their schedule with their Pratt dean.",
+   "facts": [
+    {
+     "claim": "All Trinity students complete an FYE of three courses via a Constellation, FOCUS, or Embark.",
+     "evidence": "All Trinity students will participate in a first-year experience.",
+     "url": "https://trinity.duke.edu/undergraduate/academic-policies/curriculum-students-enrolling-fall-2025",
+     "status": "verified-current",
+     "applies": "Entrants fall 2025 and later"
+    },
+    {
+     "claim": "FOCUS and Constellations use a preference form, not an application.",
+     "evidence": "No application; students express preferences via the First-Year Experience Preference Form.",
+     "url": "https://trinity.duke.edu/exploring-constellations-focus-and-duke-embark",
+     "status": "verified-current",
+     "applies": "Current FYE structure"
+    },
+    {
+     "claim": "FOCUS students share a residence hall; Constellation students do not.",
+     "evidence": "Constellation students do not share a residence hall based on their Constellation.",
+     "url": "https://trinity.duke.edu/exploring-constellations-focus-and-duke-embark",
+     "status": "verified-current",
+     "applies": "Current FYE structure"
+    },
+    {
+     "claim": "All three paths have the same number of FYE classes.",
+     "evidence": "FOCUS, Constellations, and Duke Embark students take the same number of classes as part of their First-Year Experience.",
+     "url": "https://trinity.duke.edu/exploring-constellations-focus-and-duke-embark",
+     "status": "verified-current",
+     "applies": "Current FYE structure"
+    },
+    {
+     "claim": "Pratt students in FOCUS or a Constellation should consult their Academic Dean.",
+     "evidence": "should discuss their fall course schedule with their Academic Dean",
+     "url": "https://pratt.duke.edu/academics/undergrad/first-year/",
+     "status": "historical",
+     "applies": "Class of 2030 page (historical)"
+    }
+   ],
+   "who": "All Trinity first-years (Pratt optional).",
+   "consequence": "This choice shapes your fall schedule, your residence hall (FOCUS), and your first faculty relationships.",
+   "gaps": "The Class of 2031 Preference Form dates are not published. Trinity's comparison page gives inconsistent Constellation course counts (4-13 in one place, 3-10 in another).",
+   "date": null,
+   "dateKind": null
+  },
+  {
+   "id": "focus-2027-preference-timeline",
+   "title": "FOCUS/Constellations preference form: 2027 dates unpublished (2026 form ran April 1 to May 13)",
+   "kind": "deadline",
+   "summary": "The 2027 First-Year Experience Preference Form dates have not been published. For fall 2026 entrants, the form opened April 1, 2026, closed May 13, 2026, and placements came out May 26, 2026. FOCUS uses rolling review, and students rank four clusters with a short essay for each, so submitting early likely matters. Expect the 2027 form around spring 2027, but confirm on focus.duke.edu.",
+   "facts": [
+    {
+     "claim": "2026 form window was April 1 to May 13, 2026.",
+     "evidence": "The form opens on April 1, 2026, and must be submitted by May 13, 2026.",
+     "url": "https://focus.duke.edu/for-students/prospective-students/entryprocess",
+     "status": "historical",
+     "applies": "2026 cycle (historical)"
+    },
+    {
+     "claim": "FOCUS uses rolling review.",
+     "evidence": "uses a rolling review process, and the program makes every effort to accommodate student preferences",
+     "url": "https://focus.duke.edu/for-students/prospective-students/entryprocess",
+     "status": "historical",
+     "applies": "2026 cycle (historical)"
+    },
+    {
+     "claim": "Trinity's exploring page still references the Class of 2030 April 2026 timing.",
+     "evidence": "starting in April 2026",
+     "url": "https://trinity.duke.edu/exploring-constellations-focus-and-duke-embark",
+     "status": "historical",
+     "applies": "Class of 2030 (historical)"
+    }
+   ],
+   "who": "All incoming Trinity first-years not selected for Embark.",
+   "consequence": "Late submission may reduce your chance of getting a top FOCUS cluster, because review is rolling.",
+   "gaps": "The 2027 open and close dates, the placement release date, and whether ED admits get an earlier window are all unpublished.",
+   "date": null,
+   "dateKind": null
+  },
+  {
+   "id": "focus-clusters-2026",
+   "title": "FOCUS clusters: only the 2026 list (16 clusters) is posted; 2027 clusters not announced",
+   "kind": "program",
+   "summary": "focus.duke.edu lists only the '2026 Clusters & Courses' (16 clusters). Health-relevant 2026 clusters included Global Health: Problems and Paradigms; Medicine, Ethics, and Health Policy; Exploration of Genetics and Genomics; and Modeling in Economic and Social Sciences. Cluster offerings change year to year, so do not assume these will run in fall 2027. Each cluster has up to 36 students, seminars are capped at 18, and students in a cluster share a first-year dorm.",
+   "facts": [
+    {
+     "claim": "Site lists 2026 clusters, including 'Global Health: Problems and Paradigms'.",
+     "evidence": "Global Health: Problems and Paradigms",
+     "url": "https://focus.duke.edu",
+     "status": "historical",
+     "applies": "Fall 2026 (historical)"
+    },
+    {
+     "claim": "Up to 36 students per cluster; seminars max 18.",
+     "evidence": "3-5 faculty per cluster for up to 36 students per cluster",
+     "url": "https://focus.duke.edu/focus-glance",
+     "status": "verified-current",
+     "applies": "Program structure"
+    },
+    {
+     "claim": "FOCUS students share a first-year dorm by cluster.",
+     "evidence": "FOCUS students share a first-year dorm based on their cluster.",
+     "url": "https://focus.duke.edu/focus-glance",
+     "status": "verified-current",
+     "applies": "Program structure"
+    },
+    {
+     "claim": "Students choose among 16 clusters.",
+     "evidence": "Students have the choice of 16 clusters from a variety of topics.",
+     "url": "https://focus.duke.edu/focus-quick-facts",
+     "status": "historical",
+     "applies": "2026 listing"
+    }
+   ],
+   "who": "Incoming Trinity first-years (Pratt may participate).",
+   "consequence": "Choosing FOCUS uses 2 of your 4 fall courses and fixes your fall residence hall.",
+   "gaps": "The 2027 cluster list is not announced, and the percentage of the class in FOCUS is not given on official pages.",
+   "date": null,
+   "dateKind": null
+  },
+  {
+   "id": "constellations-2027-28",
+   "title": "Constellations: 2026-27 topics posted; 2027-28 list not yet published",
+   "kind": "program",
+   "summary": "Trinity's Constellations page lists 16 topics for 2026-27 and none for 2027-28. Placement is based on the First-Year Experience Preference Form. Students take one Constellation course in fall, one in spring, and a themed Writing 120 in either semester, plus at least one experiential activity each semester. 2026-27 topics relevant to health included 'How do we understand and advance human health?' and 'How do culture, science, and human expression shape our health?'",
+   "facts": [
+    {
+     "claim": "Selection is via the FYE Preference Form.",
+     "evidence": "Students are selected into Constellations based on the interests they express in the First-Year Experience Preference Form.",
+     "url": "https://trinity.duke.edu/constellations",
+     "status": "verified-current",
+     "applies": "Current"
+    },
+    {
+     "claim": "Constellations are year-long and multidisciplinary.",
+     "evidence": "Constellations are year-long, multidisciplinary first-year experiences designed to build communities among first-year students.",
+     "url": "https://trinity.duke.edu/constellations",
+     "status": "verified-current",
+     "applies": "Current"
+    },
+    {
+     "claim": "Course pattern: fall, spring, and Writing 120.",
+     "evidence": "One course in the fall semester, one in the spring, and the Writing 120 course in either semester.",
+     "url": "https://trinity.duke.edu/exploring-constellations-focus-and-duke-embark",
+     "status": "verified-current",
+     "applies": "Current"
+    }
+   ],
+   "who": "Trinity first-years not in FOCUS or Embark.",
+   "consequence": "Your Constellation fixes one course per semester plus your Writing 120 section.",
+   "gaps": "2027-28 topics and course lists are unpublished, as are preference-form dates. Student reports (Chronicle, Oct 2025) about limited course flexibility could not be read directly.",
+   "date": null,
+   "dateKind": null
+  },
+  {
+   "id": "fye-non-compliance",
+   "title": "Failing or dropping an FYE course triggers Non-compliance, a registration hold and possible dismissal",
+   "kind": "policy",
+   "summary": "FYE courses must be completed in your first two semesters. If you fail to enroll in, withdraw from, or fail an FYE course, you are placed on Non-compliance and administratively enrolled in the missing course the next semester, with a registration hold. You must pass it with C- or better. Failing to clear Non-compliance twice leads to a two-semester academic dismissal, and you cannot graduate without clearing it. Documented medical withdrawals are an exception.",
+   "facts": [
+    {
+     "claim": "Non-compliant students are administratively enrolled the next semester.",
+     "evidence": "Students placed on First-Year Experience Non-compliance will be administratively enrolled in First-Year Experience courses in the subsequent semester.",
+     "url": "https://trinity.duke.edu/undergraduate/academic-policies/first-year-experience-non-compliance",
+     "status": "verified-current",
+     "applies": "Entrants fall 2025 and later"
+    },
+    {
+     "claim": "Withdrawing from an FYE course triggers Non-compliance.",
+     "evidence": "Students who withdraw from a First-Year Experience course will be put on Non-compliance for the following semester.",
+     "url": "https://trinity.duke.edu/undergraduate/academic-policies/first-year-experience-non-compliance",
+     "status": "verified-current",
+     "applies": "Entrants fall 2025 and later"
+    },
+    {
+     "claim": "You cannot graduate without clearing it.",
+     "evidence": "You cannot graduate without clearing First-Year Experience Non-compliance.",
+     "url": "https://trinity.duke.edu/undergraduate/academic-policies/first-year-experience-non-compliance",
+     "status": "verified-current",
+     "applies": "Entrants fall 2025 and later"
+    }
+   ],
+   "who": "All Trinity first-years.",
+   "consequence": "Treat FYE courses as non-droppable. Withdrawing affects registration and can lead to dismissal.",
+   "gaps": "S/U (pass/fail) eligibility for FYE courses is not stated, but a U counts as a failure.",
+   "date": null,
+   "dateKind": null
+  },
+  {
+   "id": "arts-sciences-curriculum-requirements",
+   "title": "Arts & Sciences Curriculum (fall 2025+): what a fall-2027 Trinity student must complete",
+   "kind": "policy",
+   "summary": "Students entering in fall 2025 or later need 34 credits. Requirements are: a First-Year Experience (three courses, including Writing 120), three writing courses with at least one after first year, two to three language courses in set configurations, two courses in each of six Liberal Arts categories (CE, HI, IJ, NW, QC, SB), and a major. In year one, the only fixed requirement is the FYE including Writing 120. Everything else can be spread out, but starting a language early keeps sequences intact. Each course counts for only one code, except optional Century Courses.",
+   "facts": [
+    {
+     "claim": "Applies to students entering fall 2025 or later; 34 credits.",
+     "evidence": "Students must complete 34 credits to graduate.",
+     "url": "https://trinity.duke.edu/undergraduate/academic-policies/curriculum-students-enrolling-fall-2025",
+     "status": "verified-current",
+     "applies": "Entrants fall 2025 and later (includes Class of 2031)"
+    },
+    {
+     "claim": "Three writing courses including W120.",
+     "evidence": "Trinity students must complete three writing courses, including first-year writing (W120).",
+     "url": "https://trinity.duke.edu/undergraduate/academic-policies/curriculum-students-enrolling-fall-2025",
+     "status": "verified-current",
+     "applies": "Entrants fall 2025 and later"
+    },
+    {
+     "claim": "Two codes in each of six categories = 12 codes.",
+     "evidence": "Trinity students must complete two codes in each of six distribution categories for a total of 12 required codes.",
+     "url": "https://trinity.duke.edu/undergraduate/academic-policies/curriculum-students-enrolling-fall-2025",
+     "status": "verified-current",
+     "applies": "Entrants fall 2025 and later"
+    },
+    {
+     "claim": "Category codes include NW: Investigating the Natural World and QC: Quantitative & Computational Reasoning.",
+     "evidence": "NW: Investigating the Natural World",
+     "url": "https://trinity.duke.edu/liberal-arts-categories",
+     "status": "verified-current",
+     "applies": "Entrants fall 2025 and later"
+    },
+    {
+     "claim": "Language options include three courses in one language.",
+     "evidence": "A sequence of courses that includes three classes in the same language (e.g., 101, 102, 203).",
+     "url": "https://trinity.duke.edu/undergraduate/academic-policies/curriculum-students-enrolling-fall-2025",
+     "status": "verified-current",
+     "applies": "Entrants fall 2025 and later"
+    }
+   ],
+   "who": "Trinity students entering fall 2025 or later. Pratt has its own BSE requirements.",
+   "consequence": "Planning codes early helps pre-med students fit requirements around science sequences.",
+   "gaps": "Timing rules for language completion and S/U limits for requirements were not found on these pages.",
+   "date": null,
+   "dateKind": null
+  },
+  {
+   "id": "century-courses",
+   "title": "Century Courses: optional intro courses that can earn two Liberal Arts codes each",
+   "kind": "program",
+   "summary": "Century Courses launched in fall 2026. They are optional, open to all students, and have no prerequisites. Up to two of them count for two Liberal Arts codes each, which can shorten the 12-code requirement. They carry a 'CC' suffix in course numbers.",
+   "facts": [
+    {
+     "claim": "Century Courses are optional.",
+     "evidence": "Century Courses are optional; there is no requirement for students to take a Century Course.",
+     "url": "https://trinity.duke.edu/century-courses",
+     "status": "verified-current",
+     "applies": "Current"
+    },
+    {
+     "claim": "They launched in fall 2026.",
+     "evidence": "Launching in Fall 2026.",
+     "url": "https://trinity.duke.edu/century-courses",
+     "status": "verified-current",
+     "applies": "From fall 2026"
+    },
+    {
+     "claim": "Up to two Century Courses can earn two codes.",
+     "evidence": "Students receive two codes for up to two Century Courses.",
+     "url": "https://trinity.duke.edu/undergraduate/academic-policies/curriculum-students-enrolling-fall-2025",
+     "status": "verified-current",
+     "applies": "Entrants fall 2025 and later"
+    }
+   ],
+   "who": "All Trinity students.",
+   "consequence": "This is an efficient way to cover distribution codes in years 1 and 2.",
+   "gaps": "The fall 2027 Century Course list is not checked or published here.",
+   "date": null,
+   "dateKind": null
+  },
+  {
+   "id": "ap-ib-pmc-credit-trinity",
+   "title": "AP/IB/college credit: at most 2 credits count toward graduation and none satisfy curriculum codes",
+   "kind": "policy",
+   "summary": "In Trinity, AP, IB, and pre-matriculation college (PMC) credits are recorded and can be used for placement. However, only two count toward the 34 credits needed to graduate, and none satisfy curriculum requirements (codes, writing, or language). College courses count as PMC only if taken in the junior or senior year of high school, not used for high school graduation requirements, and earned with a B- or better. You also need a transcript and a detailed syllabus. For students in residential early-college programs, the 'not used for high school graduation' rule is the key test, so get registrar confirmation before relying on those credits. Duke recommends sending AP/IB scores the summer before arrival.",
+   "facts": [
+    {
+     "claim": "Only two such credits count toward 34.",
+     "evidence": "Only two will count towards the 34 credits required for graduation.",
+     "url": "https://trinity.duke.edu/undergraduate/academic-policies/credit-AP-IPC-PMC",
+     "status": "verified-current",
+     "applies": "Trinity students"
+    },
+    {
+     "claim": "They carry no codes.",
+     "evidence": "AP/IP/PMC credits carry no codes and cannot be used to satisfy Trinity curriculum requirements.",
+     "url": "https://trinity.duke.edu/undergraduate/academic-policies/credit-AP-IPC-PMC",
+     "status": "verified-current",
+     "applies": "Trinity students"
+    },
+    {
+     "claim": "Courses before junior year do not transfer.",
+     "evidence": "Courses taken prior to the commencement of the junior year of high school DO NOT TRANSFER.",
+     "url": "https://trinity.duke.edu/undergraduate/academic-policies/credit-AP-IPC-PMC",
+     "status": "verified-current",
+     "applies": "Trinity students"
+    },
+    {
+     "claim": "AP can't satisfy codes but can be used for placement.",
+     "evidence": "AP credits cannot be used to satisfy any curriculum code requirements but can be used for placement into higher level classes.",
+     "url": "https://advising.duke.edu/trinity-undergraduate-advising/incoming-first-year-students/",
+     "status": "verified-current",
+     "applies": "Trinity first-years"
+    },
+    {
+     "claim": "Official scores must be submitted if enrolling.",
+     "evidence": "Duke recognizes Advanced Placement and International Baccalaureate work and grants limited elective credit.",
+     "url": "https://admissions.duke.edu/resources/",
+     "status": "verified-current",
+     "applies": "Admitted students"
+    }
+   ],
+   "who": "Trinity students. Pratt rules differ for some subjects.",
+   "consequence": "Credit mainly helps with placement, not with skipping requirements. Medical schools may also want Duke-level science courses.",
+   "gaps": "No hard deadline for submitting scores or PMC requests was found. How courses from residential early-college programs are handled was not verified; ask the Registrar with transcripts in hand.",
+   "date": null,
+   "dateKind": null
+  },
+  {
+   "id": "ap-credit-by-subject-and-pratt",
+   "title": "AP credit by subject (Calc BC, Chem, Bio, Stats, English) and Pratt differences",
+   "kind": "policy",
+   "summary": "Selected AP equivalencies: Calculus BC 5 gives MATH 21 and 22, and a 4 gives MATH 21. Chemistry 5 gives CHEM 21, and a 4 gives CHEM 20. Biology 4/5 gives BIOLOGY 20/21. Statistics 5 gives STA 20, but only for Trinity. AP Economics is not accepted. AP English does not exempt anyone from the first-year writing course. Pratt differences: Pratt gives no Statistics credit, and Pratt requires at least one Duke physics course after matriculation.",
+   "facts": [
+    {
+     "claim": "AP Stats credit only for Trinity.",
+     "evidence": "AP credit only applies to students in Trinity College.",
+     "url": "https://trinity.duke.edu/undergraduate/academic-policies/AP-credit-by-department",
+     "status": "verified-current",
+     "applies": "Current table"
+    },
+    {
+     "claim": "No Stats credit for engineers.",
+     "evidence": "No credit is awarded for Engineering students.",
+     "url": "https://trinity.duke.edu/undergraduate/academic-policies/AP-credit-by-department",
+     "status": "verified-current",
+     "applies": "Pratt students"
+    },
+    {
+     "claim": "AP English does not exempt Writing 101.",
+     "evidence": "AP credit in English does not exempt any student from WRITING 101.",
+     "url": "https://trinity.duke.edu/undergraduate/academic-policies/AP-credit-by-department",
+     "status": "verified-current",
+     "applies": "Current table (still references WRITING 101)"
+    }
+   ],
+   "who": "All undergraduates.",
+   "consequence": "This affects which math and chemistry course you start in.",
+   "gaps": "The table still references WRITING 101 and a footnote from 2016. It was not confirmed to be updated for the Writing 120 curriculum.",
+   "date": null,
+   "dateKind": null
+  },
+  {
+   "id": "pratt-first-year-schedule",
+   "title": "Pratt first-year schedule template (published for Class of 2030)",
+   "kind": "policy",
+   "summary": "Pratt's posted first-year template, which is for the Class of 2030, puts EGR 101L (First-Year Design), EGR 105L (Computing), CHEM 101DL, and MATH 111L in the fall. Spring includes a first engineering course, Writing 120, MATH 112L, and PHYSICS 151L. The template assumes no AP credit. Advising is by Pratt academic deans assigned by surname. A Class of 2031 version has not been posted.",
+   "facts": [
+    {
+     "claim": "Template assumes no AP/IPC credit.",
+     "evidence": "assumes no Advanced Placement (AP) or International Placement (IPC) credits",
+     "url": "https://pratt.duke.edu/academics/undergrad/first-year/",
+     "status": "historical",
+     "applies": "Class of 2030 (historical)"
+    }
+   ],
+   "who": "Pratt (engineering) first-years.",
+   "consequence": "Pratt students have less room in year one. Embark is not available to them.",
+   "gaps": "The Class of 2031 version is unpublished.",
+   "date": null,
+   "dateKind": null
+  },
+  {
+   "id": "math-placement",
+   "title": "Math placement: self-placement using guidelines and optional self-assessments (no required exam)",
+   "kind": "policy",
+   "summary": "Duke Math has no required placement exam. Students place themselves using the department's Placement Guidelines, FAQ, and optional Calculus Self-Assessments. A Placement Open House is held during Orientation Week. High-demand intro courses use wait lists. Questions go to the Supervisor of First-Year Instruction through a contact form.",
+   "facts": [
+    {
+     "claim": "Guidelines should let most students self-place.",
+     "evidence": "should help most students to determine their own proper placement",
+     "url": "https://math.duke.edu/undergraduate/course-placement",
+     "status": "verified-current",
+     "applies": "Current page (undated)"
+    },
+    {
+     "claim": "Placement Open House during Orientation Week.",
+     "evidence": "each Fall, usually during Orientation Week",
+     "url": "https://math.duke.edu/undergraduate/course-placement",
+     "status": "verified-current",
+     "applies": "Current page (undated)"
+    }
+   ],
+   "who": "Incoming students taking math.",
+   "consequence": "Wrong placement can mean a hard start or wasted time. Use the self-assessments before summer registration.",
+   "gaps": "The 2027 open house date and the specific AP-to-course mapping were not read on this page.",
+   "date": null,
+   "dateKind": null
+  },
+  {
+   "id": "chemistry-placement",
+   "title": "Chemistry placement depends on AP score and preparation; diagnostic quiz in first week",
+   "kind": "policy",
+   "summary": "An AP Chemistry 5 gives CHEM 21 credit, and Duke recommends CHEM 201DL (organic). A 4 gives CHEM 20, and Duke recommends CHEM 110DL. Students without AP but with over a year of chemistry and a strong math background start in CHEM 101DL. CHEM 101DL is not an option if you hold CHEM 21 credit. A diagnostic quiz is given in the first week of class. For pre-med students, CHEM 101DL or 110DL count as general chemistry with lab, and 201DL counts as organic chemistry with lab.",
+   "facts": [
+    {
+     "claim": "CHEM 101DL is not allowed with CHEM 21 credit.",
+     "evidence": "CHEM 101DL is NOT an option for students having credit for CHEM 21.",
+     "url": "https://chem.duke.edu/undergraduate/placement-guidelines",
+     "status": "verified-current",
+     "applies": "Current page"
+    },
+    {
+     "claim": "Diagnostic quiz timing.",
+     "evidence": "The diagnostic quiz will be given during the first week of class.",
+     "url": "https://chem.duke.edu/undergraduate/placement-guidelines",
+     "status": "verified-current",
+     "applies": "Current page"
+    }
+   ],
+   "who": "Incoming students taking chemistry (common for pre-med).",
+   "consequence": "This sets your pre-med chemistry sequence. Note that taking both 101DL and 210DL forfeits CHEM 20/21 credit.",
+   "gaps": "The page's cautionary note for health-professions students was not shown in full.",
+   "date": null,
+   "dateKind": null
+  },
+  {
+   "id": "language-placement",
+   "title": "Language placement: by AP score or department guidance; no single university-wide summer exam found",
+   "kind": "policy",
+   "summary": "No university-wide online language placement exam for incoming students was found. Spanish asks students to use their AP score as a guide (for example, a 4 suggests SPANISH 203/204, and a 5 suggests 300-level) and may change your registration if you ignore its advice. Asian & Middle Eastern Studies languages use a background questionnaire plus written or oral tests, which must be done by the first day of classes. Check the department for your language before summer registration.",
+   "facts": [
+    {
+     "claim": "Spanish: use AP score as guide.",
+     "evidence": "you should use that score as your guide for selecting a course",
+     "url": "https://romancestudies.duke.edu/undergraduate/languages/spanish",
+     "status": "verified-current",
+     "applies": "Current page"
+    },
+    {
+     "claim": "AMES placement must be done by first day of classes.",
+     "evidence": "must be completed no later than the first day of classes for the semester",
+     "url": "https://asianmideast.duke.edu/undergraduate/language-studies",
+     "status": "verified-current",
+     "applies": "Current page"
+    }
+   ],
+   "who": "Trinity students fulfilling the language requirement.",
+   "consequence": "Placing higher can let you finish the language requirement in fewer courses (two 300-level courses).",
+   "gaps": "French, German, and other departments' 2027 procedures were not checked.",
+   "date": null,
+   "dateKind": null
+  },
+  {
+   "id": "blue-book-class-of-2031",
+   "title": "Class of 2031 Blue Book (summer checklist) not yet released; communication starts in May",
+   "kind": "deadline",
+   "summary": "As of the page update on November 24, 2026, the Class of 2031 Blue Book, which lists every summer deadline, is not yet available. New Students & Families says its communication begins in May and goes only to your Duke email. Set up and check your Duke email.",
+   "facts": [
+    {
+     "claim": "Blue Book not yet available.",
+     "evidence": "CLASS OF 2031 Blue Book is not yet available.",
+     "url": "https://students.duke.edu/info-for/students/incoming-students/summer-engagement/",
+     "status": "verified-current",
+     "applies": "Class of 2031"
+    },
+    {
+     "claim": "Communication begins in May.",
+     "evidence": "Our office's communication will begin in May.",
+     "url": "https://students.duke.edu/info-for/students/incoming-students/summer-engagement/",
+     "status": "verified-current",
+     "applies": "Class of 2031"
+    }
+   ],
+   "date": null,
+   "dateKind": "release",
+   "who": "All Class of 2031 incoming students.",
+   "consequence": "Many summer deadlines will appear only in the Blue Book and Duke email.",
+   "gaps": "Exact release date unpublished."
+  },
+  {
+   "id": "summer-transition-series-2027",
+   "title": "2027 Summer Transition Series webinars (dates TBA); Community Standard webinar is required",
+   "kind": "event",
+   "summary": "The 2027 Summer Transition Series schedule is posted with every date TBA. It includes Trinity Advising, Pratt Advising, Prehealth Advising, Financial Aid 101, and Living at Duke. One webinar is required for all incoming students: Getting to Know the Duke Community Standard & Residence Life Policies, which you must attend live or watch as a recording before arrival.",
+   "facts": [
+    {
+     "claim": "Community Standard webinar is required.",
+     "evidence": "All incoming students are required to either participate live or watch this webinar recording before arriving on campus.",
+     "url": "https://students.duke.edu/info-for/students/incoming-students/summer-engagement/",
+     "status": "verified-current",
+     "applies": "Class of 2031"
+    },
+    {
+     "claim": "Prehealth module exists.",
+     "evidence": "Connect with Prehealth Advisors to get your advising and registration questions answered.",
+     "url": "https://students.duke.edu/info-for/students/incoming-students/summer-engagement/",
+     "status": "verified-current",
+     "applies": "2027 schedule"
+    }
+   ],
+   "who": "All incoming students.",
+   "consequence": "Skipping the required webinar may create a compliance issue before move-in.",
+   "gaps": "All 2027 dates TBA.",
+   "date": null,
+   "dateKind": null
+  },
+  {
+   "id": "duke-common-experience-2027",
+   "title": "Duke Common Experience summer reading: 2027 book announced in spring 2027",
+   "kind": "program",
+   "summary": "Incoming students share a common summer reading. The 2027 selection will be announced in spring 2027. Domestic first-years receive a hard copy by mail in early summer, and international students get an e-book.",
+   "facts": [
+    {
+     "claim": "2027 selection to be announced in spring 2027.",
+     "evidence": "The 2027 DCE selection will be announced in Spring 2027.",
+     "url": "https://students.duke.edu/info-for/students/incoming-students/summer-engagement/",
+     "status": "verified-current",
+     "applies": "Class of 2031"
+    }
+   ],
+   "date": null,
+   "dateKind": "release",
+   "who": "All first-years.",
+   "consequence": "Discussed during orientation.",
+   "gaps": "Title unpublished."
+  },
+  {
+   "id": "experiential-orientation-questionnaire",
+   "title": "Experiential Orientation matching questionnaire: sent mid-May, due May 31, 2027",
+   "kind": "deadline",
+   "summary": "Every first-year is matched to one Experiential Orientation project based on a questionnaire that is sent in mid-May through a unique Duke-email link and is due May 31, 2027. Match acknowledgments go out in early July. Options include Project WILD (4 nights, phone-free), Project Waves (5 nights, phone-free), Research, Discover, Arts, and others. There is no extra cost.",
+   "facts": [
+    {
+     "claim": "Questionnaire sent mid-May.",
+     "evidence": "The Experiential Orientation Matching Questionnaire will be sent out in mid-May!",
+     "url": "https://students.duke.edu/info-for/students/incoming-students/experiential-orientation/first-year-students/",
+     "status": "verified-current",
+     "applies": "Class of 2031"
+    },
+    {
+     "claim": "No additional cost.",
+     "evidence": "There is no additional cost to participate in Experiential Orientation.",
+     "url": "https://students.duke.edu/info-for/students/incoming-students/experiential-orientation/first-year-students/",
+     "status": "verified-current",
+     "applies": "Class of 2031"
+    }
+   ],
+   "date": "2027-05-31",
+   "dateKind": "deadline",
+   "who": "All Class of 2031 first-years (Project Preseason is for varsity athletes in July).",
+   "consequence": "Submitting late likely means you are placed without your preferences counted.",
+   "gaps": "The exact May send date and whether matching is first-come were not stated. The page last updated 2026-12-01 gives the May 31, 2027 due date."
+  },
+  {
+   "id": "move-in-day-2027",
+   "title": "First-year Move-In Day: Saturday, August 14, 2027",
+   "kind": "event",
+   "summary": "First-year Move-In Day is Saturday, August 14, 2027, on East Campus. Time slots for 2027 are not set. In 2026, move-in ran 8:00 a.m. to 3:30 p.m., staggered by residence hall. Embark students instead move into the Marine Lab on August 13.",
+   "facts": [
+    {
+     "claim": "First-year move-in date.",
+     "evidence": "First-Year Move-In Day is Saturday, August 14, 2027.",
+     "url": "https://students.duke.edu/info-for/students/incoming-students/move-in-day/",
+     "status": "verified-current",
+     "applies": "Class of 2031"
+    },
+    {
+     "claim": "The admissions admit page is addressed to the Class of 2031 and also lists Move-In Day (Aug 14, 2027) and Experiential Orientation start (Aug 15, 2027).",
+     "evidence": "Welcome, Duke Class of 2031!",
+     "url": "https://admissions.duke.edu/admit",
+     "status": "verified-current",
+     "applies": "Class of 2031"
+    }
+   ],
+   "date": "2027-08-14",
+   "dateKind": "event",
+   "who": "Class of 2031 first-years (not Embark).",
+   "consequence": "Book travel around this date.",
+   "gaps": "2027 time slots unpublished."
+  },
+  {
+   "id": "orientation-week-2027",
+   "title": "Orientation Week: Sunday, August 15 to Friday, August 20, 2027",
+   "kind": "event",
+   "summary": "Orientation Week for the Class of 2031 runs from Sunday, August 15 to Friday, August 20, 2027. It starts the day after move-in and ends the Friday before classes. Overnight projects (WILD, Waves, Citizen, Lead) take place off campus during part of the week.",
+   "facts": [
+    {
+     "claim": "Orientation Week runs from the day after move-in to the Friday before classes.",
+     "evidence": "Orientation Week begins the day after move-in and concludes the Friday before classes start.",
+     "url": "https://students.duke.edu/info-for/students/incoming-students/experiential-orientation/",
+     "status": "verified-current",
+     "applies": "Recurring structure"
+    },
+    {
+     "claim": "Class of 2031 page addresses the incoming class.",
+     "evidence": "Welcome to Duke, Class of 2031!",
+     "url": "https://students.duke.edu/info-for/students/incoming-students/experiential-orientation/first-year-students/",
+     "status": "verified-current",
+     "applies": "Class of 2031"
+    }
+   ],
+   "date": "2027-08-15",
+   "dateKind": "event",
+   "who": "All first-years.",
+   "consequence": "Classes likely start the following week.",
+   "gaps": "The fall 2027 first day of classes was not verified in this pass. The Aug 15 to 20 dates come from the first-year EO page (fetched summary)."
+  },
+  {
+   "id": "first-year-housing-application-2027",
+   "title": "First-year housing application: 2027 dates unpublished (2026: May 1 to May 31)",
+   "kind": "deadline",
+   "summary": "The Class of 2031 housing application dates are not yet published. The current housing calendar covers the Class of 2030. For 2026, the application opened May 1 and closed May 31, and assignments were released June 10. Roommates are matched from the application's lifestyle questions (study habits, sleep schedule, noise). The pages do not say incoming first-years can request a specific roommate. Duke requires three years (six semesters) on campus.",
+   "facts": [
+    {
+     "claim": "2026 application opened May 1, 2026.",
+     "evidence": "First-Year Housing Application opens May 1, 2026",
+     "url": "https://students.duke.edu/living/housing/first-year-housing/fy-housing-application/",
+     "status": "historical",
+     "applies": "Class of 2030 (historical)"
+    },
+    {
+     "claim": "2026 deadline May 31, 2026.",
+     "evidence": "The deadline for completing your application is Sunday, May 31, 2026.",
+     "url": "https://students.duke.edu/living/housing/first-year-housing/fy-housing-application/",
+     "status": "historical",
+     "applies": "Class of 2030 (historical)"
+    },
+    {
+     "claim": "Roommates matched from application info.",
+     "evidence": "Incoming first‑year students are matched with roommates using information provided on the first‑year housing application.",
+     "url": "https://students.duke.edu/living/housing/first-year-housing/roommates/",
+     "status": "verified-current",
+     "applies": "Current policy"
+    },
+    {
+     "claim": "Three-year residency requirement.",
+     "evidence": "Duke undergraduates are required to live on campus for three years (six semesters).",
+     "url": "https://students.duke.edu/living/housing/first-year-housing/fy-housing-application/",
+     "status": "verified-current",
+     "applies": "Current policy"
+    },
+    {
+     "claim": "2026 assignments released June 10.",
+     "evidence": "Class of 2030 housing assignments available via housing portal.",
+     "url": "https://students.duke.edu/living/housing/annual-housing-calendar/",
+     "status": "historical",
+     "applies": "Class of 2030 (historical)"
+    }
+   ],
+   "who": "All incoming first-years.",
+   "consequence": "Honest lifestyle answers drive roommate matching. Missing the deadline likely means a late assignment.",
+   "gaps": "2027 dates unpublished. Requests for medical or disability housing accommodations have separate processes whose deadlines were not checked.",
+   "date": null,
+   "dateKind": null
+  },
+  {
+   "id": "quadex-east-west-link",
+   "title": "QuadEx: your East Campus hall links you to a West Campus quad for sophomore year",
+   "kind": "policy",
+   "summary": "Every first-year lives on East Campus in a residence hall that is permanently linked to one of seven West Campus quads. First-years are non-resident members of that quad and must live in it as sophomores, with a roommate from the same connection. You are assigned your quad before your first day. Embark students get spring East Campus housing and a quad link.",
+   "facts": [
+    {
+     "claim": "East houses permanently connected to West quads.",
+     "evidence": "East Campus Houses will be permanently connected to associated West Campus Quads.",
+     "url": "https://students.duke.edu/living/housing/quadex/",
+     "status": "verified-current",
+     "applies": "Current model"
+    },
+    {
+     "claim": "Sophomores must live in their quad.",
+     "evidence": "Sophomores will be required to live on-campus in their assigned Quad.",
+     "url": "https://students.duke.edu/living/housing/quadex/",
+     "status": "verified-current",
+     "applies": "Current model"
+    },
+    {
+     "claim": "Seven West Campus quads.",
+     "evidence": "seven West Campus Quads",
+     "url": "https://students.duke.edu/living/housing/quadex/",
+     "status": "verified-current",
+     "applies": "Current model"
+    }
+   ],
+   "who": "All undergraduates.",
+   "consequence": "Your first-year hall assignment largely determines your sophomore housing and social community.",
+   "gaps": "Linkage appeals exist, but current appeal rules were not checked.",
+   "date": null,
+   "dateKind": null
+  },
+  {
+   "id": "immunization-requirements",
+   "title": "Immunization forms: Student Health lists June 15 for fall admission; noncompliance by Sept 22 may lead to withdrawal",
+   "kind": "deadline",
+   "summary": "Duke Student Health lists 'Fall Admission: June 15' as the immunization deadline. Requirements include the Mandatory Immunization Requirements Form (completed by a clinic, not a family member), an online TB Screening Questionnaire, and a Health History Questionnaire for first-years, all submitted through the Student Health Gateway. Required vaccines include Hep B, MMR, MenACWY, polio, Tdap, and varicella. Fall students who are not compliant by September 22 may be withdrawn from classes.",
+   "facts": [
+    {
+     "claim": "Fall admission deadline is June 15.",
+     "evidence": "Fall Admission: June 15 (Deadline for Nursing and MBS Students is May 7th)",
+     "url": "https://students.duke.edu/wellness/studenthealth/immunizations/",
+     "status": "verified-current",
+     "applies": "Fall entrants (page updated 2026-12-03; no year printed)"
+    },
+    {
+     "claim": "Noncompliance consequence.",
+     "evidence": "by Sept 22 for those students starting in the fall may lead to withdrawal from classes and limited access to Duke resources.",
+     "url": "https://students.duke.edu/wellness/studenthealth/immunizations/",
+     "status": "verified-current",
+     "applies": "Fall entrants"
+    },
+    {
+     "claim": "TB questionnaire required.",
+     "evidence": "Complete the online Tuberculosis Screening Questionnaire.",
+     "url": "https://students.duke.edu/wellness/studenthealth/immunizations/",
+     "status": "verified-current",
+     "applies": "Incoming students"
+    }
+   ],
+   "date": "2027-06-15",
+   "dateKind": "deadline",
+   "who": "All incoming undergraduates.",
+   "consequence": "Noncompliance can lead to withdrawal from classes. Start early because a clinic must complete the form.",
+   "gaps": "The page prints 'June 15' with no year and still references 'August 1, 2025' for the minor-consent form. The 2027 application of June 15 is an inference from a currently maintained page. Confirm in the Class of 2031 Blue Book."
+  },
+  {
+   "id": "student-health-insurance-waiver",
+   "title": "Student health insurance: auto-enrolled unless you waive by mid-September (2027-28 dates unpublished)",
+   "kind": "deadline",
+   "summary": "Duke automatically enrolls students in the Student Medical Insurance Plan (SMIP) unless they submit a waiver during the fall window. Waivers must be resubmitted every year, and the outside plan must have comparable mental-health coverage (at least 30 visits per year). Duke's page lists a June 15 to September 15 fall window, while the 2026-27 administrator FAQ gave a September 15, 2026 deadline. The 2027-28 dates are not yet published. Late waivers are not accepted.",
+   "facts": [
+    {
+     "claim": "Auto-enrollment.",
+     "evidence": "Duke University students will be automatically enrolled in the SMIP each year they are enrolled at Duke.",
+     "url": "https://students.duke.edu/wellness/studenthealth/insurance/enrolling-in-or-waiving-smip/",
+     "status": "verified-current",
+     "applies": "Current policy"
+    },
+    {
+     "claim": "No late waivers.",
+     "evidence": "Waivers will not be accepted after the listed waiver period end date.",
+     "url": "https://students.duke.edu/wellness/studenthealth/insurance/enrolling-in-or-waiving-smip/",
+     "status": "verified-current",
+     "applies": "Current policy"
+    },
+    {
+     "claim": "2026-27 waiver deadline was Sept 15, 2026.",
+     "evidence": "students who do not submit a waiver by the September 15, 2026 deadline will be automatically enrolled.",
+     "url": "https://go.gallagherstudent.com/-/media/files/gsh/universities/duke-university/2026--2027-duke-university-student-medical-insurance-faqs.pdf",
+     "status": "historical",
+     "applies": "2026-27 plan year (historical)"
+    },
+    {
+     "claim": "Annual resubmission.",
+     "evidence": "All students must submit their waiver annually during the fall open enrollment and waiver period.",
+     "url": "https://students.duke.edu/wellness/studenthealth/insurance/enrolling-in-or-waiving-smip/",
+     "status": "verified-current",
+     "applies": "Current policy"
+    }
+   ],
+   "who": "All undergraduates with other insurance who want to avoid the SMIP charge.",
+   "consequence": "Missing the waiver means automatic enrollment and an SMIP charge on your bursar bill.",
+   "gaps": "2027-28 window and premium are unpublished. The 2026-27 plan moved to Aetna Student Health.",
+   "date": null,
+   "dateKind": null
+  },
+  {
+   "id": "financial-aid-ed-admits",
+   "title": "Financial aid for ED admits: CSS Profile/FAFSA were due Nov 2 (checklist) and tax documents Nov 15; CSS/IDOC outage notice",
+   "kind": "policy",
+   "summary": "For the 2026-27 admission cycle, Duke's admissions checklist listed the CSS Profile and FAFSA as due November 2 for ED, with additional documents such as taxes due November 15. ED aid offers come in mid-December. The financial aid site lists November 3 instead, so the two Duke pages disagree. The financial aid site currently says the College Board has temporarily disabled the CSS Profile and IDOC and that the delay will not affect admission or aid offers. ED admits should watch the portal for requests for missing documents and respond promptly.",
+   "facts": [
+    {
+     "claim": "For the 2026-27 cycle the admissions checklist lists ED CSS Profile/FAFSA under November 2 and additional documents (e.g., taxes) under November 15.",
+     "evidence": "Additional Financial Aid Documents (like your taxes)",
+     "url": "https://admissions.duke.edu/checklist/",
+     "status": "verified-current",
+     "applies": "2026-27 admission cycle (Class of 2031)"
+    },
+    {
+     "claim": "Financial aid site lists Nov 3.",
+     "evidence": "Complete your CSS Profile and FAFSA by November 3rd, and keep an eye on your applicant portal",
+     "url": "https://financialaid.duke.edu/apply-aid/",
+     "status": "verified-current",
+     "applies": "Page undated"
+    },
+    {
+     "claim": "CSS Profile/IDOC outage notice.",
+     "evidence": "The College Board has temporarily disabled the CSS Profile and IDOC.",
+     "url": "https://financialaid.duke.edu/apply-aid/",
+     "status": "verified-current",
+     "applies": "Current notice (Dec 2026)"
+    },
+    {
+     "claim": "Delay won't affect decisions.",
+     "evidence": "This delay will not affect your admission's decision or aid offer.",
+     "url": "https://financialaid.duke.edu/apply-aid/",
+     "status": "verified-current",
+     "applies": "Current notice"
+    }
+   ],
+   "who": "ED admits applying for need-based aid.",
+   "consequence": "Outstanding documents can delay finalizing the aid offer.",
+   "gaps": "No ED enrollment-deposit deadline was found on public pages; it is probably in the admit portal. The 2027-28 FAFSA re-filing date for later years was not checked.",
+   "date": null,
+   "dateKind": null
+  },
+  {
+   "id": "ed-binding-and-release",
+   "title": "Early Decision is binding; release is possible only for financial reasons after discussion",
+   "kind": "policy",
+   "summary": "Duke's FAQ says it may release ED admits from the binding commitment for financial reasons, after discussion among the family, the Financial Support Office, and Admissions. Admitted students can request a gap year through the portal. Requests are generally approved for one year, and students who defer are expected to enroll after the gap year.",
+   "facts": [
+    {
+     "claim": "Financial release possible.",
+     "evidence": "In some cases we may release families from the Early Decision commitment for financial reasons.",
+     "url": "https://admissions.duke.edu/resources/",
+     "status": "verified-current",
+     "applies": "Current FAQ"
+    },
+    {
+     "claim": "Deferred students expected to enroll after gap year.",
+     "evidence": "Students who defer their enrollment are expected to enroll at Duke at the end of their gap year.",
+     "url": "https://admissions.duke.edu/resources/",
+     "status": "verified-current",
+     "applies": "Current FAQ"
+    }
+   ],
+   "who": "ED admits.",
+   "consequence": "Withdraw other applications as required by ED rules.",
+   "gaps": "Gap-year form opening date is 'spring' only.",
+   "date": null,
+   "dateKind": null
+  },
+  {
+   "id": "admit-final-documents",
+   "title": "Admit checklist: official test scores by June 14, 2027; Final School Report by July 6, 2027",
+   "kind": "deadline",
+   "summary": "The Class of 2031 admit page asks students to send official test scores by June 14, 2027 and have the Final School Report submitted by July 6, 2027 or upon high school graduation. Blue Devil Days dates have not been announced. Enrollment is confirmed in the applicant portal.",
+   "facts": [
+    {
+     "claim": "Test scores by June 14, 2027.",
+     "evidence": "Send us your official test scores no later than June 14, 2027.",
+     "url": "https://admissions.duke.edu/admit",
+     "status": "verified-current",
+     "applies": "Class of 2031"
+    },
+    {
+     "claim": "Final School Report due July 6, 2027 or upon graduation.",
+     "evidence": "Final School Reports are due in July 6, 2027 or upon high school graduation.",
+     "url": "https://admissions.duke.edu/admit",
+     "status": "verified-current",
+     "applies": "Class of 2031"
+    },
+    {
+     "claim": "Blue Devil Days not yet announced.",
+     "evidence": "Stay tuned for more information about Blue Devil Days.",
+     "url": "https://admissions.duke.edu/admit",
+     "status": "verified-current",
+     "applies": "Class of 2031"
+    }
+   ],
+   "date": "2027-06-14",
+   "dateKind": "deadline",
+   "who": "All Class of 2031 admits.",
+   "consequence": "Missing documents can jeopardize enrollment. A drop in final-year performance is reviewed.",
+   "gaps": "It is unclear whether 'official test scores' means SAT/ACT only or also AP. AP scores should be sent separately for credit. Blue Devil Days dates are unpublished."
+  },
+  {
+   "id": "dukeengage-gateway-2027",
+   "title": "DukeEngage Gateway: $1,500 stipend for 100+ hours of service at home the summer before Duke; applications open April 2027",
+   "kind": "program",
+   "summary": "DukeEngage Gateway is open to all incoming first-years. Participants do at least 100 hours over at least five weeks with a local partner organization in their home community during the summer before arriving, and receive a $1,500 stipend paid after the fall semester starts. Projects led only by the student are not funded, so a student's own nonprofit would need a separate partner organization. Applications open in April 2027. In 2026, the window ran from the week of April 13 to May 15.",
+   "facts": [
+    {
+     "claim": "Open to all incoming first-years.",
+     "evidence": "Open to all incoming first-year Duke undergraduates",
+     "url": "https://dukeengage.duke.edu/gateway-2-2/",
+     "status": "verified-current",
+     "applies": "Current page"
+    },
+    {
+     "claim": "100 hours over five weeks.",
+     "evidence": "Spend at least 100 hours in their home community, over a minimum of five weeks in the summer",
+     "url": "https://dukeengage.duke.edu/gateway-2-2/",
+     "status": "verified-current",
+     "applies": "Current page"
+    },
+    {
+     "claim": "$1,500 stipend.",
+     "evidence": "Receive a $1500 stipend for participating in the above program requirements.",
+     "url": "https://dukeengage.duke.edu/gateway-2-2/",
+     "status": "verified-current",
+     "applies": "Current page"
+    },
+    {
+     "claim": "2027 applications open in April.",
+     "evidence": "Applications will open in April 2027.",
+     "url": "https://dukeengage.duke.edu/gateway-2-2/",
+     "status": "verified-current",
+     "applies": "Class of 2031"
+    }
+   ],
+   "date": null,
+   "dateKind": "window-open",
+   "who": "Class of 2031 incoming first-years.",
+   "consequence": "This is a funded way to deepen existing community work before arrival. The partner must be an organization separate from the student's own venture.",
+   "gaps": "The exact 2027 open and close dates are unpublished. Regular DukeEngage summer 2027 group applications already closed on October 29, 2026 for current students."
+  },
+  {
+   "id": "prehealth-first-year",
+   "title": "Prehealth (pre-med) advising: register with Health Professions Advising in year one",
+   "kind": "program",
+   "summary": "Duke's Health Professions Advising says the first-year goal is simply 'to begin'. Its first-year action items are: register with the office to get announcements, attend workshops, pick any major (it need not be a science), build relationships with professors, and meet a prehealth advisor each year. A Prehealth Advising webinar is part of the 2027 Summer Transition Series.",
+   "facts": [
+    {
+     "claim": "Register with HPA.",
+     "evidence": "Register with the Office of Health Professions Advising so you receive announcements, tips, opportunities.",
+     "url": "https://advising.duke.edu/prehealth/prepare/action-items/",
+     "status": "verified-current",
+     "applies": "Current page"
+    },
+    {
+     "claim": "Major need not be science.",
+     "evidence": "Identify a major that interests you; it does not need to be in a science.",
+     "url": "https://advising.duke.edu/prehealth/prepare/action-items/",
+     "status": "verified-current",
+     "applies": "Current page"
+    }
+   ],
+   "who": "Pre-med and other pre-health students.",
+   "consequence": "Early registration gets you HPA announcements about workshops and opportunities.",
+   "gaps": "Fall 2027 prehealth course tips are not yet posted (the last guide seen was for fall 2025).",
+   "date": null,
+   "dateKind": null
+  },
+  {
+   "id": "opinion-new-curriculum-fye",
+   "title": "Student/parent opinion on Constellations and the new curriculum (forum, Feb 2026)",
+   "kind": "policy",
+   "summary": "This is opinion only, not official guidance. In a February 2026 College Confidential thread, one parent of a current student said Constellation course options felt narrow ('only 1-2 options per term') and hard to combine with an intense science major. Others replied that broad first-year exploration is the point. A Duke Chronicle article from October 2025 on first-year concerns about Constellation flexibility exists but could not be read directly. Treat this as a reason to ask questions, not as fact.",
+   "facts": [
+    {
+     "claim": "One forum user found Constellation options limited.",
+     "evidence": "The actual classes are pretty limited within each and super specific",
+     "url": "https://talk.collegeconfidential.com/t/duke-new-curriculum-feedback/3700949",
+     "status": "student-opinion",
+     "applies": "Fall 2025 cohort experience (opinion)"
+    },
+    {
+     "claim": "Another user defended the broad first-year design.",
+     "evidence": "kind of the point of your first year of college at an elite institution",
+     "url": "https://talk.collegeconfidential.com/t/duke-new-curriculum-feedback/3700949",
+     "status": "student-opinion",
+     "applies": "Opinion"
+    }
+   ],
+   "who": "Anyone weighing FOCUS, Constellations or Embark.",
+   "consequence": "If schedule flexibility matters, for example for pre-med chemistry plus math, compare how each FYE path fits your fall schedule.",
+   "gaps": "The Reddit r/duke thread could not be fetched, and the Chronicle article was blocked (403).",
+   "date": null,
+   "dateKind": null
+  }
+ ]
+}
