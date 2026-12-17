@@ -1,12 +1,22 @@
 # Duke source finder · 17 December 2026
 
-Download search.html and open it in a browser. It works offline and links back to Duke. The public index includes titles, URL paths, extracted search terms and 12 editorial notes. Search for faculty lunch, Waves, K Ville, Bass Connections, roommates or Duke Players. The FOCUS and Constellations buttons isolate each program's 16 current topic pages. The guide itself is unchanged.
+[Read the nine first-year decisions](Decisions.md) · [Get the offline student guide](decisions.html) · [Get the institutional index](search.html) · [Coverage report](coverage.json)
 
-## What was measured
+Download either HTML file and open it in a browser with JavaScript enabled. Both files search offline. Source links need an internet connection. The roadmap is unchanged.
 
-1,732 page attempts produced 1,599 usable extractions. Removing 47 exact body duplicates left 1,552 documents across 69 Duke hosts, including 17 PDFs. The 57,192 candidate addresses include sitemap entries, links and attempted URLs. They include outdated, duplicate, inaccessible and unrelated material. They are neither a census nor a count of pages read. The collector sampled links by topic and site and ran targeted follow-ups.
+## Student accounts
 
-Of 133 exclusions, 98 had short text or error indicators, 15 were redirects outside the allowed path or looped, 15 returned 404, two were oversized, two returned 403 and one was excluded by robots rules. Another 48 seed candidates had no page record, including guessed hosts that did not resolve or redirected at robots checks. See coverage.json for details. Extraction checks are automated. Some pages have menus or older dates. A check date is not a publication date. Institutional coverage is uneven. Student discussions are a separate future collection.
+107 notes from 90 URLs in 89 source groups, including 57 r/duke threads and 23 undergraduate research profiles. The video and article about the same three first-years share a source group. Counts refer to entries, never distinct students. Of the 107 notes, 74 summarize self-described experiences. Others cover discussion, leader perspectives, secondhand claims, reported examples and a video pointer. The public file contains original paraphrases and links. Reddit coverage uses available search excerpts and accessible discussion text. Complete comments, author identities, representativeness and continuity of individual usernames could not be established. Chronicle direct requests returned 403. No Chronicle survey statistics were inferred from headlines. A student newspaper contributor’s public post is included. No video transcript was available for the linked clip.
+
+students.json records the source family, publication or discussion year when known, separate experience year when established, topic, perspective and editorial sentiment. A missing year stays unknown. Unrated material is excluded from sentiment comparisons. Dates on multi-year threads may identify the relevant reply. Publication date filters exclude undated records. Duke profiles select for people who found a research opportunity. They describe routes and cannot establish the success rates of emailing or Muser.
+
+Run python assemble.py after building index.json, then CHROMIUM=/path/to/chromium node check-students.mjs. Each section cross-links a primary official page plus supporting resources. The Markdown and offline versions use the same underlying records.
+
+## Institutional coverage
+
+The first pass contained 1,552 documents. Reviewing the old fingerprints found 21 staff job listings, now excluded. The second pass added 829 new fingerprints, yielding 2,360 distinct texts from 74 Duke hosts including 21 PDFs. Titles or URLs mentioning housing rose from 17 to 39, QuadEx from 1 to 24 and prehealth (without punctuation) from 0 to 36. Search metadata is approximate. Blue Book information lives on Summer Engagement and is now labeled explicitly. The index includes 17 short editorial notes.
+
+Of 2,684 cached URL results, 2,448 yielded text. After staff job exclusions and 67 exact duplicate texts, 2,360 remained. The 236 extraction failures include 166 short or error pages, 32 redirects or loops, 30 missing pages, five forbidden responses, two size limits and one robots exclusion. Coverage includes 59,201 candidate addresses harvested from links, sitemaps and attempts. Candidates include irrelevant, broken, duplicated and historical material. This is a sample. Unattempted seeds in coverage.json include guessed names. The local backlog and error map stay outside Git. A crawl date cannot establish that the information applies to a particular cohort.
 
 ## Rebuild or expand
 
@@ -33,8 +43,6 @@ The default cache lifetime is seven days. The local database retains previously 
 index.json rows are [title, canonical URL, keywords, editorial note, UTC check date, text fingerprint]. Join on canonical URL and compare fingerprints across snapshots. Notes require human review after updates. The generated search.html embeds this data without external dependencies.
 
 ## Next passes
-
-2. Collect student accounts with topic, original URL, date of experience, publication date, firsthand status, conflicts and source independence. Prioritize orientation, East Campus routines, student organizations, traditions, social life and course experiences. Keep identifying details out of the public dataset. Separate leader recruiting, reviews and secondhand impressions. Test whether a piece of evidence changes a real decision.
 
 3. Connect course records, labs, openings, prerequisites, mentors, arts groups, funding and deadlines. Verify current cycle and first-year eligibility separately. Resolve redirects, dynamic catalog gaps and weak coverage in clinical volunteering and student groups.
 

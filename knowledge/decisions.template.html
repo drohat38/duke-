@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>First year • Duke field guide</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f6ef;color:#162643;font:16px/1.53 system-ui}main{max-width:1080px;margin:auto;padding:30px 5%}header{font:600 12px monospace;letter-spacing:1.6px;color:#1645aa;display:flex;justify-content:space-between;border-top:4px solid;padding:15px 0}h1,h2,h3{font:normal clamp(38px,6vw,65px)/1.07 Georgia;letter-spacing:-.04em;margin:28px 0 15px}h2{font-size:clamp(28px,4vw,42px);max-width:750px}h3{font-size:24px;letter-spacing:-.02em;margin:0}p{max-width:760px;margin:6px 0 15px}a{color:#14459b;text-underline-offset:3px}input,select,button{background:white;color:inherit;font:inherit;border:1px solid #adb4bf;padding:10px 12px;max-width:100%;border-radius:4px}button,select{cursor:pointer}nav button{background:transparent;font-size:14px;padding:7px 10px;margin:0 6px 6px 0}button:hover,button[aria-pressed=true]{background:#143f9f;color:white}nav{margin:20px 0 12px}aside{display:flex;gap:6px;flex-wrap:wrap}input{flex:1 1 270px;min-width:0}article{display:grid;grid-template-columns:26% auto;border-top:1px solid #ccc9c3;padding:19px 0;gap:14px;overflow-wrap:anywhere}small,output{font:13px/1.6 monospace;color:#475670}output{display:block;margin:16px 0}article p{margin:0 0 8px}article a{font-size:14px}details{max-width:740px;font-size:14px}summary{cursor:pointer}section{margin:24px 0 52px}.official{font-size:14px;padding:0 0 20px;display:flex;flex-wrap:wrap;gap:7px 17px}.summary{font-size:18px}i{color:#165348;font:13px monospace} @media(max-width:620px){article{display:block}small{display:block;margin:3px 0 8px}select{flex:1 1 40%;min-width:0;font-size:14px}main{padding-top:16px}header{font-size:10px}.summary{font-size:16px}}
+</style>
+<main><header><span>DUKE / FIELD GUIDE</span><span>17 DEC 2026</span></header>
+<h1>First year, in practice</h1>
+<p>Explore student accounts alongside Duke’s rules. Choose a question or search across topics.</p>
+<details><summary>How to read the evidence</summary><p>The introduction under each question is editorial advice. Accounts are paraphrased from self-described participants, public discussions and selected university interviews. Dates identify the discussion or publication. Experience years appear when known. A firsthand label describes what a writer claims to have experienced. Identity is unverified. Multiple accounts may come from one thread or person. A video and article about the same students count as one source family. These examples cannot establish typical outcomes. Check the linked Duke pages for current policies.</p></details>
+<nav aria-label="Topics"></nav>
+<aside><input type="search" aria-label="Search accounts" placeholder="Try genetics, Muser, bus or rehearsal"><select aria-label="Evidence"><option value="">All evidence</option><option>Firsthand</option><option>Discussion</option><option>Leader</option><option>Secondhand</option><option>Reported</option><option>Video</option></select><select id="when" aria-label="Published"><option value="0">All years</option><option value="2025">2025 onward</option><option value="2026">2026 only</option></select><button id="clear">Reset</button></aside>
+<output aria-live="polite"></output><div id="results"></div></main>
+<script>
+const {sources,groups}=/*STUDENTS*/{}, $=s=>document.querySelector(s),box=$('input'),filter=$('select'),date=$('#when')
+let topic=''
+function add(p,tag,value,cls){const e=document.createElement(tag);if(value)e.textContent=value;if(cls)e.className=cls;p.append(e);return e}
+function link(p,t,url){let e=add(p,'a',t);e.href=url;e.target='_blank';e.rel='noopener noreferrer'}
+for(const g of groups){let b=add($('nav'),'button',g.topic);b.onclick=()=>{topic=topic===g.topic?'':g.topic;render()}}
+function render(){
+let out=$('#results'),families=new Set(),total=0
+out.replaceChildren()
+for(const b of document.querySelectorAll('nav button'))b.setAttribute('aria-pressed',String(topic===b.textContent))
+for(const g of groups){
+if(topic&&topic!==g.topic)continue
+let items=g.items.filter(i=>{
+let s=sources[i.source],hay=[g.topic,i.subject,i.body,s.kind,i.sentiment].join(' ').toLowerCase()
+return (!filter.value||filter.value===i.account)&&Number(s.year)>=Number(date.value)&&box.value.trim().toLowerCase().split(/\s+/).every(w=>hay.includes(w))})
+if(!items.length)continue
+let block=add(out,'section')
+add(block,'i',g.topic.toUpperCase())
+add(block,'h2',g.question);add(block,'p',g.advice,'summary')
+let refs=add(block,'div','','official')
+for(const [title,url] of g.links)link(refs,title,url)
+for(const i of items){
+let s=sources[i.source],row=add(block,'article'),left=add(row,'div'),right=add(row,'div')
+total++;families.add(s.family)
+add(left,'h3',i.subject)
+add(left,'small',i.account+(i.sentiment==='Unrated'?'':' · '+i.sentiment))
+add(right,'p',i.body)
+link(right,s.kind+' · '+(s.year||'undated')+(i.experienceYear?' · experience '+i.experienceYear:'')+' ↗',s.url)
+}}
+$('output').textContent=total?total+' notes · '+families.size+' source groups':'No matches. Reset or try fewer words.'
+}
+box.oninput=filter.onchange=date.onchange=render
+$('#clear').onclick=()=>{topic=box.value=filter.value='';date.value='0';render()}
+render()
+</script></html>
