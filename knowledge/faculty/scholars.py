@@ -31,11 +31,29 @@ from scholars_fetch import profiles, slugfile  # noqa: E402
 
 catalog = {c["id"]: c for c in json.loads((ROOT / "catalog" / "courses.json").read_text())}
 SUBJECTS = {c.split(" ")[0] for c in catalog}
+BY_DIGITS = collections.defaultdict(list)
+for _c in catalog:
+    _m = re.match(r"(\S+) (\d+)", _c)
+    if _m and "-" not in _c:
+        BY_DIGITS[(_m.group(1), _m.group(2))].append(_c)
 theses = json.loads((ROOT / "research" / "theses.json").read_text())
 theses = theses if isinstance(theses, list) else theses["theses"]
 
-RESEARCH = re.compile(r"(?i)independent study|independent research|research (in|tutorial|practicum|experience)|"
-                      r"\bthesis\b|distinction|honors research|research independent|senior project|capstone research")
+# Kind of undergraduate course, from its title: 1 = one-on-one research or thesis supervision,
+# 2 = a faculty-led research team (Bass Connections and similar), 0 = a regular course.
+RESEARCH = re.compile(r"(?i)independent study|independent research|independent (scholarship|project)|individual project|"
+                      r"research (in|tutorial|practicum|experience|capstone)|\bthesis\b|distinction|honors research|"
+                      r"research independent|senior project|capstone research|research capstone|honors project|"
+                      r"projects in (biomedical|electrical|mechanical|civil|engineering)|special projects in|"
+                      r"undergraduate projects in|research projects in engineering|fellows projects")
+TEAM = re.compile(r"(?i)bass connections|research team|interdisciplinary team projects|year-long project team")
+
+
+def kind(*titles):
+    t = " ".join(titles)
+    return 2 if TEAM.search(t) else 1 if RESEARCH.search(t) else 0
+
+
 TERM = re.compile(r"(Fall|Spring|Summer\s*\d?|Winter)\s+(\d{4})")
 
 
@@ -46,7 +64,11 @@ def resolve(code):
     base = re.sub(r"-\d+$", "", code)
     if base in catalog:
         return base
-    return None
+    # Renumbered with a new suffix (STA 199L -> STA 199CCL): accept only if exactly one bulletin
+    # course shares the subject and digits.
+    m = re.match(r"(\S+) (\d+)", base)
+    same = BY_DIGITS.get((m.group(1), m.group(2)), []) if m else []
+    return same[0] if len(same) == 1 else None
 
 
 def parse_teaching(slug):
@@ -128,9 +150,19 @@ def main():
             if level(c["code"]) >= 500 or c["code"].split(" ")[0] not in SUBJECTS:
                 continue
             cid = resolve(c["code"])
-            research = bool(RESEARCH.search(c["title"]) or RESEARCH.search(catalog.get(cid or "", {}).get("title", "")))
-            ug.append({"code": c["code"], "id": cid, "title": c["title"], "terms": c["terms"], "research": research})
-        r["ug"] = ug
+            k = kind(c["title"], catalog.get(cid or "", {}).get("title", ""))
+            ug.append({"code": c["code"], "id": cid, "title": c["title"], "terms": c["terms"], "research": k})
+        # One row per course: an old and a new number for the same bulletin course merge, terms combined.
+        merged = {}
+        for c in ug:
+            key = c["id"] or c["code"]
+            if key in merged:
+                m = merged[key]
+                m["terms"] = m["terms"] + [t for t in c["terms"] if t not in m["terms"]]
+                m["research"] = max(m["research"], c["research"])
+            else:
+                merged[key] = dict(c)
+        r["ug"] = list(merged.values())
         r["gradOnly"] = bool(r["courses"]) and not ug
 
     # Thesis advising by name (surname + compatible first name), disambiguated by unit when needed.
@@ -198,7 +230,7 @@ def main():
     for r in keep:
         out.append({
             "slug": r["slug"], "name": r["name"], "title": r["title"], "unit": r["unit"],
-            "courses": [[c["id"] or c["code"], c["terms"], int(c["research"]), int(bool(c["id"]))] for c in r["ug"]],
+            "courses": [[c["id"] or c["code"], c["terms"], c["research"], int(bool(c["id"]))] for c in r["ug"]],
             "mentoring": r["mentoring"], "theses": r["theses"], "areas": r["areas"],
             "available": r["available"], "pages": r["pages"], "grants": r["grants"], "school": r["school"],
         })
@@ -214,7 +246,8 @@ def main():
         "withAnyCourse": sum(bool(r["courses"]) for r in recs),
         "teachUndergraduates": sum(bool(r["ug"]) for r in recs),
         "graduateOnly": sum(r["gradOnly"] for r in recs),
-        "superviseUndergraduateResearch": sum(any(c["research"] for c in r["ug"]) for r in recs),
+        "superviseUndergraduateResearch": sum(any(c["research"] == 1 for c in r["ug"]) for r in recs),
+        "leadResearchTeams": sum(any(c["research"] == 2 for c in r["ug"]) for r in recs),
         "undergraduateCourseRows": sum(len(r["ug"]) for r in recs),
         "undergraduateCoursesResolvedToCatalog": len({c["id"] for r in recs for c in r["ug"] if c["id"]}),
         "undergraduateCodesNotInCatalog": len({c["code"] for r in recs for c in r["ug"] if not c["id"]}),
@@ -233,7 +266,7 @@ def main():
         "limits": [
             "Teaching pages list recent courses only (the earliest terms seen are listed under termsCovered); older teaching is not shown.",
             "Profiles exist for faculty and some staff; adjuncts, visiting instructors and graduate instructors are often missing.",
-            "Research supervision is inferred from course titles such as 'Research Independent Study' or 'Graduation with Distinction'; it shows a faculty member has supervised, not that they have an opening.",
+            "Research supervision is inferred from course titles such as 'Research Independent Study', 'Projects in Biomedical Engineering' or 'Graduation with Distinction'; research teams from titles such as 'Bass Connections ... Research Team'. Either shows a faculty member has supervised undergraduates, not that they have an opening.",
             "Thesis advisor links are name matches (surname and compatible first name), disambiguated by department when needed.",
             "Mentoring availability is the faculty member's own profile statement and may be out of date.",
         ],

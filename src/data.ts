@@ -192,7 +192,8 @@ export function loadGroups() {
   return groupsP;
 }
 
-export type Taught = { id: string; terms: string[]; research: boolean; inCatalog: boolean };
+// research: one-on-one research or thesis supervision; team: a faculty-led research team (Bass Connections and similar)
+export type Taught = { id: string; terms: string[]; research: boolean; team: boolean; inCatalog: boolean };
 export type Person = {
   slug: string;
   name: string;
@@ -207,6 +208,7 @@ export type Person = {
   pages: [string, string, string][];
   grants: number | null;
   research: boolean;
+  team: boolean;
 };
 export type Faculty = {
   people: Person[];
@@ -232,10 +234,11 @@ export function loadFaculty() {
       const taught = courses.map(([id, terms, research, inCatalog]) => ({
         id,
         terms: terms ? terms.split(" ").sort((a, b) => termSort(b) - termSort(a)) : [],
-        research: !!research,
+        research: research === 1,
+        team: research === 2,
         inCatalog: !!inCatalog,
       }));
-      return { slug, name, title, unit, school, courses: taught, mentoring, theses, areas, available, pages, grants, research: taught.some((t) => t.research) };
+      return { slug, name, title, unit, school, courses: taught, mentoring, theses, areas, available, pages, grants, research: taught.some((t) => t.research), team: taught.some((t) => t.team) };
     });
     const byCourse = new Map<string, { p: Person; t: Taught }[]>();
     const byThesis = new Map<number, Person[]>();

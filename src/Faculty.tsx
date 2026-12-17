@@ -17,6 +17,7 @@ const TRY = ["cancer", "immunology", "global health", "health policy", "statisti
 const earliest = (p: Person) => p.courses.flatMap((t) => t.terms).sort((a, b) => termSort(a) - termSort(b))[0];
 const CHIPS: [string, string, (p: Person) => boolean][] = [
   ["Supervised research", "Listed as instructor of an undergraduate independent study, research or thesis course", (p) => p.research],
+  ["Research teams", "Has led a Bass Connections or similar undergraduate research team", (p) => p.team],
   ["Thesis advisor", "Named as advisor on an honors thesis in DukeSpace", (p) => p.theses.length > 0],
   ["Lab page", "Profile links a lab page", (p) => p.pages.some((x) => x[2] === "Lab Page")],
   ["Mentoring statement", "Profile says whom they mentor", (p) => !!p.available],
@@ -30,6 +31,7 @@ function evidence(p: Person) {
   const r = latestTerm(p, true);
   return [
     r && `supervised research ${termName(r)}`,
+    p.team && "research team",
     p.theses.length && `${p.theses.length} ${p.theses.length === 1 ? "thesis" : "theses"} advised`,
     p.pages.some((x) => x[2] === "Lab Page") && "lab page",
     p.grants && `${p.grants} active grant${p.grants === 1 ? "" : "s"} as PI`,
@@ -164,7 +166,8 @@ function PersonView({ p, f, back }: { p: Person; f: FacultyData; back: () => voi
   const { data: cat } = useData(loadCatalog);
   const { data: research } = useData(loadResearch);
   const research_ = p.courses.filter((t) => t.research);
-  const teaching = p.courses.filter((t) => !t.research);
+  const teams = p.courses.filter((t) => t.team);
+  const teaching = p.courses.filter((t) => !t.research && !t.team);
   const theses = research ? p.theses.map((i) => research.theses[i]).filter(Boolean) : [];
   const shared = useMemo(() => {
     // Colleagues who taught the same undergraduate courses: a way to find a second mentor in the same area.
@@ -242,6 +245,17 @@ function PersonView({ p, f, back }: { p: Person; f: FacultyData; back: () => voi
             they have taken undergraduates before; it does not show space this term.
           </p>
           <CourseRows rows={research_} titles={cat?.byId} />
+        </>
+      )}
+
+      {teams.length > 0 && (
+        <>
+          <h3>Research teams they have led</h3>
+          <p className="note">
+            Bass Connections and similar teams mix faculty, graduate students and undergraduates on one project for a year or
+            more. Undergraduates usually apply to the team; check the program's current call.
+          </p>
+          <CourseRows rows={teams} titles={cat?.byId} />
         </>
       )}
 

@@ -188,9 +188,11 @@ test("Faculty: index reconciles, research filter, person page, course and thesis
   assert.ok(!/@duke\.edu|mailto:/i.test(raw));
   for (const r of f.faculty) for (const m of r[6]) assert.equal(m, "undergraduates", "mentoring text must not be exported");
   // A person with supervised research, a catalog course and at least one advised thesis.
-  const person = f.faculty.find((r) => r[5].some((c) => c[2] && c[3]) && r[5].some((c) => !c[2] && c[3]) && r[7].length);
+  // c[2]: 1 = research or thesis supervision, 2 = research team, 0 = regular course.
+  const person = f.faculty.find((r) => r[5].some((c) => c[2] === 1 && c[3]) && r[5].some((c) => !c[2] && c[3]) && r[7].length);
   assert.ok(person, "need a researcher who also teaches and advised a thesis");
-  const supervised = f.faculty.filter((r) => r[5].some((c) => c[2])).length;
+  const supervised = f.faculty.filter((r) => r[5].some((c) => c[2] === 1)).length;
+  assert.ok(f.faculty.some((r) => r[5].some((c) => c[2] === 2)), "research teams are classified");
   const course = person[5].find((c) => !c[2] && c[3])[0];
   const { b, p, errors } = await open(390);
   try {

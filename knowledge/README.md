@@ -54,3 +54,8 @@ index.json rows are [title, canonical URL, keywords, editorial note, UTC check d
 3. Connect course records, labs, openings, prerequisites, mentors, arts groups, funding and deadlines. Verify current cycle and first-year eligibility separately. Resolve redirects, dynamic catalog gaps and weak coverage in clinical volunteering and student groups.
 
 4. Connect sources to the roadmap, compare options and audit uncertain recommendations. Test class-year changes, offline search, mobile layouts and links.
+
+## Session 4 faculty inventory (17 December 2026)
+
+- faculty/scholars_fetch.py and faculty/scholars.py read Scholars@Duke (sitemap, 3,649 Teaching & Mentoring pages, 1,923 widgets API records) and write faculty/faculty.json and faculty/faculty-report.json: 1,923 people, their undergraduate courses with terms (Summer 2023 to Fall 2026), research supervision and research teams inferred from course titles, honors theses advised (name match), research areas, lab pages and a count of active grants as PI.
+- Raw pages stay in private/scholars/. The export omits contact details, biographies, publications, grants lists and mentoring text, per the Scholars@Duke terms and because mentoring summaries name students. Credit: Scholars@Duke, Duke University, https://scholars.duke.edu/

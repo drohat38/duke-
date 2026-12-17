@@ -2,6 +2,68 @@
 
 Newest first. Each entry records the goal, what changed, evidence, tests, limits and the next step, so another session can resume without this conversation.
 
+## 2026-12-17 · Session 4: faculty, labs and who teaches what
+
+**Goal.** Connect courses, theses and research routes to named faculty, using a public source that can be re-run, and show evidence of undergraduate mentoring without implying openings.
+
+**Source and terms.** Scholars@Duke, Duke's faculty profile system. Its sitemap lists 11,906 profiles; 3,649 have a Teaching & Mentoring page listing recent courses with terms. robots.txt disallows only `/organization(s)/` and `/vivo_admin/`, which were not requested. The API terms (https://help.scholars.duke.edu/about/terms-use/) allow personal and scholarly use, forbid burdening the site and redistributing "a significant portion" of its content as a database, and require the credit "Scholars@Duke, Duke University, https://scholars.duke.edu/". So: one sequential request at a time with a 1.2 s pause on a kept-alive connection; raw pages stay in `knowledge/private/scholars/` (gitignored); the public export keeps only a few derived fields (below), and every view carries the credit.
+
+**Collection.** `python faculty/scholars_fetch.py sitemaps`, then `teaching` (all 3,649 pages, about 90 minutes), then `python faculty/scholars.py` and `python faculty/scholars_fetch.py api` (the widgets API record for the 1,923 people who teach undergraduates or matched a thesis advisor, about 60 minutes), then `python faculty/scholars.py` again and `python export.py`. Both passes resume from cache. No request failed after retries.
+
+### What the data shows
+
+| Measure | Count |
+|---|---|
+| Teaching pages parsed | 3,649 of 3,649 |
+| People who taught any course in the window | 3,096 |
+| Taught undergraduates (numbered below 500 in a bulletin subject) | 1,898 |
+| Graduate or professional courses only | 1,198 |
+| Supervised undergraduate research or theses (independent study, research, thesis or Pratt project courses) | 1,001 |
+| Led a research team (Bass Connections and similar) | 207 |
+| Bulletin courses with at least one named instructor | 4,442 of 7,467 |
+| Undergraduate course numbers not in the 2026–27 bulletin | 158 |
+| Honors theses linked to a faculty page | 467 of 1,088 |
+| Profiles linking a lab page / any outside page | 308 / 922 |
+| Principal investigator on a grant that has not ended | 581 |
+| Mentoring summary mentions undergraduates | 83 |
+| People exported | 1,923 |
+
+Terms covered: Summer 2023 to Fall 2026 (Fall 2026 and Spring 2026 are the fullest; summers are small).
+
+**Checks made.** The research classifier was reviewed against every distinct course title: it originally missed Pratt's "Projects in Biomedical Engineering" style courses and lumped Bass Connections teams with ordinary courses; both are now classified (1 = one-on-one research or thesis supervision, 2 = research team, 0 = course). Fifteen random thesis-advisor matches were compared with the thesis department and the person's unit: all fifteen were plausible. Renumbered courses (STA 199L to STA 199CCL) are mapped only when exactly one bulletin course shares the subject and digits, and a person's rows for the same course are merged.
+
+### What is exported, and what is not
+
+Exported (`knowledge/faculty/faculty.json`, `src/data/faculty.json`): name, profile slug, title, primary unit, school, undergraduate courses with terms and kind, honors theses advised (indexes into the thesis list), research areas (up to 12), lab and personal web pages with their category, a count of active grants as PI, and a yes/no for "mentoring summary mentions undergraduates".
+
+Not exported: email, phone, address, photos, biographies, publication and grant lists, and the mentoring summaries themselves, because they are free text that names students. The test suite fails if an `@duke.edu` address or any mentoring text appears in the export. The `mentorshipAvailabilities` API field was empty in all 1,923 records, so the "Mentoring statement" filter hides itself.
+
+### App changes
+
+- **Research → Faculty & labs** (first tab, `src/Faculty.tsx`): search across names, titles, units, research areas and course numbers, with starter topics; school and unit filters; evidence filters (supervised research, research teams, thesis advisor, lab page, teaches seminars, active grant as PI); people sorted by how much evidence they have. A person page shows facts, profile and lab links, research areas, supervised research, research teams, other undergraduate courses (each linked to its course page), theses advised, colleagues who taught the same courses, a funding link, and a labelled recommendation on how to write. Addressable as `#Research/0/faculty%3A<slug>`.
+- **Course pages**: "Who has taught it", from Scholars@Duke, across cross-listed numbers, newest first, noting research supervision and theses. This replaces the instructor panel that never appeared because DukeHub's public search hides instructors.
+- **Catalog search** also matches instructor names.
+- **Thesis advisor view** links to the matched faculty page.
+
+### Tests
+
+`npm test`: 11 of 11 (the new faculty test checks reconciliation with the report, no emails or mentoring text, the research filter count, a person page, course link and back, and search by instructor). Knowledge checks pass.
+
+### Known limits
+
+- Teaching lists cover recent terms only, and only people with profiles. Graduate instructors, visiting and many adjunct instructors are missing, so "no instructor listed" does not mean nobody teaches it.
+- Who will teach a future section is not known; this is who has taught it.
+- Research supervision is inferred from course titles. It proves a person has supervised undergraduates, not that they have space. Students working in labs as volunteers or for pay without course credit are invisible here.
+- Thesis links are name matches; 2 advisor names were ambiguous and left unlinked. Theses whose advisors have no teaching page are not linked.
+- Lab pages are whatever faculty linked; many labs have pages that profiles do not list.
+
+### Next steps
+
+1. Labs without profile links: department research pages and lab rosters that list undergraduates, with dates.
+2. Students' own notes (`knowledge/students.json`) joined to faculty, courses and groups.
+3. Recruiting and audition calendars; Pratt requirements and AP equivalents in the planner; Fall 2027 timetable when published.
+4. Map, story and per-section visual identity.
+
 ## 2026-12-17 · Session 3: catalog, timetable, groups, theses and sourced research notes
 
 **Goal.** Replace sampled pages with complete, reconcilable inventories for the academic catalog and student groups. Connect courses to prerequisites, programs and real sections. Add sourced notes on the topics HANDOFF.md ranked next (arrival, funding, clinical, arts). Integrate all of it into the app and test it.
