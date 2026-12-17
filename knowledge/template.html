@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Duke · Source finder</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f6ef;color:#17233b;font:16px/1.5 system-ui}main{max-width:980px;margin:auto;padding:32px 5%}header{font:600 12px monospace;letter-spacing:2px;color:#1645aa;display:flex;justify-content:space-between;border-top:4px solid;padding:15px 0}h1{font:normal clamp(40px,7vw,72px)/1 Georgia;margin:36px 0 16px;letter-spacing:-.04em}p{max-width:680px;margin:6px 0 18px}form{display:flex;gap:8px;flex-wrap:wrap;margin:30px 0 12px}input,select,button{background:white;color:inherit;font:inherit;border:1px solid #adb4bf;padding:12px;max-width:100%;border-radius:4px}input{flex:1 1 300px;min-width:0}button{cursor:pointer}nav button{background:transparent;font-size:14px;padding:6px 10px;margin:0 6px 6px 0}button:hover,button[aria-pressed=true]{background:#143f9f;color:white}article{display:grid;grid-template-columns:26% auto;border-top:1px solid #c5c6c7;padding:18px 0;gap:12px;overflow-wrap:anywhere}small,output{font:13px/1.6 monospace;color:#475670}output{display:block;margin:30px 0 8px}a{color:#133e94;font:23px/1.25 Georgia;text-decoration:none}a:hover{text-decoration:underline}article p{font-size:15px;margin:6px 0} @media(max-width:620px){article{display:block}small{display:block;margin-bottom:4px}select{width:100%}main{padding-top:16px}}
+</style>
+<main><header><span>DUKE / FIELD GUIDE</span><span>01 &nbsp; INDEX</span></header>
+<h1>Source finder</h1><p>Search Duke pages by title, address, keywords and guide notes. Dates below show when a page was checked. Open the source to confirm which class year it covers.</p>
+<form><input aria-label="Search Duke" placeholder="Try faculty lunch, K-Ville, or lab…" type="search"><select aria-label="Source"><option value="">All Duke sites</option></select></form>
+<nav></nav><output aria-live="polite"></output><section></section><button id="more">Show more</button></main>
+<script>
+const data=/*DATA*/[], $=s=>document.querySelector(s),box=$('input'),filter=$('select'),more=$('#more')
+const clean=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,' ').trim()
+const records=data.map(([title,url,tags,note,date])=>({title,url,note,date,host:new URL(url).hostname,fields:[title,note,url,tags].map(clean)}))
+for(const h of [...new Set(records.map(r=>r.host))].sort())filter.add(new Option(h,h))
+let limit=24,mode=''
+const groups={'Guide notes':r=>r.note,'FOCUS':r=>r.url.includes('focus.duke.edu/clusters-courses/'),'Constellations':r=>r.url.includes('trinity.duke.edu/constellation-'),'Research':r=>/research|bassconnections|muser/.test(r.fields.join(' ')),'Arts':r=>/^(arts|theaterstudies|music|nasher|aahvs|documentarystudies)\./.test(r.host),'Campus life':r=>/^(students|parking|recreation|chapel|gardens|farm)\./.test(r.host),'PDFs':r=>/\.pdf$/i.test(r.url)}
+for(const label in groups){let b=document.createElement('button');b.textContent=label;b.onclick=()=>{mode=mode===label?'':label;reset()};$('nav').append(b)}
+function render(){
+for(const b of document.querySelectorAll('nav button'))b.setAttribute('aria-pressed',String(mode===b.textContent))
+let query=clean(box.value),words=query.split(' ').filter(Boolean)
+let found=records.filter(r=>(!mode||groups[mode](r))&&(!filter.value||r.host===filter.value)&&words.every(w=>r.fields.some(s=>s.includes(w))))
+function score(r){return (r.note?4:0)+words.reduce((sum,w)=>sum+[12,7,4,1][r.fields.findIndex(s=>s.includes(w))],0)}
+found.sort((a,b)=>score(b)-score(a))
+$('output').textContent=found.length+' results · '+new Set(found.map(r=>r.host)).size+' sites'+(!found.length?' · Clear filters or use fewer words.':'')
+$('section').replaceChildren()
+for(const r of found.slice(0,limit)){
+let el=document.createElement('article'),label=document.createElement('small'),div=document.createElement('div'),a=document.createElement('a')
+label.append(r.host,document.createElement('br'),r.date);a.href=r.url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=r.title;div.append(a)
+if(r.note){let p=document.createElement('p');p.textContent=r.note;div.append(p)}
+el.append(label,div);$('section').append(el)}
+more.hidden=limit>=found.length
+}
+function reset(){limit=24;render()}
+$('form').onsubmit=e=>e.preventDefault();box.oninput=filter.onchange=reset;more.onclick=()=>{limit+=30;render()};render()
+</script></html>
