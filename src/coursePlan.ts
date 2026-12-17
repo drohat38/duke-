@@ -106,6 +106,7 @@ export function pattern(cat: Catalog, id: string, term: string) {
   return { rows: primary.length ? primary : rows, termName: rows[0]?.term || "" };
 }
 
+const cr = (n: number) => `${n} credit${n === 1 ? "" : "s"}`;
 export type Issue = { kind: "prereq" | "season" | "load" | "conflict" | "firstyear" | "unknown"; text: string; fix?: string };
 
 export function checkPlan(cat: Catalog, plan: CoursePlan) {
@@ -117,13 +118,13 @@ export function checkPlan(cat: Catalog, plan: CoursePlan) {
     const list: Issue[] = (termIssues[t] = []);
     const total = ids.reduce((s, id) => s + (cat.byId.get(id) ? units(cat.byId.get(id)!) : 0), 0);
     const summer = t[0] === "U";
-    if (summer && total > 2.5) list.push({ kind: "load", text: `${total} credits. Summer session allows at most 2.5 per term.` });
+    if (summer && total > 2.5) list.push({ kind: "load", text: `${cr(total)}. Summer session allows at most 2.5 per term.` });
     if (!summer && ids.length) {
       if (ti === 0 && total > 4.5)
-        list.push({ kind: "load", text: `${total} credits. First-semester students are limited to 4.5.` });
+        list.push({ kind: "load", text: `${cr(total)}. First-semester students are limited to 4.5.` });
       else if (total > 5.5)
-        list.push({ kind: "load", text: `${total} credits. Above 5.5 needs your academic dean's permission; 6.0 is the hard cap.` });
-      if (total < 4) list.push({ kind: "load", text: `${total} credits so far. Fall and spring require at least 4.0.` });
+        list.push({ kind: "load", text: `${cr(total)}. Above 5.5 needs your academic dean's permission; 6.0 is the hard cap.` });
+      if (total < 4) list.push({ kind: "load", text: `${cr(total)} so far. Fall and spring require at least 4.0.` });
     }
     // Time conflicts, judged from the last schedule of the same season.
     for (let i = 0; i < ids.length; i++)
@@ -156,8 +157,12 @@ export function checkPlan(cat: Catalog, plan: CoursePlan) {
       if (c.prereqs.length && !c.prereqs.some((p) => before.has(p) || cat.byId.get(p)?.cross.some((x) => before.has(x))))
         mine.push({
           kind: "prereq",
-          text: `The bulletin names ${c.prereqs.slice(0, 4).join(", ")}${c.prereqs.length > 4 ? "…" : ""} as prerequisites. None is planned in an earlier term or marked as credit.`,
-          fix: "Read the exact and/or wording in the description, or ask the instructor about equivalents.",
+          text: c.flags.includes("R")
+            ? `The bulletin recommends (does not require) ${c.prereqs.slice(0, 4).join(", ")}${c.prereqs.length > 4 ? "…" : ""} first. None is planned earlier or marked as credit.`
+            : `The bulletin names ${c.prereqs.slice(0, 4).join(", ")}${c.prereqs.length > 4 ? "…" : ""} as prerequisites. None is planned in an earlier term or marked as credit.`,
+          fix: c.flags.includes("R")
+            ? "Registration should not block this, but check whether the course assumes that background."
+            : "Read the exact and/or wording in the description, or ask the instructor about equivalents.",
         });
       const s = season(t);
       if ((c.offered === "Fall Only" && s !== "Fall") || (c.offered === "Spring Only" && s !== "Spring"))

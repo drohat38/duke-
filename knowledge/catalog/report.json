@@ -138,6 +138,7 @@
  },
  "withPrereqText": 1094,
  "withResolvedPrereqs": 893,
+ "prereqsRecommendedOnly": 237,
  "prereqTextUnresolved": 201,
  "crosslisted": 4595,
  "newCurriculumCoded": 4853,

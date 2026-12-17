@@ -191,6 +191,9 @@ for c in courses.values():
     excl = sentences(d, r"(?i)not open to students who")
     c["prereqText"] = " ".join(pre)
     c["prereqs"] = course_refs(" ".join(pre), known, c["subject"]) if pre else []
+    # "Recommended prerequisite" is advice, not a rule; keep the distinction for the planner.
+    c["prereqRecommended"] = bool(pre) and all(
+        re.search(r"(?i)^\W*(strongly )?recommended|recommended:?\s+pre-?requisite", x) for x in pre)
     c["coreqs"] = course_refs(" ".join(co), known, c["subject"]) if co else []
     c["exclusions"] = course_refs(" ".join(excl), known, c["subject"]) if excl else []
     c["consent"] = bool(re.search(r"(?i)(consent|permission) of (the )?instructor|instructor consent|by application|permission required", d))
@@ -272,6 +275,7 @@ report = dict(
     bySubject=dict(sorted(by_subject.items())),
     withPrereqText=sum(1 for c in courses.values() if c["prereqText"]),
     withResolvedPrereqs=sum(1 for c in courses.values() if c["prereqs"]),
+    prereqsRecommendedOnly=sum(1 for c in courses.values() if c["prereqRecommended"]),
     prereqTextUnresolved=sum(1 for c in courses.values() if c["prereqText"] and not c["prereqs"]),
     crosslisted=sum(1 for c in courses.values() if c["crosslisted"]),
     newCurriculumCoded=sum(1 for c in courses.values() if c["codes"]),

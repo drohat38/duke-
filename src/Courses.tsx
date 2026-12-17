@@ -225,7 +225,7 @@ function PrereqMap({ c, cat, go }: { c: Course; cat: Catalog; go: (id: string) =
         </div>
       )}
       <div>
-        <small>NAMED AS PREREQUISITES</small>
+        <small>{c.flags.includes("R") ? "RECOMMENDED BEFOREHAND" : "NAMED AS PREREQUISITES"}</small>
         {up.length ? up.map((id) => <CourseLink key={id} id={id} cat={cat} go={go} />) : <p>None named.</p>}
       </div>
       <div className="here">

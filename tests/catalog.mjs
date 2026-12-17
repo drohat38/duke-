@@ -55,7 +55,7 @@ test("Course search, detail, prerequisites, cross-lists and return", async () =>
     await p.getByRole("button", { name: "← All courses" }).click();
     assert.equal(await p.getByRole("searchbox", { name: "Search courses" }).inputValue(), "hollywood musical");
     await p.goto(url + "#Courses/0/CHEM%20201DL");
-    await p.getByText("NAMED AS PREREQUISITES").waitFor();
+    await p.getByText("RECOMMENDED BEFOREHAND").waitFor();
     assert.ok(await p.getByRole("button", { name: /CHEM 101DL/ }).first().isVisible());
     const href = await p.getByRole("link", { name: /Bulletin 2026-27, page/ }).getAttribute("href");
     assert.match(href, /Undergraduate-Bulletin\.pdf#page=\d+$/);
@@ -83,20 +83,27 @@ test("Four-year plan: prerequisite, season, load and time-conflict checks with a
   const [a, c] = await clashingPair();
   const { b, p, errors } = await open(390);
   try {
-    await p.goto(url + "#Courses/0/CHEM%20201DL");
-    await p.getByLabel("Plan term").selectOption("F27");
-    await p.getByRole("button", { name: "Add to plan" }).click();
+    // CHEM 201DL only recommends its prerequisite; MATH 212 requires one.
+    for (const id of ["CHEM 201DL", "MATH 212"]) {
+      await p.goto(url + "#Courses/0/" + encodeURIComponent(id));
+      await p.getByLabel("Plan term").selectOption("F27");
+      await p.getByRole("button", { name: "Add to plan" }).click();
+    }
     await p.goto(url + "#Courses/0/plan");
     await p.reload();
     const fall = p.getByRole("group", { name: "Fall 2027" });
     await fall.getByText(/as prerequisites/).waitFor();
-    // Mark placement credit for one named prerequisite: the warning goes away.
-    await p.goto(url + "#Courses/0/CHEM%20101DL");
-    await p.getByLabel("I already have credit or placement").check();
+    await fall.getByText(/recommends \(does not require\) CHEM 101DL/).waitFor();
+    assert.equal(await fall.getByText(/as prerequisites/).count(), 1);
+    // Mark placement credit for one named course in each: both warnings go away.
+    for (const id of ["CHEM 101DL", "MATH 122L"]) {
+      await p.goto(url + "#Courses/0/" + encodeURIComponent(id));
+      await p.getByLabel("I already have credit or placement").check();
+    }
     await p.goto(url + "#Courses/0/plan");
     await p.reload();
     await fall.getByText("CHEM 201DL", { exact: false }).first().waitFor();
-    assert.equal(await fall.getByText(/as prerequisites/).count(), 0);
+    assert.equal(await fall.getByText(/as prerequisites|recommends \(does not/).count(), 0);
     // Two courses that met at the same time last spring, both placed in spring 2028.
     for (const id of [a, c]) {
       await p.goto(url + "#Courses/0/" + encodeURIComponent(id));

@@ -44,6 +44,7 @@ def flags(c):
     f += "P" if c["consent"] else ""
     f += {"FOCUS": "F", "Constellations": "C", "CC": "Y"}.get(c["firstYear"], "")
     f += "U" if c.get("grading") == "Satisfactory/Unsatisfactory" else ""
+    f += "R" if c.get("prereqRecommended") else ""
     return f
 
 crs = [[c["id"], c["title"], c["description"], offered.index(c.get("offered", "")) if c.get("offered", "") in offered else 6,
