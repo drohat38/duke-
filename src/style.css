@@ -1273,3 +1273,98 @@ nav {
     margin-left: 0;
   }
 }
+
+/* Faculty & labs (session 4) */
+.results.people button {
+  grid-template-columns: 9.5em 1fr;
+  grid-template-areas: "id title" "id meta" "id areas";
+}
+.results.people .cid {
+  white-space: normal;
+  line-height: 1.35;
+}
+.results.people .areas {
+  grid-area: areas;
+  color: #82522b;
+}
+.detail .lead {
+  font-size: 18px;
+  margin: -6px 0 18px;
+  color: #3b4150;
+}
+blockquote.said {
+  margin: 18px 0;
+  padding: 14px 18px;
+  border-left: 3px solid #c18a3a;
+  background: #fffdf8;
+  font: italic 18px/1.5 "Newsreader Variable", Georgia, serif;
+}
+blockquote.said small {
+  display: block;
+  font: 600 11px "DM Sans Variable", sans-serif;
+  letter-spacing: 0.08em;
+  color: #82522b;
+  margin-bottom: 6px;
+  font-style: normal;
+}
+ul.taught {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 8px;
+}
+ul.taught li {
+  padding: 10px 0;
+  border-bottom: 1px solid #e4ddcc;
+}
+ul.taught .meta {
+  display: block;
+  margin-top: 2px;
+}
+.plist a {
+  display: block;
+  border: 1px solid #b5b3a9;
+  padding: 8px 12px;
+  font-size: 14px;
+  background: #fffdf8;
+  color: inherit;
+  text-decoration: none;
+}
+@media (max-width: 640px) {
+  .results.people button {
+    grid-template-columns: 1fr;
+    grid-template-areas: "id" "title" "meta" "areas";
+  }
+}
+table.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+table.table th,
+table.table td {
+  text-align: left;
+  padding: 8px 12px 8px 0;
+  border-bottom: 1px solid #e2ddd0;
+  vertical-align: top;
+}
+table.table th {
+  font: 600 11px "DM Sans Variable", sans-serif;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #82522b;
+}
+.selects label {
+  max-width: 100%;
+  min-width: 0;
+}
+.selects select {
+  max-width: 100%;
+}
+.try {
+  font-size: 13px;
+  color: #5f6470;
+  margin: 8px 0 14px;
+  line-height: 2;
+}
+.try button.inline {
+  margin-right: 10px;
+}

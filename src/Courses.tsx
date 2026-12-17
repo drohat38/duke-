@@ -1,5 +1,6 @@
 import { useMemo, useState, useEffect, Fragment } from "react";
-import { loadCatalog, loadResearch, useData, personKey, CODE_NAMES } from "./data";
+import { loadCatalog, loadFaculty, useData, termName, termSort, CODE_NAMES, type Person, type Taught } from "./data";
+import { facultyHref } from "./Faculty";
 import type { Catalog, Course, Program, Section } from "./data";
 import { TERMS, useCoursePlan, checkPlan, progress, units, type TermKey } from "./coursePlan";
 
@@ -46,6 +47,13 @@ export function Courses({ open, setOpen }: Nav) {
   const [shown, More] = useState(PAGE);
   const [scroll, setScroll] = useState(0);
   const planner = useCoursePlan();
+  const { data: fac } = useData(loadFaculty);
+  // Instructor names per course (Scholars@Duke), so a search for a person finds what they teach.
+  const taughtNames = useMemo(() => {
+    const m = new Map<string, string>();
+    if (fac) for (const [id, rows] of fac.byCourse) m.set(id, rows.map((r) => r.p.name).join(" "));
+    return m;
+  }, [fac]);
   useEffect(() => More(PAGE), [q, subject, code, when, chips]);
   useEffect(() => {
     if (open === "plan") T("plan");
@@ -69,10 +77,13 @@ export function Courses({ open, setOpen }: Nav) {
       if (chips.includes("100-level") && (c.level < 100 || c.level > 199)) return false;
       if (chips.includes("Cross-listed") && !c.cross.length) return false;
       if (!words.length) return true;
-      const hay = (c.id + " " + c.id.replace(" ", "") + " " + c.title + " " + c.description + " " + cat.subjects[c.subject]).toLowerCase();
+      const hay = (
+        c.id + " " + c.id.replace(" ", "") + " " + c.title + " " + c.description + " " + cat.subjects[c.subject] + " " +
+        [c.id, ...c.cross].map((x) => taughtNames.get(x) || "").join(" ")
+      ).toLowerCase();
       return words.every((w) => hay.includes(w));
     });
-  }, [cat, q, subject, code, when, chips]);
+  }, [cat, q, subject, code, when, chips, taughtNames]);
 
   if (error) return <p role="alert">The catalog could not be loaded.</p>;
   if (!cat) return <p className="loading">Opening the 2026–27 catalog…</p>;
@@ -118,7 +129,7 @@ export function Courses({ open, setOpen }: Nav) {
         <>
           <input
             type="search"
-            placeholder="Search titles, descriptions or numbers (e.g. 'cancer', 'PHIL 103S')"
+            placeholder="Search titles, descriptions, numbers or instructors (e.g. 'cancer', 'PHIL 103S')"
             aria-label="Search courses"
             value={q}
             onChange={(e) => Q(e.target.value)}
@@ -254,21 +265,21 @@ function CourseView({
   back: () => void;
   planner: ReturnType<typeof useCoursePlan>;
 }) {
-  const { data: research } = useData(loadResearch);
+  const { data: fac } = useData(loadFaculty);
   const secs = cat.sections.get(c.id) || [];
   const [term, setTerm] = useState<TermKey>(planner.termOf(c.id) || "F27");
   const planned = planner.termOf(c.id);
-  const people = [...new Set(secs.flatMap((s) => s.instructors.split("; ").filter(Boolean)))];
-  const mentoring = useMemo(() => {
-    if (!research) return [];
-    return people
-      .map((p) => {
-        const k = personKey(p);
-        const ts = research.theses.filter((t) => t.advisors.some((a) => personKey(a) === k));
-        return { p, ts };
-      })
-      .filter((x) => x.ts.length);
-  }, [research, people.join("|")]);
+  const taughtBy = useMemo(() => {
+    if (!fac) return [];
+    // Instructors of this number and of its cross-listings, newest teaching first.
+    const by = new Map<string, { p: Person; t: Taught; via: string }>();
+    for (const id of [c.id, ...c.cross])
+      for (const { p, t } of fac.byCourse.get(id) || []) {
+        const old = by.get(p.slug);
+        if (!old || termSort(t.terms[0] || "S00") > termSort(old.t.terms[0] || "S00")) by.set(p.slug, { p, t, via: id });
+      }
+    return [...by.values()].sort((a, b) => termSort(b.t.terms[0] || "S00") - termSort(a.t.terms[0] || "S00"));
+  }, [fac, c]);
   const progs = c.programs.map((i) => cat.programs[i]);
   return (
     <div className="detail">
@@ -425,28 +436,38 @@ function CourseView({
         </p>
       )}
 
-      {mentoring.length > 0 && (
+      {fac && (
         <>
-          <h3>Instructors who have advised undergraduate theses</h3>
-          {mentoring.map(({ p, ts }) => (
-            <div key={p} className="mentor">
-              <p>
-                <b>{p}</b> is listed as an advisor on {ts.length} honors thesis{ts.length === 1 ? "" : "es"} in DukeSpace (
-                {[...new Set(ts.map((t) => t.year).filter(Boolean))].sort().join(", ")}). A name match, so confirm it is the same
-                person.
-              </p>
-              <ul>
-                {ts.slice(0, 4).map((t) => (
-                  <li key={t.url}>
-                    <a href={t.url} target="_blank" rel="noreferrer">
-                      {t.title}
+          <h3>Who has taught it</h3>
+          {taughtBy.length ? (
+            <>
+              <ul className="taught">
+                {taughtBy.map(({ p, t, via }) => (
+                  <li key={p.slug}>
+                    <a href={facultyHref(p.slug)}>
+                      <b>{p.name}</b>
                     </a>{" "}
-                    {t.year}
+                    <span className="meta">
+                      {p.unit} · {t.terms.slice(0, 3).map(termName).join(", ")}
+                      {t.terms.length > 3 ? ` and ${t.terms.length - 3} earlier` : ""}
+                      {via !== c.id ? ` · as ${via}` : ""}
+                      {p.research && " · has supervised undergraduate research"}
+                      {p.theses.length > 0 && ` · ${p.theses.length} honors ${p.theses.length === 1 ? "thesis" : "theses"} advised`}
+                    </span>
                   </li>
                 ))}
               </ul>
-            </div>
-          ))}
+              <p className="note">
+                From Scholars@Duke teaching lists ({fac.collected}). DukeHub's public search hides instructors, so who teaches a
+                future section is not known until registration.
+              </p>
+            </>
+          ) : (
+            <p className="note">
+              No Scholars@Duke profile lists this course in recent terms. Graduate students, visiting and adjunct instructors
+              often have no profile.
+            </p>
+          )}
         </>
       )}
 

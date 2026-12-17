@@ -192,6 +192,68 @@ export function loadGroups() {
   return groupsP;
 }
 
+export type Taught = { id: string; terms: string[]; research: boolean; inCatalog: boolean };
+export type Person = {
+  slug: string;
+  name: string;
+  title: string;
+  unit: string;
+  school: string;
+  courses: Taught[];
+  mentoring: string[];
+  theses: number[];
+  areas: string[];
+  available: string;
+  pages: [string, string, string][];
+  grants: number | null;
+  research: boolean;
+};
+export type Faculty = {
+  people: Person[];
+  bySlug: Map<string, Person>;
+  byCourse: Map<string, { p: Person; t: Taught }[]>;
+  byThesis: Map<number, Person[]>;
+  collected: string;
+  credit: string;
+};
+// "F26" -> "Fall 2026"; terms are newest first.
+export const termName = (t: string) =>
+  ({ F: "Fall", S: "Spring", W: "Winter", U: "Summer" })[t[0]] + " 20" + t.slice(1);
+const termSort = (t: string) => +t.slice(1) * 10 + ({ S: 1, U: 2, F: 3, W: 0 } as Record<string, number>)[t[0]];
+
+let facultyP: Promise<Faculty> | null = null;
+export function loadFaculty() {
+  facultyP ??= import("./data/faculty.json").then(({ default: f }) => {
+    const people: Person[] = (f.faculty as unknown[][]).map((r) => {
+      const [slug, name, title, unit, school, courses, mentoring, theses, areas, available, pages, grants] = r as [
+        string, string, string, string, string, [string, string, number, number][], string[], number[], string[], string,
+        [string, string, string][], number | null,
+      ];
+      const taught = courses.map(([id, terms, research, inCatalog]) => ({
+        id,
+        terms: terms ? terms.split(" ").sort((a, b) => termSort(b) - termSort(a)) : [],
+        research: !!research,
+        inCatalog: !!inCatalog,
+      }));
+      return { slug, name, title, unit, school, courses: taught, mentoring, theses, areas, available, pages, grants, research: taught.some((t) => t.research) };
+    });
+    const byCourse = new Map<string, { p: Person; t: Taught }[]>();
+    const byThesis = new Map<number, Person[]>();
+    for (const p of people) {
+      for (const t of p.courses) (byCourse.get(t.id) ?? byCourse.set(t.id, []).get(t.id)!).push({ p, t });
+      for (const i of p.theses) (byThesis.get(i) ?? byThesis.set(i, []).get(i)!).push(p);
+    }
+    return { people, bySlug: new Map(people.map((p) => [p.slug, p])), byCourse, byThesis, collected: f.collected, credit: f.credit };
+  });
+  return facultyP;
+}
+export const latestTerm = (p: { courses: Taught[] }, research?: boolean) =>
+  p.courses
+    .filter((t) => !research || t.research)
+    .flatMap((t) => t.terms)
+    .sort((a, b) => termSort(b) - termSort(a))[0];
+export { termSort };
+
 export function useData<T>(load: () => Promise<T>) {
   const [data, set] = useState<T | null>(null);
   const [error, E] = useState(false);

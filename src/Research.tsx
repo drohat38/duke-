@@ -1,7 +1,9 @@
 import { useMemo, useState, useEffect } from "react";
-import { loadResearch, useData, personKey, type Curated, type Thesis } from "./data";
+import { loadResearch, loadFaculty, useData, personKey, type Curated, type Thesis } from "./data";
+import { Faculty, facultyHref } from "./Faculty";
 
 const TOPICS: Record<string, [string, string]> = {
+  faculty: ["Faculty & labs", "Who teaches undergraduates, who has supervised their research or theses, and which labs say so."],
   theses: ["Undergraduate theses", "Who has actually mentored Duke undergraduates, on what, and when."],
   funding: ["Funding & programs", "Grants, summer programs, fellowships and paid roles, with the earliest realistic term."],
   clinical: ["Clinical & prehealth", "Patient contact, EMS, shadowing and advising, compared role by role."],
@@ -38,14 +40,14 @@ const LABELS: Record<string, string> = {
 
 export function Research({ open, setOpen }: { open: string; setOpen: (id: string) => void }) {
   const { data, error } = useData(loadResearch);
-  const [topic, setTopic] = useState(() => open.split(":")[0] || "theses");
+  const [topic, setTopic] = useState(() => open.split(":")[0] || "faculty");
   useEffect(() => {
     const t = open.split(":")[0];
     if (t && TOPICS[t]) setTopic(t);
   }, [open]);
   if (error) return <p role="alert">The research notes could not be loaded.</p>;
   if (!data) return <p className="loading">Opening research notes…</p>;
-  const available = Object.keys(TOPICS).filter((t) => t === "theses" || data.curated[t]);
+  const available = Object.keys(TOPICS).filter((t) => t === "theses" || t === "faculty" || data.curated[t]);
   return (
     <div className="research">
       <div className="lede">
@@ -64,7 +66,9 @@ export function Research({ open, setOpen }: { open: string; setOpen: (id: string
         ))}
       </div>
       <p className="note">{TOPICS[topic][1]}</p>
-      {topic === "theses" ? (
+      {topic === "faculty" ? (
+        <Faculty open={open} setOpen={setOpen} />
+      ) : topic === "theses" ? (
         <Theses theses={data.theses} open={open} setOpen={setOpen} />
       ) : (
         <Notes items={data.curated[topic]?.items || []} checked={data.curated[topic]?.checked} topic={topic} open={open} setOpen={setOpen} />
@@ -158,6 +162,8 @@ function Theses({ theses, open, setOpen }: { theses: Thesis[]; open: string; set
     );
   }, [theses, q, dept, since, advisor]);
   const advisorName = advisor && theses.flatMap((t) => t.advisors).find((a) => personKey(a) === advisor);
+  const { data: fac } = useData(loadFaculty);
+  const matched = advisor && fac ? [...new Set(rows.flatMap((t) => fac.byThesis.get(theses.indexOf(t)) || []))] : [];
   return (
     <>
       {advisor ? (
@@ -166,6 +172,11 @@ function Theses({ theses, open, setOpen }: { theses: Thesis[]; open: string; set
             Theses advised by <b>{advisorName}</b>: {rows.length}. Years {Math.min(...rows.map((r) => r.year || 9999))}–
             {Math.max(...rows.map((r) => r.year || 0))}. This shows past mentoring, not current openings.
           </p>
+          {matched.map((p) => (
+            <p key={p.slug}>
+              Faculty page: <a href={facultyHref(p.slug)}>{p.name}</a>, {p.title}
+            </p>
+          ))}
           <button className="quiet" onClick={() => setOpen("theses")}>
             Show all theses
           </button>

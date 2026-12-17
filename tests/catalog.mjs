@@ -177,3 +177,51 @@ test("Research: thesis advisors and labelled evidence", async () => {
     await b.close();
   }
 });
+
+test("Faculty: index reconciles, research filter, person page, course and thesis links", async () => {
+  const f = await data("faculty.json");
+  const report = JSON.parse(await readFile(new URL("../knowledge/faculty/faculty-report.json", import.meta.url), "utf8"));
+  assert.equal(f.faculty.length, report.exported);
+  assert.ok(f.credit.includes("Scholars@Duke"));
+  // Nothing private-looking leaves the collector: no e-mail addresses, no mentoring text (it names students).
+  const raw = JSON.stringify(f);
+  assert.ok(!/@duke\.edu|mailto:/i.test(raw));
+  for (const r of f.faculty) for (const m of r[6]) assert.equal(m, "undergraduates", "mentoring text must not be exported");
+  // A person with supervised research, a catalog course and at least one advised thesis.
+  const person = f.faculty.find((r) => r[5].some((c) => c[2] && c[3]) && r[5].some((c) => !c[2] && c[3]) && r[7].length);
+  assert.ok(person, "need a researcher who also teaches and advised a thesis");
+  const supervised = f.faculty.filter((r) => r[5].some((c) => c[2])).length;
+  const course = person[5].find((c) => !c[2] && c[3])[0];
+  const { b, p, errors } = await open(390);
+  try {
+    await p.goto(url + "#Research/0/faculty");
+    await p.getByRole("button", { name: "Supervised research", exact: true }).click();
+    assert.ok((await p.locator(".count").innerText()).startsWith(supervised.toLocaleString("en-US") + " "));
+    await p.getByRole("searchbox", { name: "Search faculty" }).fill(person[1]);
+    await p.locator(".results button").first().click();
+    await p.getByRole("heading", { name: person[1] }).waitFor();
+    await p.getByText("Undergraduate research they have supervised").waitFor();
+    await p.getByText("Honors theses they advised").waitFor();
+    assert.ok(await wide(p));
+    // Course link from the person page, and back to the person from the course page.
+    await p.getByRole("link", { name: course, exact: true }).first().click();
+    await p.getByRole("heading", { name: "Who has taught it" }).waitFor();
+    await p.locator("ul.taught").getByRole("link", { name: person[1] }).click();
+    await p.getByRole("heading", { name: person[1] }).waitFor();
+    // The catalog search finds the course by instructor name.
+    await p.goto(url + "#Courses/0/");
+    await p.getByRole("searchbox", { name: "Search courses" }).fill(person[1]);
+    await p.locator(".results .cid", { hasText: new RegExp("^" + course.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "$") }).first().waitFor();
+    // The thesis advisor view links to the matched faculty page.
+    const r = await data("research.json");
+    const t = r.theses[person[7][0]];
+    await p.goto(url + "#Research/0/theses");
+    await p.getByRole("searchbox", { name: "Search theses" }).fill(t[0].split(/\s+/).slice(0, 6).join(" "));
+    await p.locator(".theses li").first().waitFor();
+    await p.goto(url + "#Research/0/" + encodeURIComponent("faculty:" + person[0]));
+    await p.getByRole("heading", { name: person[1] }).waitFor();
+    assert.deepEqual(errors, []);
+  } finally {
+    await b.close();
+  }
+});

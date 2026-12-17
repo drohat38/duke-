@@ -1,7 +1,7 @@
 """Compile public research outputs into compact data files for the app (src/data/).
 
 Run from knowledge/: python export.py
-Reads catalog/*.json, orgs/groups.json, research/theses.json and research/curated/*.json.
+Reads catalog/*.json, orgs/groups.json, research/theses.json, research/curated/*.json and faculty/faculty.json.
 Guards against accidental shrinkage: refuses to write if a source drops by more than 10%
 compared with the last exported counts, unless ALLOW_SHRINK=1.
 """
@@ -75,7 +75,19 @@ gtypes = sorted({g["type"] for g in groups})
 grp = [[g["name"], gtypes.index(g["type"]), g["category"], g["mission"], g["benefits"], g["membership"], g["closed"], g["website"]]
        for g in groups]
 
-counts = dict(courses=len(crs), programs=len(progs), sections=len(sections), groups=len(grp), theses=len(ths))
+# Faculty (Scholars@Duke): only the derived fields faculty/scholars.py keeps. Terms are
+# compressed to "F26 S26"; theses are indexes into the thesis list above.
+fac_f = K / "faculty" / "faculty.json"
+fac_raw = json.loads(fac_f.read_text()) if fac_f.exists() else []
+freport = load("faculty/faculty-report.json") if fac_f.exists() else {}
+def term_code(t):
+    season, year = t.rsplit(" ", 1)
+    return {"Fall": "F", "Spring": "S", "Winter": "W"}.get(season, "U") + year[-2:]
+fac = [[f["slug"], f["name"], f["title"], f["unit"], f.get("school", ""),
+        [[c[0], " ".join(term_code(t) for t in c[1]), c[2], c[3]] for c in f["courses"]],
+        f["mentoring"], f["theses"], f["areas"], f["available"], f["pages"], f["grants"]] for f in fac_raw]
+
+counts = dict(courses=len(crs), programs=len(progs), sections=len(sections), groups=len(grp), theses=len(ths), faculty=len(fac))
 prev_f = OUT / "counts.json"
 if prev_f.exists() and not os.getenv("ALLOW_SHRINK"):
     prev = json.loads(prev_f.read_text())
@@ -91,6 +103,8 @@ dump("catalog.json", dict(edition=report["edition"], pdf=report["source"], subje
 dump("sections.json", dict(terms=[n for _, n in terms], collected=sec_report.get("collected", ""), byCourse=by_course))
 dump("groups.json", dict(types=gtypes, groups=grp, checked=greport["checked"], source=greport["source"]))
 dump("research.json", dict(theses=ths, curated=curated))
+dump("faculty.json", dict(faculty=fac, collected=freport.get("collected", ""),
+                          credit="Scholars@Duke, Duke University, https://scholars.duke.edu/"))
 coverage = dict(
     catalog={k: report[k] for k in ("edition", "pdfPages", "courseHeadersFound", "distinctCourses", "subjects",
                                      "withPrereqText", "withResolvedPrereqs", "crosslisted", "newCurriculumCoded", "programs")},
@@ -98,7 +112,8 @@ coverage = dict(
     groups={k: greport[k] for k in ("checked", "parsed", "declaredTypeCounts", "withMission", "closedToDirectJoin")},
     theses={k: treport[k] for k in ("items", "withAdvisor", "distinctAdvisors")},
     curated={k: len(v.get("items", [])) for k, v in curated.items()},
+    faculty={k: v for k, v in freport.items() if k != "limits"},
 )
 dump("coverage.json", coverage)
 prev_f.write_text(json.dumps(counts))
-print(counts, {k: round((OUT / k).stat().st_size / 1e6, 2) for k in ("catalog.json", "sections.json", "groups.json", "research.json")})
+print(counts, {k: round((OUT / k).stat().st_size / 1e6, 2) for k in ("catalog.json", "sections.json", "groups.json", "research.json", "faculty.json")})
