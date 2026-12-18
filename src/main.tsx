@@ -18,17 +18,17 @@ import { Research } from "./Research";
 import { Upcoming } from "./Upcoming";
 const modes = [
   "Journey",
+  "Map",
   "Courses",
   "Research",
   "Groups",
   "Explore",
-  "Map",
   "Calendar",
   "Story",
   "Saved",
 ];
 function route() {
-  const [m, c, ...rest] = location.hash.slice(1).split("/");
+  const [m, c, ...rest] = (location.hash.slice(1) || (document.body.hasAttribute("data-map") ? "Map/0/walk" : "")).split("/");
   const id = rest.length ? rest.join("/") : undefined;
   let open = id ?? (m ? "" : "gateway");
   try {

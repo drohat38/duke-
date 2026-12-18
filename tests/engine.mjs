@@ -54,3 +54,16 @@ for(const gl of [true,false])test("Map on phone with WebGL "+gl,async()=>{
   assert.deepEqual(errors,[]);
  }finally{await b.close()}
 });
+test("Direct map download includes a readable map without scripts",async()=>{
+ const b=await chromium.launch({executablePath:process.env.CHROMIUM,args:['--disable-webgl']});
+ try{
+  for(const javaScriptEnabled of [false,true]){
+   const p=await b.newPage({javaScriptEnabled,viewport:{width:360,height:800}});
+   await p.goto(new URL('../dist/DukeMap.html',import.meta.url).href);
+   const area=p.locator(javaScriptEnabled?'.west':'#reader');
+   await area.getByRole('img',{name:/West Campus street map/}).waitFor({timeout:5000});
+   if(javaScriptEnabled)await area.getByText(/3D is unavailable/).waitFor({timeout:5000});
+   assert.ok(await wide(p));
+  }
+ }finally{await b.close()}
+});

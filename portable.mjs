@@ -23,6 +23,8 @@ try {
         () => markup + "<script type=\"module\">" + script[1] + "</script></body>",
       ),
   );
+  const portable = readFileSync("dist/index.html", "utf8");
+  writeFileSync("dist/DukeMap.html", portable.replace(/<body\b/, "<body data-map"));
 } finally {
   await server.close();
 }

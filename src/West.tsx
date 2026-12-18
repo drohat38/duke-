@@ -1,3 +1,4 @@
+import {WestPlan} from "./WestPlan";
 import {useEffect,useRef,useState} from 'react';
 import * as T from 'three';
 import geo from './data/west.json';
@@ -144,7 +145,7 @@ function init(canvas:HTMLCanvasElement){
 }
 
 export function West(){
- const [active,A]=useState(false),[error,E]=useState(false),[walking,W]=useState(false),[loc,L]=useState(0);
+ const [active,A]=useState(document.body.hasAttribute("data-map")),[error,E]=useState(false),[walking,W]=useState(false),[loc,L]=useState(0);
  const last=useRef<Point>([0,0]);
  const ref=useRef<HTMLCanvasElement>(null),ctl=useRef<ReturnType<typeof init>|null>(null);
  useEffect(()=>{
@@ -154,8 +155,9 @@ export function West(){
  },[active]);
  const select=(index:number,w:boolean)=>{W(w);L(index);ctl.current?.set(index,w)};
  return <div className="west">
- <div className="westhead"><div><small>WEST CAMPUS　 /　 3D STUDY</small><h2>From the quad</h2></div>
+ <div className="westhead"><div><small>DUKE UNIVERSITY</small><h2>West Campus</h2></div>
  {!active?<button onClick={()=>A(true)}>Explore in 3D ↗</button>:!error&&<button onClick={()=>select(loc,!walking)}>{walking?'View miniature':'Walk here'}</button>}</div>
+ {(!active||error)&&<WestPlan/>}
  {active&&!error&&<>
  <div className="westscene">
  <canvas tabIndex={0} aria-label="West Campus model. Drag to turn. W A S D to move." ref={ref}

@@ -1,3 +1,4 @@
+import {WestPlan} from "./WestPlan";
 import { projects } from "./projects";
 import { chapters, entries, sources } from "./guide";
 import { scenes } from "./story";
@@ -11,6 +12,12 @@ export default function Reader() {
         </strong>
         <small>READING EDITION</small>
       </header>
+      <div style={{padding:"14px 5%"}}>
+        <h2>West Campus</h2>
+        <WestPlan/>
+        <small>© OpenStreetMap contributors · <a href="https://www.openstreetmap.org/copyright">ODbL</a></small>
+        <p>This preview shows the street map. Open the HTML file in a browser with JavaScript and WebGL to walk in 3D.</p>
+      </div>
       <section className="cover">
         <div>
           <small>CLASS OF 2031　 /　 01</small>
