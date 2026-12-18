@@ -1,0 +1,341 @@
+body:has(main > div:not([hidden]) > .askPage) {
+  background: #f8f7f2;
+}
+main:has(> div:not([hidden]) > .askPage) {
+  width: min(92%, 1320px);
+  margin: clamp(20px, 4vw, 62px) auto;
+}
+.askPage {
+  display: grid;
+  grid-template-columns: minmax(0, 40fr) minmax(0, 60fr);
+  gap: 24px 6%;
+  line-height: 1.55;
+  color: #172d46;
+  overflow-wrap: anywhere;
+}
+.askPage small,
+.askBox span,
+.starters span {
+  font:
+    500 12px/1.5 "DM Sans Variable",
+    sans-serif;
+  letter-spacing: 0.06em;
+  color: #526275;
+}
+.askPhoto {
+  background:
+    linear-gradient(0deg, #061d3ad9, transparent 30%),
+    url("./chapel.webp") center 32% / cover;
+  display: flex;
+  align-items: end;
+  min-height: 500px;
+  padding: 32px;
+  color: #fff;
+}
+.askPhoto small {
+  color: white;
+}
+.askPhoto span {
+  display: block;
+  font:
+    400 32px "Newsreader Variable",
+    serif;
+  margin-top: 8px;
+}
+.askCopy {
+  padding: 16px 3% 12px 0;
+}
+.askPage h2 {
+  font:
+    430 clamp(46px, 6.2vw, 96px) / 1 "Newsreader Variable",
+    serif;
+  letter-spacing: -0.05em;
+  margin: 20px 0 12px;
+}
+.askPage h2 span {
+  color: #ae5d33;
+}
+.askCopy > p {
+  font-size: clamp(16px, 1.4vw, 20px);
+  max-width: 49ch;
+  margin: 0 0 26px;
+}
+.askBox,
+.packet {
+  border: 1px solid #8a9cad;
+  background: white;
+  border-radius: 10px;
+  padding: 15px 17px;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 10px #0e294007;
+}
+.askBox:focus-within {
+  outline: 2px solid #1c5197;
+  outline-offset: 2px;
+}
+.askBox textarea,
+.packet textarea {
+  box-sizing: border-box;
+  font: inherit;
+  color: #132948;
+  font-size: 18px;
+  resize: vertical;
+  width: 100%;
+  border: 0;
+  outline: none;
+}
+.askBox > div,
+.railTitle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.askBox button,
+.packet button {
+  background: #153b71;
+  color: white;
+  border-radius: 6px;
+  padding: 12px 20px;
+  white-space: nowrap;
+}
+.askBox button:disabled {
+  background: #52647c;
+}
+.starters button,
+.askRail > button {
+  display: flex;
+  align-items: baseline;
+  text-align: left;
+  width: 100%;
+  border-top: 1px solid #cecec5;
+  padding: 13px 0;
+  gap: 12px;
+  line-height: 1.45;
+}
+.starters button:last-child {
+  border-bottom: 1px solid #cecec5;
+}
+.starters span {
+  flex: 0 0 112px;
+}
+.starters b {
+  margin-left: auto;
+  font-weight: 400;
+}
+.askPage button:hover:not(:disabled),
+.askPage a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.method {
+  grid-column: 1/-1;
+  color: #566576;
+  font-size: 14px;
+  max-width: 84ch;
+}
+.askPage.dialog {
+  grid-template-columns: minmax(0, 26fr) minmax(0, 74fr);
+  max-width: 1090px;
+  margin: auto;
+}
+.askRail > button[aria-pressed="true"] {
+  font-weight: 700;
+  color: #194b93;
+}
+.askRail > small {
+  display: block;
+  margin: 10px 0 24px;
+  letter-spacing: 0;
+  font-size: 13px;
+}
+.askRail > button {
+  max-height: 92px;
+  overflow: auto;
+}
+.askBody {
+  max-width: 730px;
+}
+.dialog h2 {
+  font-size: clamp(34px, 4vw, 56px);
+  line-height: 1.08;
+  margin-bottom: 24px;
+}
+.dialog .askBox textarea {
+  min-height: 60px;
+  height: 60px;
+}
+
+.passage {
+  padding: 18px 0 10px;
+  border-top: 1px solid #c9cfcf;
+}
+.passage h3 {
+  font:
+    500 28px/1.22 "Newsreader Variable",
+    serif;
+  margin: 6px 0;
+}
+.passage p {
+  font-size: 17px;
+  line-height: 1.65;
+  margin: 6px 0 12px;
+}
+.cite {
+  background: #e2e8ec;
+  display: inline-block;
+  text-align: center;
+  min-width: 26px;
+  margin: 0 2px;
+  color: #154576;
+  font-size: 14px;
+  text-decoration: none;
+}
+.actions {
+  margin: 18px 0 30px;
+}
+.actions a,
+.bibliography a,
+.returnInput {
+  color: #124785;
+  display: block;
+  padding: 10px 0;
+  text-underline-offset: 4px;
+}
+.bibliography summary,
+.diary summary {
+  cursor: pointer;
+  padding: 7px 0;
+}
+.diary > div {
+  display: grid;
+  grid-template-columns: 23% 1fr auto;
+  align-items: start;
+  border-top: 1px solid #c9cfcf;
+  padding: 16px 0;
+  gap: 10px;
+}
+.diary button {
+  border: 1px solid #abb8c4;
+  border-radius: 5px;
+}
+.diary button[aria-pressed="true"] {
+  background: #153b71;
+  color: white;
+}
+@media (max-width: 980px) {
+  .askPage {
+    grid-template-columns: 31fr 69fr;
+    gap: 20px 4%;
+  }
+  .starters span {
+    display: none;
+  }
+  .askCopy {
+    padding: 0;
+  }
+  .dialog .askRail button {
+    font-size: 15px;
+  }
+  .askPage.dialog {
+    gap: 20px 4%;
+  }
+}
+@media (max-width: 720px) {
+  .askPage,
+  .askPage.dialog {
+    display: block;
+  }
+  .askPhoto {
+    min-height: 140px;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    background-position: 50% 25%;
+  }
+  .askPhoto span {
+    font-size: 21px;
+  }
+  .askPage h2 {
+    margin-top: 10px;
+  }
+  .method {
+    margin-top: 22px;
+  }
+  .askRail {
+    display: flex;
+    align-items: center;
+    overflow: auto;
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+  .askRail > button,
+  .railTitle {
+    flex: none;
+    width: auto;
+    max-width: 200px;
+    display: block;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    border: 0;
+  }
+  .askRail small {
+    display: none;
+  }
+  .askRail > button:last-of-type {
+    order: -1;
+  }
+  .railTitle {
+    order: -2;
+  }
+  .askBox span {
+    letter-spacing: 0;
+  }
+  .diary > div {
+    grid-template-columns: 1fr auto;
+  }
+  .diary time {
+    grid-column: 1/-1;
+  }
+  .askPage .askBox {
+    padding: 12px;
+  }
+  .askPage .askBox textarea {
+    font-size: 16px;
+  }
+}
+.askPage b {
+  font:
+    600 16px/1.45 "DM Sans Variable",
+    sans-serif;
+  letter-spacing: 0;
+}
+.askPage button,
+.askPage summary {
+  touch-action: manipulation;
+}
+#root header strong {
+  flex: none;
+  white-space: nowrap;
+  margin-right: 22px;
+}
+#root nav {
+  gap: clamp(4px, 0.9vw, 18px);
+}
+#root nav button {
+  white-space: nowrap;
+  padding-inline: 8px;
+}
+@media (min-width: 731px) and (max-width: 1220px) {
+  #root header {
+    padding: 0 3vw;
+  }
+}
+@media (max-width: 730px) {
+  #root nav {
+    gap: 12px;
+  }
+  #root nav button {
+    padding-inline: 1px;
+  }
+}

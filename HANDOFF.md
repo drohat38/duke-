@@ -1,4 +1,13 @@
 # Duke 2031 · Start here
+## Pass 3 of 5 · 18 December 2026
+
+Ask is the entry point of the owner-only hosted build. The repository build opens Journey by default. To reproduce Ask, use #Ask/0/ or the data-ask body attribute. Keep the existing hosted tablet map CSS when replacing the static build. Source files are on codex/duke-engine. No personal details or keys in public code.
+
+- Ask.tsx keeps a conversation in React memory across tab changes. Selecting previous turns is reversible until asking from an earlier turn. New clears the thread. Date bookmarks use the existing local planner. Use in ChatGPT assembles a preview of the last four turns with source URLs. Nothing is automatically transmitted.
+- answer.ts is a deterministic offline guide using intent rules, matched terms, authored cross-topic advice and source records. It does not call a model. It can miss paraphrases or misread a follow-up. It cannot verify current seats or openings. The local browser loads the public data directly. The Python SQLite database is independent and remains local. accounts.ts shares evidence with Decisions.
+- All 22 Chromium tests passed. Keep the input height stable across focus changes to avoid lost taps. Check unfamiliar topics, wrong-year deadlines and topic switching alongside common prompts. Physical iPad Safari remains untested.
+- Pass 4 should connect replies directly to editable schedules, side-by-side choices and place-specific walks. Keep editing and saving explicit. Improve the 3D study, especially the landmarks and views. Pass 5 should audit accessibility, outdated claims, navigation, retrieval quality, device performance and release paths. Defer personalization and any paid service.
+
 ## 18 December 2026 · Pass 2 of 5 · First-year decisions
 
 Continue from this branch on pass 3, the conversational interface. No personal data, paid APIs or billing fallbacks. The owner-private hosted build opens Decisions using a data-decisions body attribute, preserving touch CSS and all existing tabs. The local build still opens Journey. Use #Decisions/0/trinity, #Decisions/0/tent or #Decisions/0/orientation to enter directly. All 18 Chromium tests passed, including 390, 820 and 1180px touch layouts. Physical iPad performance remains unverified.

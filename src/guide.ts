@@ -155,7 +155,7 @@ export const entries: Entry[] = [
     0,
     "March",
     "First-year academic options",
-    "Trinity publishes two first-year programs. FOCUS concentrates two linked courses in fall. Constellations spans two terms and includes a writing section specific to the group.",
+    "Trinity offers three first-year pathways. FOCUS puts two seminars in fall. Constellations span both terms. Embark students spend fall in Beaufort and spring in Durham. Check the separate Embark commitment dates before waiting for a spring preference form.",
     "adv",
   ],
   [

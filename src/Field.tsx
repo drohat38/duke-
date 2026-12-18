@@ -1,20 +1,9 @@
 import {useState} from 'react';
-import updates from './data/updates.json';
-import evidence from '../knowledge/students.json';
+import {groups,all,sources,type Item} from "./accounts";
 import themes from './data/themes.json';
 import field from './data/field.json';
 import {projects} from './projects';
 import './field.css';
-
-type Item=typeof evidence.groups[number]['items'][number];
-const sources:Record<string,{url:string,year:number|string|null,kind:string,family:string}>=evidence.sources;
-const groups=evidence.groups.map(g=>({...g,items:[...g.items]}));
-updates.forEach(([topic,subject,account,body,year,kind,url],i)=>{
- const source='update'+i;
- sources[source]={year,kind:String(kind),url:String(url),family:String(url)};
- groups.find(g=>g.topic===topic)!.items.push({source,subject:String(subject),account:String(account),body:String(body),experienceYear:null,sentiment:'Mixed'});
-});
-const all=groups.flatMap(g=>g.items);
 function Accounts({rows}:{rows:Item[]}){
  return <>{rows.map(i=>{const s=sources[i.source];return <div className="account" key={i.source+i.body}>
  <b>{i.subject}</b> · {i.account} · {s.year??'undated'}<p>{i.body}</p>

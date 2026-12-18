@@ -1,3 +1,4 @@
+import {Ask} from "./Ask";
 import {Field} from "./Field";
 import { Compare } from "./Compare";
 import { projects } from "./projects";
@@ -18,6 +19,7 @@ import { Groups } from "./Groups";
 import { Research } from "./Research";
 import { Upcoming } from "./Upcoming";
 const modes = [
+  "Ask",
   "Journey",
   "Decisions",
   "Map",
@@ -30,7 +32,7 @@ const modes = [
   "Saved",
 ];
 function route() {
-  const [m, c, ...rest] = (location.hash.slice(1) || (document.body.hasAttribute("data-decisions") ? "Decisions/0/orientation" : document.body.hasAttribute("data-map") ? "Map/0/walk" : "")).split("/");
+  const [m, c, ...rest] = (location.hash.slice(1) || (document.body.hasAttribute("data-ask") ? "Ask/0/" : document.body.hasAttribute("data-decisions") ? "Decisions/0/orientation" : document.body.hasAttribute("data-map") ? "Map/0/walk" : "")).split("/");
   const id = rest.length ? rest.join("/") : undefined;
   let open = id ?? (m ? "" : "gateway");
   try {
@@ -50,6 +52,8 @@ function App() {
     [open, O] = useState(route().open),
     [filter, setFilter] = useState("All"),
     [scene, F] = useState(0);
+  const [visited,Visit]=useState(mode==="Ask");
+  useLayoutEffect(()=>{if(mode==="Ask")Visit(true)},[mode]);
   const tools = usePlan(),
     { plan, warn } = tools;
   const saved = Object.keys(plan).filter((id) => plan[id].saved);
@@ -195,7 +199,8 @@ function App() {
         </>
       )}
       <main>
-        {mode === "Decisions" ? <Field open={open} setOpen={O}/> : mode === "Courses" ? (
+        {(visited||mode==="Ask")&&<div hidden={mode!=="Ask"}><Ask tools={tools}/></div>}
+        {mode==="Ask"?null:mode === "Decisions" ? <Field open={open} setOpen={O}/> : mode === "Courses" ? (
           <Courses open={open} setOpen={O} />
         ) : mode === "Groups" ? (
           <Groups open={open} setOpen={O} />
