@@ -1,4 +1,24 @@
 # Duke 2031 · Start here
+## 18 December 2026 · Current direction · Pass 1 of 5
+
+Continue on codex/duke-engine, based on Claude's 14a2ef0. Earlier notes below are historical. Keep the public repo free of personal details and private archives. Do not merge or publish automatically. Leave personalization until after all five passes. No paid keys, metered calls or billing fallback. Build an assistant that can explain Duke decisions in depth to someone who has never been on campus. Let the student turn advice into an editable comparison, calendar or campus walk. Keep plain source access and the planner usable independently.
+
+### What works
+
+- Run npm ci, npm run build, then npm test with Playwright Chromium installed or CHROMIUM set. All 14 tests passed in Chromium here, including phone-sized touch controls, unavailable WebGL, plan history and two required prior courses. Check on a real phone before promising mobile performance. Try Map → Explore in 3D → Walk here. The catalog and research tabs follow navigation history. Profile filters distinguish title categories. The planner checks explicit conjunctions and alternatives, highlights uncertain clauses and flags duplicate cross-listings. This is advisory. Audit exclusions, permission, placement, required labs, recitations, duplicate credit totals and complex prerequisite wording before relying on it.
+- Run python knowledge/engine.py build from the root with Python 3 and SQLite FTS5. Keep knowledge/private/evidence.sqlite local. Use python knowledge/engine.py search tenting --kind account or python knowledge/engine.py get "course/BME 306L". Search returns JSON with source, date or edition, context and directed links. Rebuild after data changes. Section IDs depend on row order. Attach the dataset revision when saving results. A search miss means no matching indexed words. The index has no model or chat interface yet.
+- 21,962 indexed records and 31,832 links. Counts are 7,467 courses, 156 programs, 7,569 section rows, 808 directory groups, 1,923 profiles, 1,088 theses, 484 individual claims, 2,360 discovery records and 107 student notes. These are overlapping records of different types. 280 section rows lack a catalog match. Never treat a cached section as evidence for Fall 2027, a listing as proof of recruitment or profile affiliation as willingness to mentor. Account year is publication year. Deduplicate by source family. Check originals before using dates or quoting.
+- West Campus prototype uses Three.js with 121 mapped outlines and 663 paths or road segments in a local meter projection. Four camera starts, orbit, zoom, animated descent, drag, WASD, hold controls and footprint collision. Flat ground, estimated facades, vegetation and most heights. Accurate entrances, elevation, interiors, detailed architecture and East Campus remain open. No real-world navigation guarantee. Geometry in src/data/west.json © OpenStreetMap contributors under [ODbL 1.0](https://www.openstreetmap.org/copyright). To regenerate, save [OSM XML](https://api.openstreetmap.org/api/0.6/map?bbox=-78.945,35.995,-78.933,36.004) locally and run python scripts/west.py path/to/map.osm. Retain attribution. Do not commit raw XML.
+
+### Remaining passes
+
+2. Deepen evidence on orientation projects, FOCUS, Constellations, QuadEx, first-year social life, K-Ville, arts, research and student traditions. Verify 2031 applicability separately. Compare time, access, cost, recurring contact, opportunity cost, dissent and alternatives. Test with real decisions including tent shifts plus morning labs and a musical rehearsal plus the C1. Show when the sources cannot decide.
+3. Build the conversational workspace and evidence retrieval in the app. Support follow-ups, citations, source dates, uncertainty and comparison across domains. Keep a working no-charge path. Test against ambiguous and outdated questions.
+4. Connect answers to editable calendars, comparisons, course plans, visual journeys and 3D locations. Improve landmark detail and scale checks, investigate terrain and East Campus with reusable data. Keep unsupported features clearly labeled.
+5. Verify the whole journey, refresh dates, test failure states, accessibility, mobile performance and offline behavior. Document real coverage and gaps. Deliver a tested build and updated handoff. No personal data in this phase.
+
+---
+
 
 **Handoff dated 17 December 2026, updated after session 4 the same day** · [Progress log](docs/PROGRESS.md) · [Public baseline at handoff](https://github.com/drohat38/duke-/tree/44f3205609ec8f2aea12910af6518d87336385f5) · [Research methods](knowledge/README.md) · [Read the first nine decisions](knowledge/Decisions.md) · [Coverage snapshot](knowledge/coverage.json)
 
@@ -157,3 +177,4 @@ The current repo does not run scheduled updates. Design a repeatable staged refr
 Before ending each substantial increment, record the goal, files, evidence added, sources checked, tests, limitations and next step in a dated progress log. Give the user a short update with something they can open. Make progress between decisions. Do not hide real gaps behind high totals or continue collecting irrelevant material to inflate the count.
 
 At completion, provide the exact review commit, links to the usable build and source, reproducible commands, screenshots on phone and desktop, coverage and exceptions, important product decisions, and a short list of the highest-risk remaining assumptions. The original reviewer should be able to inspect the diff from the baseline above and run the acceptance tasks without needing this conversation. A future review begins when the user returns with the work ready.
+

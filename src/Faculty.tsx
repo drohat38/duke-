@@ -15,6 +15,7 @@ const PAGE = 30;
 // Starting points across the university; each is just a search.
 const TRY = ["cancer", "immunology", "global health", "health policy", "statistics", "biomedical engineering", "neuroscience", "economics", "philosophy", "theater", "entrepreneurship"];
 const earliest = (p: Person) => p.courses.flatMap((t) => t.terms).sort((a, b) => termSort(a) - termSort(b))[0];
+const role = (p: Person) => /\bstudent\b/i.test(p.title) ? "Student title" : /\bpostdoctoral|postdoc/i.test(p.title) ? "Postdoctoral" : /professor/i.test(p.title) ? "Professor title" : /lecturer|instructor|lecturing/i.test(p.title) ? "Other instructor" : "Other or unclear";
 const CHIPS: [string, string, (p: Person) => boolean][] = [
   ["Supervised research", "Listed as instructor of an undergraduate independent study, research or thesis course", (p) => p.research],
   ["Research teams", "Has led a Bass Connections or similar undergraduate research team", (p) => p.team],
@@ -30,7 +31,7 @@ export const facultyHref = (slug: string) => "#Research/0/" + encodeURIComponent
 function evidence(p: Person) {
   const r = latestTerm(p, true);
   return [
-    r && `supervised research ${termName(r)}`,
+    r && `research course ${termName(r)}`,
     p.team && "research team",
     p.theses.length && `${p.theses.length} ${p.theses.length === 1 ? "thesis" : "theses"} advised`,
     p.pages.some((x) => x[2] === "Lab Page") && "lab page",
@@ -44,17 +45,18 @@ export function Faculty({ open, setOpen }: { open: string; setOpen: (s: string) 
   if (error) return <p role="alert">The faculty index could not be loaded.</p>;
   if (!data) return <p className="loading">Opening the faculty index…</p>;
   const p = slug && data.bySlug.get(slug);
-  if (p) return <PersonView p={p} f={data} back={() => setOpen("faculty")} />;
-  return <FacultyList f={data} setOpen={setOpen} />;
+  return <><div hidden={!!p}><FacultyList f={data} setOpen={setOpen}/></div>
+    {p && <PersonView p={p} f={data} back={()=>setOpen("faculty")}/>}</>;
 }
 
 function FacultyList({ f, setOpen }: { f: FacultyData; setOpen: (s: string) => void }) {
   const [q, Q] = useState("");
   const [school, S] = useState("");
+  const [title, setTitle] = useState("");
   const [unit, U] = useState("");
   const [chips, setChips] = useState<string[]>([]);
   const [shown, More] = useState(PAGE);
-  useEffect(() => More(PAGE), [q, school, unit, chips]);
+  useEffect(() => More(PAGE), [q, school, unit, chips, title]);
   const schools = useMemo(() => [...new Set(f.people.map((p) => p.school).filter(Boolean))].sort(), [f]);
   const units = useMemo(
     () => [...new Set(f.people.filter((p) => !school || p.school === school).map((p) => p.unit).filter(Boolean))].sort(),
@@ -66,7 +68,7 @@ function FacultyList({ f, setOpen }: { f: FacultyData; setOpen: (s: string) => v
     return f.people
       .filter(
         (p) =>
-          (!school || p.school === school) &&
+          (!title || role(p)===title) && (!school || p.school === school) &&
           (!unit || p.unit === unit) &&
           tests.every((t) => t(p)) &&
           w.every((x) =>
@@ -76,7 +78,7 @@ function FacultyList({ f, setOpen }: { f: FacultyData; setOpen: (s: string) => v
           ),
       )
       .sort((a, b) => evidence(b).length - evidence(a).length || a.name.localeCompare(b.name));
-  }, [f, q, school, unit, chips]);
+  }, [f, q, school, unit, chips, title]);
   return (
     <>
       <input
@@ -95,6 +97,12 @@ function FacultyList({ f, setOpen }: { f: FacultyData; setOpen: (s: string) => v
         ))}
       </p>
       <div className="selects">
+        <label>Profile role
+          <select value={title} onChange={e=>setTitle(e.target.value)}>
+            <option value="">All roles</option>
+            {[...new Set(f.people.map(role))].sort().map(v=><option key={v}>{v}</option>)}
+          </select>
+        </label>
         <label>
           School
           <select value={school} onChange={(e) => (S(e.target.value), U(""))}>
@@ -128,7 +136,7 @@ function FacultyList({ f, setOpen }: { f: FacultyData; setOpen: (s: string) => v
       </div>
       <p className="count" aria-live="polite">
         {rows.length.toLocaleString()} {rows.length === 1 ? "person" : "people"} who taught undergraduates recently or advised an
-        honors thesis. Evidence of past mentoring is not an opening.
+        honors thesis. Roles use profile titles. Research supervision is inferred from past teaching. Open positions are unknown.
       </p>
       <ol className="results people">
         {rows.slice(0, shown).map((p) => {

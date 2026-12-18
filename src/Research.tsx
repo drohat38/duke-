@@ -3,7 +3,7 @@ import { loadResearch, loadFaculty, useData, personKey, type Curated, type Thesi
 import { Faculty, facultyHref } from "./Faculty";
 
 const TOPICS: Record<string, [string, string]> = {
-  faculty: ["Faculty & labs", "Who teaches undergraduates, who has supervised their research or theses, and which labs say so."],
+  faculty: ["Faculty & labs", "Teaching history includes student instructors. Filter by title before shortlisting mentors. Research experience is inferred from course listings."],
   theses: ["Undergraduate theses", "Who has actually mentored Duke undergraduates, on what, and when."],
   funding: ["Funding & programs", "Grants, summer programs, fellowships and paid roles, with the earliest realistic term."],
   clinical: ["Clinical & prehealth", "Patient contact, EMS, shadowing and advising, compared role by role."],
@@ -40,11 +40,8 @@ const LABELS: Record<string, string> = {
 
 export function Research({ open, setOpen }: { open: string; setOpen: (id: string) => void }) {
   const { data, error } = useData(loadResearch);
-  const [topic, setTopic] = useState(() => open.split(":")[0] || "faculty");
-  useEffect(() => {
-    const t = open.split(":")[0];
-    if (t && TOPICS[t]) setTopic(t);
-  }, [open]);
+  const requested = open.split(":")[0];
+  const topic = Object.hasOwn(TOPICS,requested) ? requested : "faculty";
   if (error) return <p role="alert">The research notes could not be loaded.</p>;
   if (!data) return <p className="loading">Opening research notes…</p>;
   const available = Object.keys(TOPICS).filter((t) => t === "theses" || t === "faculty" || data.curated[t]);
@@ -60,7 +57,7 @@ export function Research({ open, setOpen }: { open: string; setOpen: (id: string
       </div>
       <div className="tabs" role="tablist">
         {available.map((t) => (
-          <button key={t} role="tab" aria-selected={topic === t} onClick={() => (setTopic(t), setOpen(t))}>
+          <button key={t} role="tab" aria-selected={topic === t} onClick={() => setOpen(t)}>
             {TOPICS[t][0]}
           </button>
         ))}

@@ -1,3 +1,4 @@
+import { requirement } from "./prerequisites";
 // Four-year course plan: storage, rules and checks. Rules quote the 2026-27 bulletin
 // (pages 19-21 general education, page 42 course load). The DukeHub degree audit is authoritative.
 import { useState } from "react";
@@ -36,7 +37,7 @@ export function validCoursePlan(x: unknown): x is CoursePlan {
     !!p.terms &&
     typeof p.terms === "object" &&
     Object.entries(p.terms).every(([k, v]) => TERMS.some(([t]) => t === k) && ok(v)) &&
-    ok(p.credit ?? [])
+    !Array.isArray(p.terms) && ok(p.credit)
   );
 }
 export function writeCoursePlan(p: CoursePlan) {
@@ -154,16 +155,22 @@ export function checkPlan(cat: Catalog, plan: CoursePlan) {
         mine.push({ kind: "unknown", text: "Not in the 2026-27 bulletin. It may have been renumbered." });
         continue;
       }
-      if (c.prereqs.length && !c.prereqs.some((p) => before.has(p) || cat.byId.get(p)?.cross.some((x) => before.has(x))))
-        mine.push({
-          kind: "prereq",
-          text: c.flags.includes("R")
-            ? `The bulletin recommends (does not require) ${c.prereqs.slice(0, 4).join(", ")}${c.prereqs.length > 4 ? "…" : ""} first. None is planned earlier or marked as credit.`
-            : `The bulletin names ${c.prereqs.slice(0, 4).join(", ")}${c.prereqs.length > 4 ? "…" : ""} as prerequisites. None is planned in an earlier term or marked as credit.`,
-          fix: c.flags.includes("R")
-            ? "Registration should not block this, but check whether the course assumes that background."
-            : "Read the exact and/or wording in the description, or ask the instructor about equivalents.",
+      if (c.prereqs.length || /\bprerequisites?\b/i.test(c.description)) {
+        const has = (id: string) => before.has(id) || !!cat.byId.get(id)?.cross.some(x=>before.has(x));
+        const needed = requirement(c, has);
+        const recommended = c.flags.includes("R");
+        if (needed) mine.push({
+          kind:"prereq",
+          text: needed==="review"
+            ? "Manual review needed. The bulletin’s wording or course numbers could not be fully resolved."
+            : recommended
+              ? "The bulletin recommends (does not require) " + needed + " first."
+              : "The bulletin lists " + needed + " as prerequisites still missing from earlier terms or credit.",
+          fix: needed==="review" ? c.description.match(/[^.]*prerequisites?[^.]*/i)?.[0] || "Check the linked bulletin." : "Check the bulletin for applicable equivalents and permission rules."
         });
+      }
+      const duplicate = c.cross.find(x=>x!==id && (before.has(x)||ids.includes(x)));
+      if(duplicate) mine.push({kind:"load",text:"Also listed as "+duplicate+". Check for duplicate credit."});
       const s = season(t);
       if ((c.offered === "Fall Only" && s !== "Fall") || (c.offered === "Spring Only" && s !== "Spring"))
         mine.push({ kind: "season", text: `Typically offered ${c.offered.toLowerCase()}, not in ${label.split(" ")[0].toLowerCase()}.` });

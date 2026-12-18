@@ -1,3 +1,4 @@
+import { West } from "./West";
 import { useState } from "react";
 import { entries, type Entry } from "./guide";
 const places = [
@@ -39,7 +40,7 @@ export function Atlas({ jump }: { jump: (e: Entry) => void }) {
   const [area, name, blurb, id] = places[i];
   return (
     <>
-      <small>WEST TO EAST　 /　 SCHEMATIC ONLY</small>
+      <West /><small>WEST TO EAST　 /　 SCHEMATIC ONLY</small>
       <h2>Campus notebook</h2>
       <div className="atlas">
         <div className="drawing">

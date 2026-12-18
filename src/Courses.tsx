@@ -38,7 +38,7 @@ function CourseLink({ id, cat, go }: { id: string; cat: Catalog; go: (id: string
 
 export function Courses({ open, setOpen }: Nav) {
   const { data: cat, error } = useData(loadCatalog);
-  const [tab, T] = useState<"catalog" | "plan">(open === "plan" ? "plan" : "catalog");
+  const tab = open === "plan" ? "plan" : "catalog";
   const [q, Q] = useState("");
   const [subject, S] = useState("");
   const [code, K] = useState("");
@@ -55,9 +55,7 @@ export function Courses({ open, setOpen }: Nav) {
     return m;
   }, [fac]);
   useEffect(() => More(PAGE), [q, subject, code, when, chips]);
-  useEffect(() => {
-    if (open === "plan") T("plan");
-  }, [open]);
+
   const results = useMemo(() => {
     if (!cat) return [];
     const words = q.toLowerCase().split(/\s+/).filter(Boolean);
@@ -116,10 +114,10 @@ export function Courses({ open, setOpen }: Nav) {
         </p>
       </div>
       <div className="tabs" role="tablist">
-        <button role="tab" aria-selected={tab === "catalog"} onClick={() => T("catalog")}>
+        <button role="tab" aria-selected={tab === "catalog"} onClick={() => setOpen("")}>
           Catalog
         </button>
-        <button role="tab" aria-selected={tab === "plan"} onClick={() => T("plan")}>
+        <button role="tab" aria-selected={tab === "plan"} onClick={() => setOpen("plan")}>
           Four-year plan · {Object.values(planner.plan.terms).flat().length}
         </button>
       </div>
@@ -360,7 +358,7 @@ function CourseView({
 
       <h3>Before and after</h3>
       <PrereqMap c={c} cat={cat} go={go} />
-      {!c.prereqs.length && !c.leadsTo.length && <p>The bulletin names no prerequisite and no later course names this one.</p>}
+      {!c.prereqs.length && !c.leadsTo.length && !/prerequisite/i.test(c.description) && <p>The bulletin names no prerequisite and no later course names this one.</p>}
       {c.coreqs.length > 0 && (
         <p>
           Corequisites mentioned:{" "}
