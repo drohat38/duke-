@@ -211,7 +211,7 @@ export const entries: Entry[] = [
     1,
     "Aug 14, 2027",
     "Move into East Campus",
-    "Saturday is the confirmed first-year date. The transfer arrival date on the same page is different. Keep your room assignment and the current unloading directions available offline. If you’re leaving for an overnight orientation project the next morning, pack that bag separately from the boxes going under your bed.",
+    "Saturday is the Durham move-in date. Embark students move into the Marine Lab on August 13, travel to Durham on August 14 and join orientation August 15. The transfer arrival date on the same page is different. Keep your room assignment and the current unloading directions available offline. If you’re leaving for an overnight orientation project the next morning, pack that bag separately from the boxes going under your bed.",
     "move",
   ],
   [

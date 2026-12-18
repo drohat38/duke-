@@ -1,0 +1,30 @@
+.field{font-size:17px;line-height:1.55;overflow-wrap:anywhere}
+.field h2{margin:12px 0 24px;line-height:1.05}
+.desk{display:grid;grid-template-columns:29% 1fr;gap:6%;border-top:2px solid;padding-top:22px}
+.topics button{display:flex;width:100%;gap:12px;text-align:left;border-bottom:1px solid #c8c3b4;font-size:15px;line-height:1.35;padding:13px 10px}
+.topics b,.field small{color:#875021;font-size:13px;letter-spacing:.06em}
+.field button[aria-pressed=true],.field .action{background:#102952;color:white}
+.field button[aria-pressed=true] b{color:#f6cb86}
+.field button:disabled{opacity:.55}
+.field h3{font:500 34px/1.1 'Newsreader Variable',serif;margin:32px 0 14px}
+.field .column>h3{margin-top:0}
+.field blockquote{margin:20px 0;padding:2px 18px;border-left:3px solid #be803a}
+.fieldlinks,.switches{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:15px;margin:12px 0}
+.field a{color:#154690;text-underline-offset:3px}
+.field .projectRow,.field .account,.field details{border-top:1px solid #bbb9ab;padding:16px 0}
+.field .projectRow{margin-top:10px}
+.field .account p,.field .projectRow p{margin:8px 0}
+.field .account a,.field em{font-size:15px}
+.field summary,.field label{cursor:pointer;font-weight:600}
+.field label{display:inline-block;padding:8px 8px 8px 0}
+.field input[type=search]{border:1px solid #928d7c;width:100%;padding:12px;background:white}
+.field input[type=checkbox]{width:19px;height:19px;vertical-align:middle;accent-color:#102952}
+.field .marginTest{background:#e8ede8;padding:1px 18px;margin-top:22px}
+.field .marginTest label,.field input[type=range]{display:block;width:100%;accent-color:#102952}
+.field .marginTest b{float:right}
+.field output{display:block;font-size:24px;font-weight:bold}
+.field li{margin-bottom:9px}
+.field #reports{border-top:2px solid;margin-top:30px}
+@media(max-width:780px){.desk{display:block}.topics{display:flex;overflow:auto;scroll-snap-type:x proximity;margin-bottom:20px}.topics button{flex:0 0 72%;scroll-snap-align:start}.field h3{font-size:29px}}
+.chooseTopic{display:none}
+@media(max-width:780px){.chooseTopic{display:block;width:100%;margin-bottom:20px;padding:12px;border:1px solid #102952;background:#102952;color:white;font:inherit}.field .topics{display:none}}

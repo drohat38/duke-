@@ -63,6 +63,21 @@ def build(c):
         for item in group['items']:
             source=students['sources'][item['source']]
             add('account',digest(source['url']+item['body']),item['subject']+' · '+group['topic'],item['body'],source['url'],source['year'],item['account']+' / anecdotal / family '+source['family'])
+    for topic,subject,account,body,year,kind,url in data('updates'):
+        add('account',digest(url+body),subject+' · '+topic,body,url,year or 'undated',account+' / '+kind+' / family '+digest(url))
+    for t in data('themes'):
+        uid=add('theme',digest(t['url']),t['kind']+' · '+t['name'],t['question']+' '+ ' | '.join(t['courses']),t['url'],'2026–27','Historical options. Commentary is editorial.')
+        link(uid,'source/'+digest(t['url']),'listed by')
+        for course in t['courses']:
+            for subject,num in re.findall(r'([A-Z]{2,}) +([0-9]{2,3} *[A-Z]+)',course):
+                if subject!='WRITING':link(uid,'course/'+subject+' '+num.replace(' ',''),'historical code match')
+    for key,topic,title,*parts in data('field'):
+        uid=add('decision',key,title,' '.join(parts[:4]),parts[5],'2026-12-18','Editorial guidance. References: '+' '.join(parts[4:]))
+        for url in parts[5::2]:link(uid,'source/'+digest(url),'reference')
+        for (target,) in c.execute("SELECT id FROM docs WHERE kind='account' AND title LIKE ?",('% · '+topic,)):
+            link(uid,target,'same topic')
+        if key=='trinity':
+            for t in data('themes'):link(uid,'theme/'+digest(t['url']),'previous cycle')
     print(dict(c.execute('SELECT kind,count(*) FROM docs GROUP BY kind')))
     print(len(ids),'documents,',c.execute('SELECT count(*) FROM links').fetchone()[0],'links,',missing,'sections without catalog match')
 def main():

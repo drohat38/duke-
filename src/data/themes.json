@@ -1,0 +1,474 @@
+[
+  {
+    "url": "https://focus.duke.edu/clusters-courses/cognitive-neuroscience-law-and-ai",
+    "kind": "FOCUS",
+    "courses": [
+      "Neuroscience 116FS/Linguistics 216FS — Neuroscience and Human Language (NW)",
+      "Neuroscience 153FS/ Public Policy 185FS/ Science and Society 153FS — Drugs and the Law (NW)",
+      "Linguistics 120FS/Neuroscience 120FS - Judgment Under Pressure (SB)",
+      "Linguistics 124FS — Artificial Intelligence, Linguistic Theory and LLMs (SB)",
+      "SPRING SEMESTER | WRITING 120: NEUROSCIENCE & SOCIETY (WR)"
+    ],
+    "question": "Compare how a jury judges a decision under pressure with how a language model processes words. A student who wants only anatomy should read the linguistics offerings carefully.",
+    "name": "Cognitive Neuroscience, Law, and AI"
+  },
+  {
+    "url": "https://focus.duke.edu/clusters-courses/exploration-genetics-and-genomics",
+    "kind": "FOCUS",
+    "courses": [
+      "Molecular Genetics and Microbiology 120FS/Public Policy 186FS — Ethics of Genome Research (IJ)",
+      "Biology 138FS — Genomics of Symbiosis: Evolution, Ecology, and Genomics of Symbiotic Interactions(NW)",
+      "Linguistics 126FS - Evolutionary Genomics and the Emergence of Human Language (SB)",
+      "MGM 222FS - Genetics and Epigenetics: The Codes That Control Our Genomes (NW, WR)",
+      "SPRING SEMESTER | WRITING 120: The New Eugenics: Surveillance, Health Technologies, The Myth of Wellness (WR)",
+      "SPRING SEMESTER | WRITING 120: The “Real” World (WR)"
+    ],
+    "question": "The ethics of editing genomes and the biology of symbiosis ask for different kinds of reading. Decide whether both appeal before relying on one lab-related title.",
+    "name": "Exploration of Genetics and Genomics"
+  },
+  {
+    "url": "https://focus.duke.edu/clusters-courses/free-all-freedom-justice-and-citizenship",
+    "kind": "FOCUS",
+    "courses": [
+      "Ethics 192FS — Swinging Toward Justice: Jazz, Moral Imagination, and Democratic Life (HI)",
+      "Ethics 190FS/ Public Policy 190FS/ Sociology 190FS - Just Work: Restorative Justice Models and Applications (IJ)",
+      "Philosophy 124FS — Freedom and Moral Obligation (HI)",
+      "SPRING SEMESTER | WRITING 120: Women, Leadership, Purpose (WR)",
+      "SPRING SEMESTER | WRITING 120: The Gothic South (WR)",
+      "SPRING SEMESTER | WRITING 120: Consent Before and After Feminism (WR)"
+    ],
+    "question": "Ask who gets to define justice. The restorative justice and moral obligation seminars approach that question from institutions and individual duty.",
+    "name": "Free For All: Freedom, Justice, and Citizenship"
+  },
+  {
+    "url": "https://focus.duke.edu/clusters-courses/geopolitics-culture",
+    "kind": "FOCUS",
+    "courses": [
+      "Political Science 177FS - 9/11 and after: The World We've Inherited and the Quest to Make a Difference (SB)",
+      "Asian and Middle Eastern Studies 190FS/ International and Comparative Studies 190FS/ Ethics 190FS - Learning from the Middle East: Tolerance and Suffering, (IJ)",
+      "SPRING SEMESTER | WRITING 120: Confucius Meets Aristotle: Wisdom in Comparative Rhetoric (WR)"
+    ],
+    "question": "A seminar comparing Confucius and Aristotle asks you to work through arguments across traditions. Someone mainly interested in current military strategy should also read Peace or war.",
+    "name": "Geopolitics & Culture"
+  },
+  {
+    "url": "https://focus.duke.edu/clusters-courses/global-energy-past-present-and-future",
+    "kind": "FOCUS",
+    "courses": [
+      "Energy 188FS - History of Energy Use and Power Generation (IJ)",
+      "Engineering 95FS - Sustainable Energy Project: Engineering Design and Communication",
+      "Energy 178FS - Energy Policy for a Changing World (SB)",
+      "Engineering 95FS - Emerging Materials and Technologies for Energy Future",
+      "SPRING SEMESTER | WRITING 120: Climate Fiction (WR)",
+      "SPRING SEMESTER | WRITING 120: Powering AI: The Rhetoric of AI and Energy (WR)"
+    ],
+    "question": "Compare building an energy solution with reconstructing the history of energy use. Check your interest in design work alongside the policy questions.",
+    "name": "Global Energy: Past, Present, and Future"
+  },
+  {
+    "url": "https://focus.duke.edu/clusters-courses/global-health-problems-and-paradigms",
+    "kind": "FOCUS",
+    "courses": [
+      "Biology 189FS/ African & African American Studies 187FS — Chronic Stress and Health (IJ, NW)",
+      "Global Health 183FS - Community Health and Intercultural Awareness (SB)",
+      "Global Health 180FS - Global Infectious Disease Dynamics: Epidemics, Science, and Society (NW)",
+      "English 190FS - Doctors' Stories (HI)",
+      "SPRING SEMESTER | WRITING 120: Preventing Pandemics: Interdisciplinary Approaches to Preparedness (WR)",
+      "SPRING SEMESTER | WRITING 120: Avoiding Vector-Borne Diseases (WR)"
+    ],
+    "question": "Chronic stress, epidemic dynamics and doctors’ stories take you from biology to narrative. Prefer institutions and insurance? Compare Medicine, Ethics, and Health Policy.",
+    "name": "Global Health: Problems and Paradigms"
+  },
+  {
+    "url": "https://trinity.duke.edu/constellation-trouble-joy",
+    "kind": "Constellations",
+    "courses": [
+      "NEUROSCI 140CN: Neuroscience and Education: Understanding the Learning Brain (SB)",
+      "PUBPOL 106CN: Freedom of Speech at Duke: Maximizing Freedom of Speech and Academic Freedom (IJ)",
+      "EDUC 122CNS: The Art and Practice of Storytelling for Change (CE)",
+      "EDUC 121CNS: Overlooked Children: Topics of Equity and Access in Gifted Education (SB)",
+      "EDUC 120CN: Educational Psychology",
+      "WRITING 120CN: Coming of Age and Happiness",
+      "WRITING 120CN: Women, Leadership, Purpose"
+    ],
+    "question": "Compare a school’s decisions about gifted students with its rules about speech. If the education system itself interests you, also read Knowledge in the Service of Society.",
+    "name": "How can my education cause trouble and joy?"
+  },
+  {
+    "url": "https://trinity.duke.edu/constellation-culture-health",
+    "kind": "Constellations",
+    "courses": [
+      "STA 198CNL: Introduction to Global Health Data Science (QC)",
+      "EVANTH 115CN: Human Evolution, Prehistory, and Adaptation (SB)",
+      "MUSIC 190CN: Music and Medicine (HI)",
+      "WRITING 120CN: Avoiding Vector Transmitted Diseases",
+      "WRITING 120CN: Neuroscience and Society"
+    ],
+    "question": "The same theme can put statistics next to music history. STA 198CNL also appears under Being Human. Look at the possible companion classes before selecting a theme around that one course.",
+    "name": "How do culture, science, and human expression shape our health?"
+  },
+  {
+    "url": "https://trinity.duke.edu/constellation-colonialism",
+    "kind": "Constellations",
+    "courses": [
+      "AMES 155CN: The Cultural Cold War: Voices from Below (HI)",
+      "LIT 109CN: Imperialism, Anticolonialism, Decolonization (IJ)",
+      "AMES 186CN: Turks and Europe: Identity, Culture, and Gender from the Ottoman Empire to the EU (IJ, SB)",
+      "CULANTH 108CNS: Indigenous Sovereignties, Settler Colonialisms, and Everyday Futurisms (SB)",
+      "GSF 177CNS: Feminist Activism (IJ)",
+      "LIT 115CN: Psyche, Power, Colonialism (HI)",
+      "AMES 175CN: On Violence (TBD)",
+      "ROMST 178CNS: Museums and Coloniality in a Global Context (IJ)",
+      "WRITING 120CN: Memory and Resistance in Latin American Film",
+      "WRITING 120CN: Food and Colonial Power"
+    ],
+    "question": "A museum exhibit and a meal each preserve a history of power. Compare which kind of evidence you would enjoy examining with classmates.",
+    "name": "How do people resist colonialism?"
+  },
+  {
+    "url": "https://trinity.duke.edu/constellation-border-crossing",
+    "kind": "Constellations",
+    "courses": [
+      "AMES 120CN: Asian Foodways in Migration (HI)",
+      "HISTORY 198CN: Introduction to Asian American History (IJ)",
+      "AMES 132CN: Asian Science Fiction and Fantasy (TBD)",
+      "DANCE 137CN: Dance and Dance Theater in Asia (HI)",
+      "LINGUIST 173CNS: Chinese Diasporas and Language (SB)",
+      "WRITING 120CN: Wisdom in Comparative Rhetoric",
+      "WRITING 120CN: Asian American Narratives",
+      "WRITING 120CN: TBD"
+    ],
+    "question": "A course about migration through food and one on Asian science fiction approach movement very differently. Check the actual readings before dismissing a region as familiar.",
+    "name": "How do people, identities, cultures, and languages cross borders?"
+  },
+  {
+    "url": "https://trinity.duke.edu/constellation-sports-society",
+    "kind": "Constellations",
+    "courses": [
+      "CULANTH 151CNS: Sports and Society (SB)",
+      "EDUC 162CN: Dribbling while Leading (IJ)",
+      "CLST 136CN: Ancient Athletics (IJ)",
+      "RELIGION 105CNS: Introduction to Sports and Religion (SB)",
+      "MMS 118CN: Globalization of the Sports Economy",
+      "PHYSEDU 1XXCN: Leading in Sports and Society (TBD)",
+      "WRITING 120CN: Sports and the Written Word"
+    ],
+    "question": "Ancient athletics and contemporary leadership both appear here. If you want time playing a sport, look separately at Project Play or an intramural team.",
+    "name": "How do sports influence society?"
+  },
+  {
+    "url": "https://trinity.duke.edu/constellation-human-health",
+    "kind": "Constellations",
+    "courses": [
+      "BIOLOGY 111CN: The Quest for the Fountain of Youth: The What, Why, and How of Human Aging (NW)",
+      "GLHTH 143CNS: Singing the Same Song: A Global Perspective on Patient-Provider Communication and the Patient Experience (HI)",
+      "PHIL 118CN: Medical Ethics (IJ)",
+      "CHEM 131 CNS: Therapeutic Molecules (NW)",
+      "WRITING 120CN: Preventing Pandemics"
+    ],
+    "question": "Aging, medical ethics and therapeutic molecules share this heading. For a philosophy conversation about treatment choices, start with PHIL 118CN. For quantitative methods, look at the other health theme.",
+    "name": "How do we understand and advance human health?"
+  },
+  {
+    "url": "https://trinity.duke.edu/constellation-ai-human-experience",
+    "kind": "Constellations",
+    "courses": [
+      "PHIL 171CN: You, Me, and the Machine (HI)",
+      "COMPSCI 174CN: Digital Artifacts with Generative AI: Creating, Understanding, and Analyzing (QC)",
+      "ENGLISH 180CN: AI, Creativity, and Slop (HI)",
+      "COMPSCI 173CNL: Cinema Perspectives on Artificial Intelligence (HI)",
+      "PHYSICS 123CN: Science of and with Neural Networks (QC)",
+      "PHIL 113CN: Paradoxes of Rational Choice (HI)",
+      "WRITING 120CN: Music Saved my Life: Dance Music and Cultures of Technology",
+      "WRITING 120CN: Science Fiction and Gaming"
+    ],
+    "question": "Cinema, digital artifacts and reasoning offer different ways to study AI. Check the syllabus before counting any of them toward a programming sequence.",
+    "name": "How does artificial intelligence impact human experiences?"
+  },
+  {
+    "url": "https://trinity.duke.edu/constellation-climate-change",
+    "kind": "Constellations",
+    "courses": [
+      "ARTS&SCI 104CN: Let’s Talk about Climate Change (IJ)",
+      "ARTS&SCI 197CNS: Introduction to Climate and History (IJ)",
+      "ARTVIS 121CNS: Art, Design, and the Environment (CE)",
+      "ENVIRON 108CN: Climate Change: The Physical Science Basis (NW, SB)",
+      "LINGUIST 185CNS: Language and Climate, Language of Climate: Introduction to Ecolinguistics (HI)",
+      "MATH 160CN: Elements of Mathematical Modeling (QC)",
+      "RELIGION 114CNS: Religion and the Anthropocene (IJ)",
+      "WRITING 120CN: Zen, Haiku, and Our Planet",
+      "WRITING 120CN: Biophilic Cities"
+    ],
+    "question": "Try pairing the climate science entries with the design or religion classes. Compare Global Energy if you care most about how infrastructure gets built.",
+    "name": "How does climate change affect our world?"
+  },
+  {
+    "url": "https://trinity.duke.edu/constellation-social-control",
+    "kind": "Constellations",
+    "courses": [
+      "SOCIOL 128CN: Incarceration Nation (IJ)",
+      "HISTORY 189CN: Race, Slavery, and the History of Social Control (IJ)",
+      "NEUROSCI 178CN: Mental Illness, Addiction, and Incarceration (IJ)",
+      "POLISCI 109CNS: Police, Prisons, and Politics (SB)",
+      "SOCIOL 138CN: Beyond the School-to-Prison Pipeline (SB)",
+      "STA 116CN: Studying Incarceration with Data (QC)",
+      "WRITING 120CN: Rhetoric of Comedy",
+      "WRITING 120CN: Writing Reproductive Justice",
+      "WRITING 120CN: The Real World"
+    ],
+    "question": "Compare institutional history with mental health and addiction. A student interested in treatment should also compare the addiction seminar in the health policy cluster.",
+    "name": "How does social control operate in the modern world?"
+  },
+  {
+    "url": "https://trinity.duke.edu/constellation-memory",
+    "kind": "Constellations",
+    "courses": [
+      "GERMAN 175CN: Holocaust Memory through the Ages: Memoirs, Memorials, and Movies (HI)",
+      "CLST 155CN: Remembering Cleopatra: Myth, Memory, and Meaning (HI)",
+      "ENGLISH 178CNS: Memory, Narrative, Identity (SB)",
+      "HISTORY 146CNS: American History, Memory, and Myth (IJ)",
+      "SES 160CN: The End of the Party: Post-Socialist Memory (HI)",
+      "CINE 122CN: Cinema and Memory (CE)",
+      "PSY 150CN: Myths and Mysteries of Memory (SB)",
+      "WRITING 120CN: Writing to Remember",
+      "WRITING 120CN: Everyday Criticism",
+      "WRITING 120CN: Visions of Home"
+    ],
+    "question": "A seminar about remembering Cleopatra and one on Holocaust memory both ask who shapes public memory. Look elsewhere if you want to focus on neurons.",
+    "name": "How is memory formed, shaped, and transmitted?"
+  },
+  {
+    "url": "https://focus.duke.edu/clusters-courses/humanitarian-challenges",
+    "kind": "FOCUS",
+    "courses": [
+      "Cultural Anthropology 114FS - MAKING YOUR CASE: Advocacy for Change (IJ)",
+      "Psychology 215FS - The Psychology of Crime: Scientific and Public Perspectives (SB)",
+      "Linguistics 125FS Sociology/International Comparative Studies - Languages, Margins, and Borders: Representations, Practices and Policies (SB)",
+      "SPRING SEMESTER | WRITING 120: We Are What We Eat? (WR)",
+      "SPRING SEMESTER | WRITING 120: Memory and Resistance in Latin American Film (WR)",
+      "SPRING SEMESTER | WRITING 120: Rhetoric of Comedy"
+    ],
+    "question": "Compare making an argument for action with studying how crises are represented. Ask whose account is missing from the record.",
+    "name": "Humanitarian Challenges"
+  },
+  {
+    "url": "https://focus.duke.edu/clusters-courses/its-not-too-late-build-better-world",
+    "kind": "FOCUS",
+    "courses": [
+      "Public Policy 171FS/Ethics 182FS/History 170FS/Economics 182FS - Beyond Denial - A Thriving Future (HI)",
+      "ETHICS 180FS- Reproductive Utopias - Sex, Pleasure, and Justice (IJ)",
+      "ETHICS 190FS: Imagining Climate Futures: Moving Beyond Despair, (HI)",
+      "Public Policy 190FS/Ethics 190FS - Leadership in Crisis: What Crises Reveal about the Limits of Leadership and Our Alternatives (SB)",
+      "SPRING SEMESTER | WRITING 120: Writing as a Creative Process (WR)",
+      "SPRING SEMESTER | WRITING 120: Biophilic Cities (WR)"
+    ],
+    "question": "Climate futures and reproductive ethics demand different background reading. Look for an issue you would keep discussing after the dinner ends.",
+    "name": "It’s Not Too Late to Build a Better World"
+  },
+  {
+    "url": "https://focus.duke.edu/clusters-courses/knowledge-service-society",
+    "kind": "FOCUS",
+    "courses": [
+      "Education 209FS/ Documentary Studies 209FS/ Visual Arts 212FS/ Visual and Media Studies - Digital Photography: Education, Childhood and Growth (CE)",
+      "Education 118FS - The Salient Distinctions in Education, Health Care, and Housing (IJ, SB)",
+      "Education 111FS - Pursuit of Equality: Rethinking Schools-Lens of Social Justice (IJ, SB)",
+      "Education 189FS—Artificial Intelligence, Information Literacy, and Decision-Making in Higher Education (SB)",
+      "SPRING SEMESTER | WRITING 120: Coming of Age & Happiness (WR)"
+    ],
+    "question": "Childhood and schools anchor several entries here. Compare the education Constellation if you would prefer returning to those questions in spring.",
+    "name": "Knowledge in the Service of Society"
+  },
+  {
+    "url": "https://focus.duke.edu/clusters-courses/medicine-ethics-and-health-policy",
+    "kind": "FOCUS",
+    "courses": [
+      "Science and Society 190FS - U.S. Health Systems and Policy (SB)",
+      "Psychology 197FS — Addiction and Substance Abuse (SB)",
+      "Education 190FS - Leadership in Healthcare (SB)",
+      "Science and Society 191FS- The Art and Soul of Healing (HI)",
+      "SPRING SEMESTER | WRITING 120: Narratives of Standard and Nonstandard Care (WR)",
+      "SPRING SEMESTER | WRITING 120: What Makes a Science(WR)"
+    ],
+    "question": "Addiction, leadership and US health systems give three routes into a hospital decision. Read the policy course if you want to understand who pays and who decides.",
+    "name": "Medicine, Ethics, and Health Policy"
+  },
+  {
+    "url": "https://focus.duke.edu/clusters-courses/modeling-economic-and-social-sciences",
+    "kind": "FOCUS",
+    "courses": [
+      "MATH 167FS — Game Theory and Democracy (QC)",
+      "Political Science 189FS/DECSCI 189FS - Introduction to Machine Learning and Computational Models in the Social Sciences (SB)",
+      "Statistics 119FS - Statistics as a Way of Thinking: History, Ideas, & Evidence (QC)",
+      "MATH 161FS - Modern Statistical Modeling (QC)",
+      "SPRING SEMESTER | WRITING 120: Women, Finance, and Social Control (WR)",
+      "SPRING SEMESTER | WRITING 120: Quantified: Rhetorics of Data (WR)"
+    ],
+    "question": "Try the game theory description before choosing this on the strength of the word economics. Check the math course separately for preparation.",
+    "name": "Modeling in Economic and Social Sciences"
+  },
+  {
+    "url": "https://trinity.duke.edu/constellation-peace-war",
+    "kind": "Constellations",
+    "courses": [
+      "DOCST 121CNS: Military Imaginary: Understanding War Through Photography (HI)",
+      "POLSCI 168CNS: International Conflict Resolution (SB)",
+      "HISTORY 144CNS: Photography & History: Dictatorship and Resistance in Latin America (IJ)",
+      "POLSCI 118CNS: War and the American Experience Through Literature (HI)",
+      "PUBPOL 104CNS: The Dangerous 21st Century (SB)",
+      "AMES 177CNS: Religion, War and Social Justice (IJ)",
+      "WRITING 120CN: Dystopian and Apocalyptic Fiction"
+    ],
+    "question": "Decide whether you would rather explain why a conflict happened or study what photography makes people believe about it.",
+    "name": "Peace or war?"
+  },
+  {
+    "url": "https://focus.duke.edu/clusters-courses/recoding-renaissance-text-tech-and-artificial-intelligence",
+    "kind": "FOCUS",
+    "courses": [
+      "Italian/ Romance Studies 208FS/ Medieval and Renaissance 250FS/ GSF 251FS - Bio-Lit: The Science of Renaissance Sex and Gender (IJ)",
+      "English 190FS - Artificial Worlds: Renaissance London, the World, and AI (HI)",
+      "Medieval and Renaissance 190FS - Renaissance Remixed, (HI)",
+      "SPRING SEMESTER | WRITING 120: Radical Magic (WR)",
+      "SPRING SEMESTER | WRITING 120: Rhetoric of Comedy (WR)"
+    ],
+    "question": "Look at the historical material first. The appeal for a technology student is working with older texts and objects through a new method.",
+    "name": "Recoding the Renaissance: Text, Tech, and \"Artificial\" Intelligence"
+  },
+  {
+    "url": "https://focus.duke.edu/clusters-courses/science-and-religion-public-life",
+    "kind": "FOCUS",
+    "courses": [
+      "History 190FS/ Religion 190FS/Jewish Studies 190FS - Great Books of the Abrahamic Traditions (HI)",
+      "Global Health 189FS/ Science & Society 189FS — Global Health and Progress: “To Boldly Go!” Global Health and the Ethics of Engagement (SB)",
+      "Psychology 197FS — Addiction and Substance Abuse (SB)",
+      "Jewish History 195FS/Religion 195FS/History 195FS—What is Jewish Studies? (HI and IJ)",
+      "SPRING SEMESTER | WRITING 120: Zen, Haiku and Our Planet (WR)",
+      "SPRING SEMESTER | WRITING 120: Radical Magic (WR)"
+    ],
+    "question": "Global health and addiction also appear in other clusters. Read the religion and history options to see whether you would enjoy the wider conversation.",
+    "name": "Science and Religion in Public Life"
+  },
+  {
+    "url": "https://focus.duke.edu/clusters-courses/american-experiences",
+    "kind": "FOCUS",
+    "courses": [
+      "History 190FS- History of Abortion: Race, Gender, Religion, and Law (IJ, WR)",
+      "English 190FS - Mondo Weirdo: Eccentrics in American Art, Literature, and Popular Culture (WR)",
+      "Political Science 167FS -Fifty Ways to Create Inequality: Social Policy, Politics, and Federalism in the United States (IJ)",
+      "SPRING SEMESTER | WRITING 120: The Disney Version (WR)",
+      "SPRING SEMESTER | WRITING 120: Language Difference & Writing (WR)"
+    ],
+    "question": "Ask how one policy looks when read through social history and individual lives. Compare Free For All if the moral argument is what draws you.",
+    "name": "The American Experiences"
+  },
+  {
+    "url": "https://focus.duke.edu/clusters-courses/thinking-through-music-and-arts",
+    "kind": "FOCUS",
+    "courses": [
+      "Music 191FS/Neuroscience 115FS - Music, Meanings, and the Brain (HI, NW)",
+      "Music 190FS: Vocal Music: Story and Connection (HI)",
+      "Theater Arts 190FS/NEUROSCI 190FS/ DANCE 190 FS- Movement, Neuroplasticity, and Health-The Feldenkrais Method (HI,CE)",
+      "SPRING SEMESTER | WRITING 120: Music Saved My Life (WR)"
+    ],
+    "question": "Voice, movement and the brain sit together here. A student who wants to perform in a musical still needs to check auditions separately.",
+    "name": "Thinking through Music and the Arts"
+  },
+  {
+    "url": "https://focus.duke.edu/clusters-courses/visions-freedom",
+    "kind": "FOCUS",
+    "courses": [
+      "Political Science 175FS/ Philosophy 123FS - Freedom and Responsibility: The Ethical Dimensions of Liberty (IJ)",
+      "History 190FS - Free to Think: Past and Present Perspectives (IJ)",
+      "Political Science 180FS - The Nature of Freedom in Political Organizations (SB)",
+      "SPRING SEMESTER | WRITING 120: Speculative Media & The Human (WR)",
+      "SPRING SEMESTER | WRITING 120: Myths that Make Empires"
+    ],
+    "question": "Compare philosophical accounts of freedom with actual political institutions. Read Why do we need rules? for the competing question of obligation.",
+    "name": "Visions of Freedom"
+  },
+  {
+    "url": "https://trinity.duke.edu/constellation-being-human",
+    "kind": "Constellations",
+    "courses": [
+      "BIOLOGY 136CNS: The Biological Basis of Human Uniqueness (NW)",
+      "STA 198CNL: Introduction to Global Health Data Science (QC)",
+      "GERMAN 180CN: The Artificial Self in Science Fiction (HI)",
+      "CLST 142CN: The Ancient Mind (HI)",
+      "THEATRST 130CNS: Acting Nature (CE)",
+      "ITALIAN 171CN: Being Human: Exploring our Boundaries in Literature (HI)",
+      "GERMAN 183CNS: A History of Diversity (IJ)",
+      "BIOLOGY 134CNS: Emotion, Evolution, and Ethics (IJ)",
+      "ETHICS 152CN: Working to live, living to work (SB)",
+      "WRITING 120CN: Writing as a Creative Process",
+      "WRITING 120CN: We are what we eat?"
+    ],
+    "question": "One path uses biology and data science, another uses literature and acting. If you would regret the second route, check how sections are assigned before ranking this highly.",
+    "name": "What does it mean to be human?"
+  },
+  {
+    "url": "https://trinity.duke.edu/constellation-cosmos",
+    "kind": "Constellations",
+    "courses": [
+      "MATH 166CN: The Geometry of the Universe (QC)",
+      "PHYSICS 134CN: Introduction to Astronomy (NW)",
+      "ARTHISTORY 106CN: Conquering the Cosmos: The Art and Visual Culture of the Space Race (HI)",
+      "ENGLISH 176CNS: Literature, Magic, and the Occult (HI)",
+      "RELIGION 103CN: The Song of the Stars (HI)",
+      "RELIGION 104CN: Gods, Monsters, and Superheroes: The Beings of the Cosmos (HI)",
+      "WRITING 120CN: Decoding Disney",
+      "WRITING 120CN: Taylor’s Version",
+      "WRITING 120CN: Radical Magic"
+    ],
+    "question": "Check whether the astronomy and geometry options appeal as much as the stories and music. The title alone tells you very little about the method.",
+    "name": "What is The Cosmos?"
+  },
+  {
+    "url": "https://trinity.duke.edu/constellation-civil-discourse",
+    "kind": "Constellations",
+    "courses": [
+      "ETHICS 102CNS: Finding Yourself and Creating Your Voice: Speech and Resilience for a Complicated World (IJ)",
+      "JAM 110CN: The Public Sphere and the Democratic Process (SB)",
+      "RELIGION 106CNS: Moses: The Philosopher King (HI)",
+      "PUBPOL 112CNS:What is a University For? (IJ)",
+      "JAM 120N: Uncivil Discourse: The Media’s Role in America’s Argument with Itself (HI)",
+      "WRITING 120CN: Language Difference and Writing",
+      "WRITING 120CN: Writing Crime: Rhetoric, Evidence, and Justice"
+    ],
+    "question": "Look for the difference between studying public argument and practicing debate. Read the course description for the work you will actually submit.",
+    "name": "What is the purpose of civil discourse in democracy?"
+  },
+  {
+    "url": "https://trinity.duke.edu/constellation-political-bodies",
+    "kind": "Constellations",
+    "courses": [
+      "ETHICS 196CNS: Imagination for Liberation: Creative Strategies for Social Movement (CE)",
+      "GSF 120CNS: Fairy Tales and Girlhood (HI, WR)",
+      "ROMST 167CNS: Unruly Bodies: Narratives of Dissent (HI)",
+      "SOCIOL 118CN: Sex, Gender, and Society (IJ)",
+      "POLISCI 115CN: Politics in the Family (IJ)",
+      "DANCE 191CNS: Politics in Movement: Embodiment, Systems, and the Imagination of Relational Possibilities (CE)",
+      "ENGLISH 170CN: Political Theater (HI)",
+      "CLST 107CNS: Ancient Athenian Law (IJ)",
+      "LIT 112CN: Art and Activism: Manifestos, Revolutions, and the Avant-gardes (HI)",
+      "WRITING 120CN: It’s a Barbie World",
+      "Writing 120: Writing Portrayed in Media and Scholarship"
+    ],
+    "question": "Political theater, family politics and ancient law all ask who has power over bodies. Compare the theater course with a production role if you want stage time.",
+    "name": "What makes a body political?"
+  },
+  {
+    "url": "https://trinity.duke.edu/constellation-rules",
+    "kind": "Constellations",
+    "courses": [
+      "POLISCI 106CN: What Rules Do We Need? (SB)",
+      "ECON 140CN: Risk, Uncertainty, and Society (SB)",
+      "PHIL 108CN: Why Obey the Law? Freedom, Fairness, and Political Obligation (IJ)",
+      "PUBPOL 113CNS: Governing Corporate Power: Rules, Democracy, and Human Rights (SB)",
+      "PUBPOL 109CN: Risk, Rules, and the American Safety Net (TBD)",
+      "WRITING 120CN: Road Not Taken",
+      "WRITING 120CN: The Good Class"
+    ],
+    "question": "If you enjoy uncertainty and risk, read the quantitative options. If you care about whether breaking a law can be justified, start with the obedience course.",
+    "name": "Why do we need rules?"
+  }
+]

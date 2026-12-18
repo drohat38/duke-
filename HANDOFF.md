@@ -1,4 +1,13 @@
 # Duke 2031 · Start here
+## 18 December 2026 · Pass 2 of 5 · First-year decisions
+
+Continue from this branch on pass 3, the conversational interface. No personal data, paid APIs or billing fallbacks. The owner-private hosted build opens Decisions using a data-decisions body attribute, preserving touch CSS and all existing tabs. The local build still opens Journey. Use #Decisions/0/trinity, #Decisions/0/tent or #Decisions/0/orientation to enter directly. All 18 Chromium tests passed, including 390, 820 and 1180px touch layouts. Physical iPad performance remains unverified.
+
+- Field.tsx combines the original 107 notes with six additional records from updates.json. These include institutional guidance, student accounts, one parent and discussion. Distinguish publication date from experience year. Group by source family. Several projects have no firsthand accounts. Do not rank missing evidence as poor quality.
+- themes.json has 216 course headings from 32 linked official 2026–27 pages with original editorial prompts. Headings include writing options, repeated courses, cross-listings and placeholders. Refresh every theme before using for 2027 selection. Search STA 198CNL to see two different companion course sets. Compare project details against the dedicated 2031 orientation page when overview pages conflict.
+- field.json contains 11 decision guides in the order key, evidence topic, question, four editorial paragraphs, then label and URL pairs. Treat same-topic edges as discovery only. Bus and tent margin tools are scenarios. No live transit, current tent phase requirements or guaranteed class placements. Rebuild the local engine for 22,011 records and 32,111 links. Older standalone knowledge HTML retains its original snapshot.
+- Next connect free-text questions and follow-ups to the relevant sources and working tools. Evaluate specificity, citation quality, ambiguous queries and refusal to invent unpublished dates. Keep campus and historical data reachable. The 3D study still needs substantial visual work.
+
 ## 18 December 2026 · Current direction · Pass 1 of 5
 
 Continue on codex/duke-engine, based on Claude's 14a2ef0. Earlier notes below are historical. Keep the public repo free of personal details and private archives. Do not merge or publish automatically. Leave personalization until after all five passes. No paid keys, metered calls or billing fallback. Build an assistant that can explain Duke decisions in depth to someone who has never been on campus. Let the student turn advice into an editable comparison, calendar or campus walk. Keep plain source access and the planner usable independently.

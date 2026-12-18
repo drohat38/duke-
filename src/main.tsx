@@ -1,3 +1,4 @@
+import {Field} from "./Field";
 import { Compare } from "./Compare";
 import { projects } from "./projects";
 import { createRoot } from "react-dom/client";
@@ -18,6 +19,7 @@ import { Research } from "./Research";
 import { Upcoming } from "./Upcoming";
 const modes = [
   "Journey",
+  "Decisions",
   "Map",
   "Courses",
   "Research",
@@ -28,7 +30,7 @@ const modes = [
   "Saved",
 ];
 function route() {
-  const [m, c, ...rest] = (location.hash.slice(1) || (document.body.hasAttribute("data-map") ? "Map/0/walk" : "")).split("/");
+  const [m, c, ...rest] = (location.hash.slice(1) || (document.body.hasAttribute("data-decisions") ? "Decisions/0/orientation" : document.body.hasAttribute("data-map") ? "Map/0/walk" : "")).split("/");
   const id = rest.length ? rest.join("/") : undefined;
   let open = id ?? (m ? "" : "gateway");
   try {
@@ -193,7 +195,7 @@ function App() {
         </>
       )}
       <main>
-        {mode === "Courses" ? (
+        {mode === "Decisions" ? <Field open={open} setOpen={O}/> : mode === "Courses" ? (
           <Courses open={open} setOpen={O} />
         ) : mode === "Groups" ? (
           <Groups open={open} setOpen={O} />
